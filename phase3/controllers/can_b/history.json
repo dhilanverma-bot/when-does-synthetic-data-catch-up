@@ -1,0 +1,1658 @@
+[
+ {
+  "version": 1,
+  "model_call": {
+   "seconds": 47.2,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 1366,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 5381,
+    "output_tokens_details": {
+     "thinking_tokens": 2132
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 1366,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 5381,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 1366,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 1366
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "reported_cost_usd": 0.118556
+  },
+  "dev_seconds": 115.2,
+  "result": {
+   "attempts": 20,
+   "successes": 0,
+   "log": [
+    {
+     "attempt": 0,
+     "success": false,
+     "steps": 400,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.176,
+       0.392,
+       1.096
+      ],
+      "eef_quat": [
+       0.997,
+       -0.001,
+       0.061,
+       -0.046
+      ],
+      "gripper_qpos": [
+       0.027,
+       -0.023
+      ],
+      "object_pos": [
+       0.182,
+       0.391,
+       1.085
+      ],
+      "object_quat": [
+       -0.058,
+       -0.049,
+       0.995,
+       0.066
+      ],
+      "target_pos": [
+       0.198,
+       0.402,
+       0.8
+      ]
+     }
+    },
+    {
+     "attempt": 1,
+     "success": false,
+     "steps": 400,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.177,
+       0.392,
+       1.096
+      ],
+      "eef_quat": [
+       0.997,
+       -0.001,
+       0.061,
+       -0.046
+      ],
+      "gripper_qpos": [
+       0.027,
+       -0.023
+      ],
+      "object_pos": [
+       0.181,
+       0.391,
+       1.086
+      ],
+      "object_quat": [
+       -0.071,
+       -0.025,
+       0.945,
+       -0.32
+      ],
+      "target_pos": [
+       0.198,
+       0.402,
+       0.8
+      ]
+     }
+    },
+    {
+     "attempt": 2,
+     "success": false,
+     "steps": 400,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.176,
+       0.391,
+       1.096
+      ],
+      "eef_quat": [
+       0.997,
+       -0.001,
+       0.06,
+       -0.045
+      ],
+      "gripper_qpos": [
+       0.027,
+       -0.023
+      ],
+      "object_pos": [
+       0.182,
+       0.391,
+       1.082
+      ],
+      "object_quat": [
+       -0.071,
+       -0.024,
+       0.944,
+       -0.32
+      ],
+      "target_pos": [
+       0.198,
+       0.402,
+       0.8
+      ]
+     }
+    },
+    {
+     "attempt": 3,
+     "success": false,
+     "steps": 400,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.174,
+       0.392,
+       1.098
+      ],
+      "eef_quat": [
+       0.997,
+       -0.0,
+       0.057,
+       -0.043
+      ],
+      "gripper_qpos": [
+       0.026,
+       -0.023
+      ],
+      "object_pos": [
+       0.182,
+       0.391,
+       1.087
+      ],
+      "object_quat": [
+       -0.062,
+       -0.024,
+       0.945,
+       -0.321
+      ],
+      "target_pos": [
+       0.198,
+       0.402,
+       0.8
+      ]
+     }
+    },
+    {
+     "attempt": 4,
+     "success": false,
+     "steps": 400,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.176,
+       0.391,
+       1.097
+      ],
+      "eef_quat": [
+       0.997,
+       -0.001,
+       0.06,
+       -0.045
+      ],
+      "gripper_qpos": [
+       0.027,
+       -0.023
+      ],
+      "object_pos": [
+       0.182,
+       0.391,
+       1.081
+      ],
+      "object_quat": [
+       0.033,
+       -0.065,
+       0.194,
+       0.978
+      ],
+      "target_pos": [
+       0.198,
+       0.402,
+       0.8
+      ]
+     }
+    },
+    {
+     "attempt": 5,
+     "success": false,
+     "steps": 400,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.176,
+       0.391,
+       1.096
+      ],
+      "eef_quat": [
+       0.997,
+       -0.0,
+       0.061,
+       -0.046
+      ],
+      "gripper_qpos": [
+       0.026,
+       -0.023
+      ],
+      "object_pos": [
+       0.182,
+       0.391,
+       1.084
+      ],
+      "object_quat": [
+       -0.072,
+       -0.024,
+       0.944,
+       -0.32
+      ],
+      "target_pos": [
+       0.198,
+       0.402,
+       0.8
+      ]
+     }
+    },
+    {
+     "attempt": 6,
+     "success": false,
+     "steps": 400,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.176,
+       0.392,
+       1.097
+      ],
+      "eef_quat": [
+       0.997,
+       -0.001,
+       0.06,
+       -0.045
+      ],
+      "gripper_qpos": [
+       0.027,
+       -0.023
+      ],
+      "object_pos": [
+       0.182,
+       0.391,
+       1.083
+      ],
+      "object_quat": [
+       -0.07,
+       -0.024,
+       0.945,
+       -0.32
+      ],
+      "target_pos": [
+       0.198,
+       0.402,
+       0.8
+      ]
+     }
+    },
+    {
+     "attempt": 7,
+     "success": false,
+     "steps": 400,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.177,
+       0.391,
+       1.096
+      ],
+      "eef_quat": [
+       0.997,
+       -0.001,
+       0.06,
+       -0.046
+      ],
+      "gripper_qpos": [
+       0.026,
+       -0.023
+      ],
+      "object_pos": [
+       0.182,
+       0.391,
+       1.081
+      ],
+      "object_quat": [
+       0.005,
+       -0.074,
+       0.554,
+       0.829
+      ],
+      "target_pos": [
+       0.198,
+       0.402,
+       0.8
+      ]
+     }
+    },
+    {
+     "attempt": 8,
+     "success": false,
+     "steps": 400,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.174,
+       0.392,
+       1.098
+      ],
+      "eef_quat": [
+       0.997,
+       -0.0,
+       0.057,
+       -0.043
+      ],
+      "gripper_qpos": [
+       0.026,
+       -0.023
+      ],
+      "object_pos": [
+       0.183,
+       0.391,
+       1.087
+      ],
+      "object_quat": [
+       -0.065,
+       0.021,
+       0.554,
+       -0.829
+      ],
+      "target_pos": [
+       0.198,
+       0.402,
+       0.8
+      ]
+     }
+    },
+    {
+     "attempt": 9,
+     "success": false,
+     "steps": 400,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.175,
+       0.391,
+       1.097
+      ],
+      "eef_quat": [
+       0.997,
+       -0.0,
+       0.059,
+       -0.044
+      ],
+      "gripper_qpos": [
+       0.026,
+       -0.023
+      ],
+      "object_pos": [
+       0.182,
+       0.391,
+       1.082
+      ],
+      "object_quat": [
+       -0.055,
+       0.047,
+       0.195,
+       -0.978
+      ],
+      "target_pos": [
+       0.198,
+       0.402,
+       0.8
+      ]
+     }
+    },
+    {
+     "attempt": 10,
+     "success": false,
+     "steps": 400,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.176,
+       0.391,
+       1.097
+      ],
+      "eef_quat": [
+       0.997,
+       -0.0,
+       0.06,
+       -0.045
+      ],
+      "gripper_qpos": [
+       0.027,
+       -0.023
+      ],
+      "object_pos": [
+       0.182,
+       0.391,
+       1.085
+      ],
+      "object_quat": [
+       0.027,
+       -0.067,
+       0.275,
+       0.959
+      ],
+      "target_pos": [
+       0.198,
+       0.402,
+       0.8
+      ]
+     }
+    },
+    {
+     "attempt": 11,
+     "success": false,
+     "steps": 400,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.176,
+       0.392,
+       1.097
+      ],
+      "eef_quat": [
+       0.997,
+       -0.0,
+       0.06,
+       -0.045
+      ],
+      "gripper_qpos": [
+       0.027,
+       -0.022
+      ],
+      "object_pos": [
+       0.182,
+       0.391,
+       1.084
+      ],
+      "object_quat": [
+       0.033,
+       -0.065,
+       0.194,
+       0.978
+      ],
+      "target_pos": [
+       0.198,
+       0.402,
+       0.8
+      ]
+     }
+    },
+    {
+     "attempt": 12,
+     "success": false,
+     "steps": 400,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.176,
+       0.391,
+       1.097
+      ],
+      "eef_quat": [
+       0.997,
+       -0.0,
+       0.06,
+       -0.045
+      ],
+      "gripper_qpos": [
+       0.027,
+       -0.023
+      ],
+      "object_pos": [
+       0.182,
+       0.391,
+       1.082
+      ],
+      "object_quat": [
+       -0.033,
+       -0.067,
+       0.894,
+       0.441
+      ],
+      "target_pos": [
+       0.198,
+       0.402,
+       0.8
+      ]
+     }
+    },
+    {
+     "attempt": 13,
+     "success": false,
+     "steps": 400,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.175,
+       0.392,
+       1.097
+      ],
+      "eef_quat": [
+       0.997,
+       -0.0,
+       0.059,
+       -0.044
+      ],
+      "gripper_qpos": [
+       0.026,
+       -0.023
+      ],
+      "object_pos": [
+       0.182,
+       0.391,
+       1.086
+      ],
+      "object_quat": [
+       -0.012,
+       -0.069,
+       0.75,
+       0.658
+      ],
+      "target_pos": [
+       0.198,
+       0.402,
+       0.8
+      ]
+     }
+    },
+    {
+     "attempt": 14,
+     "success": false,
+     "steps": 400,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.174,
+       0.392,
+       1.098
+      ],
+      "eef_quat": [
+       0.997,
+       -0.001,
+       0.057,
+       -0.043
+      ],
+      "gripper_qpos": [
+       0.026,
+       -0.023
+      ],
+      "object_pos": [
+       0.182,
+       0.392,
+       1.084
+      ],
+      "object_quat": [
+       -0.036,
+       -0.058,
+       0.945,
+       0.321
+      ],
+      "target_pos": [
+       0.198,
+       0.402,
+       0.8
+      ]
+     }
+    },
+    {
+     "attempt": 15,
+     "success": false,
+     "steps": 400,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.176,
+       0.392,
+       1.096
+      ],
+      "eef_quat": [
+       0.997,
+       -0.001,
+       0.06,
+       -0.046
+      ],
+      "gripper_qpos": [
+       0.027,
+       -0.023
+      ],
+      "object_pos": [
+       0.182,
+       0.391,
+       1.084
+      ],
+      "object_quat": [
+       0.014,
+       -0.074,
+       0.441,
+       0.895
+      ],
+      "target_pos": [
+       0.198,
+       0.402,
+       0.8
+      ]
+     }
+    },
+    {
+     "attempt": 16,
+     "success": false,
+     "steps": 400,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.176,
+       0.391,
+       1.097
+      ],
+      "eef_quat": [
+       0.997,
+       -0.0,
+       0.06,
+       -0.045
+      ],
+      "gripper_qpos": [
+       0.027,
+       -0.023
+      ],
+      "object_pos": [
+       0.182,
+       0.391,
+       1.081
+      ],
+      "object_quat": [
+       0.024,
+       -0.069,
+       0.32,
+       0.945
+      ],
+      "target_pos": [
+       0.198,
+       0.402,
+       0.8
+      ]
+     }
+    },
+    {
+     "attempt": 17,
+     "success": false,
+     "steps": 400,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.176,
+       0.392,
+       1.096
+      ],
+      "eef_quat": [
+       0.997,
+       -0.001,
+       0.06,
+       -0.045
+      ],
+      "gripper_qpos": [
+       0.027,
+       -0.023
+      ],
+      "object_pos": [
+       0.182,
+       0.391,
+       1.082
+      ],
+      "object_quat": [
+       -0.073,
+       -0.015,
+       0.895,
+       -0.44
+      ],
+      "target_pos": [
+       0.198,
+       0.402,
+       0.8
+      ]
+     }
+    },
+    {
+     "attempt": 18,
+     "success": false,
+     "steps": 400,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.176,
+       0.392,
+       1.097
+      ],
+      "eef_quat": [
+       0.997,
+       -0.0,
+       0.06,
+       -0.045
+      ],
+      "gripper_qpos": [
+       0.026,
+       -0.023
+      ],
+      "object_pos": [
+       0.182,
+       0.391,
+       1.084
+      ],
+      "object_quat": [
+       0.024,
+       -0.068,
+       0.32,
+       0.945
+      ],
+      "target_pos": [
+       0.198,
+       0.402,
+       0.8
+      ]
+     }
+    },
+    {
+     "attempt": 19,
+     "success": false,
+     "steps": 400,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.176,
+       0.392,
+       1.097
+      ],
+      "eef_quat": [
+       0.997,
+       -0.001,
+       0.06,
+       -0.046
+      ],
+      "gripper_qpos": [
+       0.027,
+       -0.023
+      ],
+      "object_pos": [
+       0.181,
+       0.391,
+       1.084
+      ],
+      "object_quat": [
+       -0.013,
+       -0.073,
+       0.749,
+       0.658
+      ],
+      "target_pos": [
+       0.198,
+       0.402,
+       0.8
+      ]
+     }
+    }
+   ]
+  }
+ },
+ {
+  "version": 2,
+  "model_call": {
+   "seconds": 57.2,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 5603,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 6983,
+    "output_tokens_details": {
+     "thinking_tokens": 2828
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 5603,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 6983,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 5603,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 5603
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "reported_cost_usd": 0.18449200000000002
+  },
+  "dev_seconds": 41.5,
+  "result": {
+   "attempts": 20,
+   "successes": 20,
+   "log": [
+    {
+     "attempt": 0,
+     "success": true,
+     "steps": 163,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.146,
+       0.349,
+       0.907
+      ],
+      "eef_quat": [
+       1.0,
+       -0.0,
+       0.005,
+       -0.003
+      ],
+      "gripper_qpos": [
+       0.038,
+       -0.039
+      ],
+      "object_pos": [
+       0.147,
+       0.348,
+       0.86
+      ],
+      "object_quat": [
+       -0.001,
+       -0.0,
+       0.993,
+       0.118
+      ],
+      "target_pos": [
+       0.198,
+       0.402,
+       0.8
+      ]
+     }
+    },
+    {
+     "attempt": 1,
+     "success": true,
+     "steps": 164,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.147,
+       0.348,
+       0.905
+      ],
+      "eef_quat": [
+       1.0,
+       -0.001,
+       0.009,
+       -0.006
+      ],
+      "gripper_qpos": [
+       0.038,
+       -0.039
+      ],
+      "object_pos": [
+       0.15,
+       0.349,
+       0.86
+      ],
+      "object_quat": [
+       0.001,
+       0.001,
+       0.961,
+       -0.276
+      ],
+      "target_pos": [
+       0.198,
+       0.402,
+       0.8
+      ]
+     }
+    },
+    {
+     "attempt": 2,
+     "success": true,
+     "steps": 156,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.146,
+       0.348,
+       0.906
+      ],
+      "eef_quat": [
+       1.0,
+       -0.0,
+       0.005,
+       -0.004
+      ],
+      "gripper_qpos": [
+       0.038,
+       -0.039
+      ],
+      "object_pos": [
+       0.147,
+       0.347,
+       0.86
+      ],
+      "object_quat": [
+       0.0,
+       0.0,
+       0.947,
+       -0.321
+      ],
+      "target_pos": [
+       0.198,
+       0.402,
+       0.8
+      ]
+     }
+    },
+    {
+     "attempt": 3,
+     "success": true,
+     "steps": 164,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.142,
+       0.349,
+       0.908
+      ],
+      "eef_quat": [
+       1.0,
+       -0.0,
+       0.001,
+       -0.001
+      ],
+      "gripper_qpos": [
+       0.039,
+       -0.039
+      ],
+      "object_pos": [
+       0.148,
+       0.348,
+       0.86
+      ],
+      "object_quat": [
+       0.0,
+       -0.0,
+       0.947,
+       -0.321
+      ],
+      "target_pos": [
+       0.198,
+       0.402,
+       0.8
+      ]
+     }
+    },
+    {
+     "attempt": 4,
+     "success": true,
+     "steps": 171,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.145,
+       0.349,
+       0.904
+      ],
+      "eef_quat": [
+       1.0,
+       -0.0,
+       0.0,
+       -0.0
+      ],
+      "gripper_qpos": [
+       0.038,
+       -0.039
+      ],
+      "object_pos": [
+       0.147,
+       0.347,
+       0.86
+      ],
+      "object_quat": [
+       0.001,
+       0.0,
+       0.195,
+       0.981
+      ],
+      "target_pos": [
+       0.198,
+       0.402,
+       0.8
+      ]
+     }
+    },
+    {
+     "attempt": 5,
+     "success": true,
+     "steps": 155,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.146,
+       0.349,
+       0.907
+      ],
+      "eef_quat": [
+       1.0,
+       -0.0,
+       0.002,
+       -0.001
+      ],
+      "gripper_qpos": [
+       0.038,
+       -0.039
+      ],
+      "object_pos": [
+       0.148,
+       0.347,
+       0.86
+      ],
+      "object_quat": [
+       -0.0,
+       -0.001,
+       0.947,
+       -0.321
+      ],
+      "target_pos": [
+       0.198,
+       0.402,
+       0.8
+      ]
+     }
+    },
+    {
+     "attempt": 6,
+     "success": true,
+     "steps": 161,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.145,
+       0.349,
+       0.905
+      ],
+      "eef_quat": [
+       1.0,
+       -0.0,
+       0.0,
+       -0.0
+      ],
+      "gripper_qpos": [
+       0.038,
+       -0.039
+      ],
+      "object_pos": [
+       0.148,
+       0.347,
+       0.86
+      ],
+      "object_quat": [
+       -0.0,
+       -0.001,
+       0.947,
+       -0.321
+      ],
+      "target_pos": [
+       0.198,
+       0.402,
+       0.8
+      ]
+     }
+    },
+    {
+     "attempt": 7,
+     "success": true,
+     "steps": 154,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.147,
+       0.348,
+       0.906
+      ],
+      "eef_quat": [
+       1.0,
+       -0.001,
+       0.009,
+       -0.006
+      ],
+      "gripper_qpos": [
+       0.038,
+       -0.039
+      ],
+      "object_pos": [
+       0.151,
+       0.349,
+       0.86
+      ],
+      "object_quat": [
+       0.001,
+       -0.001,
+       0.576,
+       0.817
+      ],
+      "target_pos": [
+       0.198,
+       0.402,
+       0.8
+      ]
+     }
+    },
+    {
+     "attempt": 8,
+     "success": true,
+     "steps": 162,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.142,
+       0.349,
+       0.907
+      ],
+      "eef_quat": [
+       1.0,
+       -0.0,
+       0.002,
+       -0.001
+      ],
+      "gripper_qpos": [
+       0.039,
+       -0.039
+      ],
+      "object_pos": [
+       0.148,
+       0.348,
+       0.86
+      ],
+      "object_quat": [
+       -0.0,
+       0.001,
+       0.556,
+       -0.831
+      ],
+      "target_pos": [
+       0.198,
+       0.402,
+       0.8
+      ]
+     }
+    },
+    {
+     "attempt": 9,
+     "success": true,
+     "steps": 156,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.145,
+       0.349,
+       0.903
+      ],
+      "eef_quat": [
+       1.0,
+       -0.0,
+       -0.003,
+       0.002
+      ],
+      "gripper_qpos": [
+       0.038,
+       -0.039
+      ],
+      "object_pos": [
+       0.147,
+       0.347,
+       0.86
+      ],
+      "object_quat": [
+       0.0,
+       -0.001,
+       0.195,
+       -0.981
+      ],
+      "target_pos": [
+       0.198,
+       0.402,
+       0.8
+      ]
+     }
+    },
+    {
+     "attempt": 10,
+     "success": true,
+     "steps": 139,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.145,
+       0.348,
+       0.91
+      ],
+      "eef_quat": [
+       1.0,
+       -0.0,
+       0.001,
+       -0.001
+      ],
+      "gripper_qpos": [
+       0.039,
+       -0.039
+      ],
+      "object_pos": [
+       0.148,
+       0.348,
+       0.86
+      ],
+      "object_quat": [
+       0.001,
+       0.0,
+       0.26,
+       0.965
+      ],
+      "target_pos": [
+       0.198,
+       0.402,
+       0.8
+      ]
+     }
+    },
+    {
+     "attempt": 11,
+     "success": true,
+     "steps": 178,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.147,
+       0.348,
+       0.913
+      ],
+      "eef_quat": [
+       1.0,
+       -0.0,
+       0.003,
+       -0.002
+      ],
+      "gripper_qpos": [
+       0.039,
+       -0.039
+      ],
+      "object_pos": [
+       0.148,
+       0.348,
+       0.86
+      ],
+      "object_quat": [
+       -0.001,
+       0.0,
+       0.195,
+       0.981
+      ],
+      "target_pos": [
+       0.198,
+       0.402,
+       0.8
+      ]
+     }
+    },
+    {
+     "attempt": 12,
+     "success": true,
+     "steps": 160,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.146,
+       0.349,
+       0.906
+      ],
+      "eef_quat": [
+       1.0,
+       -0.0,
+       0.001,
+       -0.001
+      ],
+      "gripper_qpos": [
+       0.038,
+       -0.039
+      ],
+      "object_pos": [
+       0.148,
+       0.347,
+       0.86
+      ],
+      "object_quat": [
+       0.001,
+       -0.0,
+       0.899,
+       0.437
+      ],
+      "target_pos": [
+       0.198,
+       0.402,
+       0.8
+      ]
+     }
+    },
+    {
+     "attempt": 13,
+     "success": true,
+     "steps": 136,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.146,
+       0.349,
+       0.91
+      ],
+      "eef_quat": [
+       1.0,
+       -0.0,
+       -0.0,
+       -0.0
+      ],
+      "gripper_qpos": [
+       0.039,
+       -0.039
+      ],
+      "object_pos": [
+       0.15,
+       0.348,
+       0.86
+      ],
+      "object_quat": [
+       -0.0,
+       0.001,
+       0.72,
+       0.694
+      ],
+      "target_pos": [
+       0.198,
+       0.402,
+       0.8
+      ]
+     }
+    },
+    {
+     "attempt": 14,
+     "success": true,
+     "steps": 173,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.142,
+       0.349,
+       0.904
+      ],
+      "eef_quat": [
+       1.0,
+       -0.0,
+       0.001,
+       -0.001
+      ],
+      "gripper_qpos": [
+       0.038,
+       -0.039
+      ],
+      "object_pos": [
+       0.148,
+       0.348,
+       0.86
+      ],
+      "object_quat": [
+       0.0,
+       0.001,
+       0.947,
+       0.322
+      ],
+      "target_pos": [
+       0.198,
+       0.402,
+       0.8
+      ]
+     }
+    },
+    {
+     "attempt": 15,
+     "success": true,
+     "steps": 176,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.145,
+       0.349,
+       0.904
+      ],
+      "eef_quat": [
+       1.0,
+       -0.0,
+       -0.001,
+       0.001
+      ],
+      "gripper_qpos": [
+       0.038,
+       -0.039
+      ],
+      "object_pos": [
+       0.147,
+       0.347,
+       0.86
+      ],
+      "object_quat": [
+       0.001,
+       -0.0,
+       0.442,
+       0.897
+      ],
+      "target_pos": [
+       0.198,
+       0.402,
+       0.8
+      ]
+     }
+    },
+    {
+     "attempt": 16,
+     "success": true,
+     "steps": 176,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.146,
+       0.348,
+       0.903
+      ],
+      "eef_quat": [
+       1.0,
+       -0.0,
+       0.004,
+       -0.003
+      ],
+      "gripper_qpos": [
+       0.038,
+       -0.038
+      ],
+      "object_pos": [
+       0.148,
+       0.348,
+       0.86
+      ],
+      "object_quat": [
+       -0.0,
+       -0.001,
+       0.321,
+       0.947
+      ],
+      "target_pos": [
+       0.198,
+       0.402,
+       0.8
+      ]
+     }
+    },
+    {
+     "attempt": 17,
+     "success": true,
+     "steps": 167,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.146,
+       0.349,
+       0.905
+      ],
+      "eef_quat": [
+       1.0,
+       -0.0,
+       0.004,
+       -0.003
+      ],
+      "gripper_qpos": [
+       0.038,
+       -0.039
+      ],
+      "object_pos": [
+       0.148,
+       0.348,
+       0.86
+      ],
+      "object_quat": [
+       0.0,
+       0.001,
+       0.897,
+       -0.442
+      ],
+      "target_pos": [
+       0.198,
+       0.402,
+       0.8
+      ]
+     }
+    },
+    {
+     "attempt": 18,
+     "success": true,
+     "steps": 144,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.144,
+       0.348,
+       0.911
+      ],
+      "eef_quat": [
+       1.0,
+       -0.0,
+       0.002,
+       -0.001
+      ],
+      "gripper_qpos": [
+       0.039,
+       -0.039
+      ],
+      "object_pos": [
+       0.148,
+       0.348,
+       0.86
+      ],
+      "object_quat": [
+       -0.0,
+       0.001,
+       0.321,
+       0.947
+      ],
+      "target_pos": [
+       0.198,
+       0.402,
+       0.8
+      ]
+     }
+    },
+    {
+     "attempt": 19,
+     "success": true,
+     "steps": 164,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.145,
+       0.348,
+       0.905
+      ],
+      "eef_quat": [
+       1.0,
+       -0.001,
+       0.009,
+       -0.007
+      ],
+      "gripper_qpos": [
+       0.038,
+       -0.039
+      ],
+      "object_pos": [
+       0.149,
+       0.348,
+       0.86
+      ],
+      "object_quat": [
+       -0.0,
+       0.001,
+       0.752,
+       0.659
+      ],
+      "target_pos": [
+       0.198,
+       0.402,
+       0.8
+      ]
+     }
+    }
+   ]
+  }
+ }
+]

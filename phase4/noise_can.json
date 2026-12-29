@@ -1,0 +1,27 @@
+{
+ "development": {
+  "0.2": {
+   "a": 20,
+   "b": 20,
+   "c": 20
+  }
+ },
+ "collection": {
+  "a": {
+   "attempts": 300,
+   "successes": 297,
+   "frames": 59801
+  },
+  "b": {
+   "attempts": 300,
+   "successes": 296,
+   "frames": 51474
+  },
+  "c": {
+   "attempts": 300,
+   "successes": 294,
+   "frames": 53361
+  }
+ },
+ "sigma": 0.2
+}

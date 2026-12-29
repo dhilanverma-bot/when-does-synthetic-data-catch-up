@@ -1,0 +1,10 @@
+can -4.1 t-interval -9.42 1.22 exact sign-flip p 0.1094 differences [-1.0, -6.0, 1.7, 0.3, -2.7, 1.0, -12.3, 3.0, -21.0, -4.0]
+square 5.33 t-interval 0.46 10.2 exact sign-flip p 0.041 differences [10.3, 12.0, 8.7, 11.3, 3.7, -2.3, 0.7, 13.3, -6.7, 2.3]
+comparisons checked: 24 largest mean discrepancy: 1.4210854715202004e-14
+human can runs 10 frames [20867] demos 180 180 selected-step median 40000 train cpu h 9.4
+human square runs 10 frames [27121] demos 180 180 selected-step median 100000 train cpu h 9.2
+ctrl can runs 30 frames [20867] demos 103 131 selected-step median 400000 train cpu h 28.1
+ctrl square runs 30 frames [27121] demos 124 155 selected-step median 400000 train cpu h 28.3
+noisy can runs 15 frames [20867] demos 103 121 selected-step median 100000 train cpu h 12.5
+noisy square runs 15 frames [27121] demos 113 150 selected-step median 300000 train cpu h 12.5
+total train cpu h 270.7

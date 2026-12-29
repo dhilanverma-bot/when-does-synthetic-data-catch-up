@@ -1,0 +1,1858 @@
+[
+ {
+  "version": 1,
+  "model_call": {
+   "seconds": 89.3,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 1451,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 10315,
+    "output_tokens_details": {
+     "thinking_tokens": 5294
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 1451,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 10315,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 1451,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 1451
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "reported_cost_usd": 0.217916
+  },
+  "dev_seconds": 88.7,
+  "result": {
+   "attempts": 20,
+   "successes": 12,
+   "log": [
+    {
+     "attempt": 0,
+     "success": true,
+     "steps": 194,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.225,
+       0.043,
+       0.862
+      ],
+      "eef_quat": [
+       0.708,
+       0.706,
+       0.015,
+       0.012
+      ],
+      "gripper_qpos": [
+       0.015,
+       -0.015
+      ],
+      "object_pos": [
+       0.224,
+       0.1,
+       0.863
+      ],
+      "object_quat": [
+       -0.014,
+       0.013,
+       0.707,
+       -0.707
+      ],
+      "handle_pos": [
+       0.224,
+       0.046,
+       0.863
+      ],
+      "peg_pos": [
+       0.23,
+       0.1,
+       0.85
+      ]
+     }
+    },
+    {
+     "attempt": 1,
+     "success": true,
+     "steps": 197,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.225,
+       0.043,
+       0.863
+      ],
+      "eef_quat": [
+       0.708,
+       0.706,
+       0.015,
+       0.012
+      ],
+      "gripper_qpos": [
+       0.015,
+       -0.015
+      ],
+      "object_pos": [
+       0.224,
+       0.1,
+       0.863
+      ],
+      "object_quat": [
+       -0.014,
+       0.013,
+       0.707,
+       -0.707
+      ],
+      "handle_pos": [
+       0.224,
+       0.046,
+       0.863
+      ],
+      "peg_pos": [
+       0.23,
+       0.1,
+       0.85
+      ]
+     }
+    },
+    {
+     "attempt": 2,
+     "success": true,
+     "steps": 188,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.225,
+       0.042,
+       0.868
+      ],
+      "eef_quat": [
+       0.708,
+       0.706,
+       0.015,
+       0.008
+      ],
+      "gripper_qpos": [
+       0.015,
+       -0.015
+      ],
+      "object_pos": [
+       0.225,
+       0.1,
+       0.869
+      ],
+      "object_quat": [
+       -0.013,
+       0.012,
+       0.707,
+       -0.707
+      ],
+      "handle_pos": [
+       0.225,
+       0.046,
+       0.868
+      ],
+      "peg_pos": [
+       0.23,
+       0.1,
+       0.85
+      ]
+     }
+    },
+    {
+     "attempt": 3,
+     "success": true,
+     "steps": 171,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.219,
+       0.151,
+       0.865
+      ],
+      "eef_quat": [
+       0.711,
+       0.701,
+       0.042,
+       0.03
+      ],
+      "gripper_qpos": [
+       0.019,
+       -0.011
+      ],
+      "object_pos": [
+       0.224,
+       0.098,
+       0.864
+      ],
+      "object_quat": [
+       -0.031,
+       -0.042,
+       0.713,
+       0.699
+      ],
+      "handle_pos": [
+       0.223,
+       0.152,
+       0.865
+      ],
+      "peg_pos": [
+       0.23,
+       0.1,
+       0.85
+      ]
+     }
+    },
+    {
+     "attempt": 4,
+     "success": false,
+     "steps": 400,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.261,
+       0.097,
+       0.983
+      ],
+      "eef_quat": [
+       0.998,
+       -0.002,
+       0.056,
+       -0.007
+      ],
+      "gripper_qpos": [
+       0.015,
+       -0.015
+      ],
+      "object_pos": [
+       0.208,
+       0.098,
+       0.977
+      ],
+      "object_quat": [
+       0.007,
+       -0.054,
+       -0.0,
+       0.999
+      ],
+      "handle_pos": [
+       0.261,
+       0.097,
+       0.983
+      ],
+      "peg_pos": [
+       0.23,
+       0.1,
+       0.85
+      ]
+     }
+    },
+    {
+     "attempt": 5,
+     "success": true,
+     "steps": 155,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.22,
+       0.153,
+       0.868
+      ],
+      "eef_quat": [
+       0.699,
+       -0.713,
+       0.026,
+       -0.037
+      ],
+      "gripper_qpos": [
+       0.013,
+       -0.018
+      ],
+      "object_pos": [
+       0.224,
+       0.098,
+       0.868
+      ],
+      "object_quat": [
+       -0.027,
+       -0.038,
+       0.712,
+       0.7
+      ],
+      "handle_pos": [
+       0.223,
+       0.152,
+       0.869
+      ],
+      "peg_pos": [
+       0.23,
+       0.1,
+       0.85
+      ]
+     }
+    },
+    {
+     "attempt": 6,
+     "success": false,
+     "steps": 400,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.259,
+       0.097,
+       0.982
+      ],
+      "eef_quat": [
+       0.998,
+       -0.002,
+       0.054,
+       -0.007
+      ],
+      "gripper_qpos": [
+       0.015,
+       -0.015
+      ],
+      "object_pos": [
+       0.206,
+       0.098,
+       0.976
+      ],
+      "object_quat": [
+       -0.007,
+       0.054,
+       0.001,
+       -0.999
+      ],
+      "handle_pos": [
+       0.26,
+       0.097,
+       0.982
+      ],
+      "peg_pos": [
+       0.23,
+       0.1,
+       0.85
+      ]
+     }
+    },
+    {
+     "attempt": 7,
+     "success": true,
+     "steps": 155,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.225,
+       0.045,
+       0.862
+      ],
+      "eef_quat": [
+       0.706,
+       -0.708,
+       0.013,
+       -0.014
+      ],
+      "gripper_qpos": [
+       0.015,
+       -0.015
+      ],
+      "object_pos": [
+       0.225,
+       0.1,
+       0.862
+      ],
+      "object_quat": [
+       -0.014,
+       0.013,
+       0.707,
+       -0.707
+      ],
+      "handle_pos": [
+       0.225,
+       0.046,
+       0.862
+      ],
+      "peg_pos": [
+       0.23,
+       0.1,
+       0.85
+      ]
+     }
+    },
+    {
+     "attempt": 8,
+     "success": true,
+     "steps": 193,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.225,
+       0.045,
+       0.862
+      ],
+      "eef_quat": [
+       0.708,
+       0.706,
+       0.013,
+       0.014
+      ],
+      "gripper_qpos": [
+       0.015,
+       -0.015
+      ],
+      "object_pos": [
+       0.225,
+       0.1,
+       0.862
+      ],
+      "object_quat": [
+       -0.014,
+       0.013,
+       0.707,
+       -0.707
+      ],
+      "handle_pos": [
+       0.225,
+       0.046,
+       0.862
+      ],
+      "peg_pos": [
+       0.23,
+       0.1,
+       0.85
+      ]
+     }
+    },
+    {
+     "attempt": 9,
+     "success": false,
+     "steps": 400,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.26,
+       0.098,
+       0.983
+      ],
+      "eef_quat": [
+       0.998,
+       -0.002,
+       0.056,
+       -0.007
+      ],
+      "gripper_qpos": [
+       0.015,
+       -0.015
+      ],
+      "object_pos": [
+       0.208,
+       0.098,
+       0.977
+      ],
+      "object_quat": [
+       -0.007,
+       0.055,
+       0.001,
+       -0.998
+      ],
+      "handle_pos": [
+       0.261,
+       0.098,
+       0.983
+      ],
+      "peg_pos": [
+       0.23,
+       0.1,
+       0.85
+      ]
+     }
+    },
+    {
+     "attempt": 10,
+     "success": false,
+     "steps": 400,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.26,
+       0.097,
+       0.983
+      ],
+      "eef_quat": [
+       0.998,
+       -0.002,
+       0.056,
+       -0.007
+      ],
+      "gripper_qpos": [
+       0.015,
+       -0.015
+      ],
+      "object_pos": [
+       0.208,
+       0.097,
+       0.977
+      ],
+      "object_quat": [
+       -0.007,
+       0.055,
+       0.0,
+       -0.998
+      ],
+      "handle_pos": [
+       0.261,
+       0.097,
+       0.982
+      ],
+      "peg_pos": [
+       0.23,
+       0.1,
+       0.85
+      ]
+     }
+    },
+    {
+     "attempt": 11,
+     "success": true,
+     "steps": 177,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.173,
+       0.1,
+       0.867
+      ],
+      "eef_quat": [
+       1.0,
+       -0.002,
+       -0.001,
+       -0.001
+      ],
+      "gripper_qpos": [
+       0.015,
+       -0.015
+      ],
+      "object_pos": [
+       0.229,
+       0.1,
+       0.865
+      ],
+      "object_quat": [
+       -0.003,
+       -0.001,
+       1.0,
+       0.0
+      ],
+      "handle_pos": [
+       0.175,
+       0.1,
+       0.865
+      ],
+      "peg_pos": [
+       0.23,
+       0.1,
+       0.85
+      ]
+     }
+    },
+    {
+     "attempt": 12,
+     "success": true,
+     "steps": 164,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.17,
+       0.1,
+       0.864
+      ],
+      "eef_quat": [
+       1.0,
+       -0.002,
+       0.007,
+       -0.001
+      ],
+      "gripper_qpos": [
+       0.015,
+       -0.015
+      ],
+      "object_pos": [
+       0.229,
+       0.1,
+       0.864
+      ],
+      "object_quat": [
+       -0.002,
+       -0.001,
+       1.0,
+       0.0
+      ],
+      "handle_pos": [
+       0.175,
+       0.1,
+       0.864
+      ],
+      "peg_pos": [
+       0.23,
+       0.1,
+       0.85
+      ]
+     }
+    },
+    {
+     "attempt": 13,
+     "success": false,
+     "steps": 400,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.261,
+       0.098,
+       0.983
+      ],
+      "eef_quat": [
+       0.998,
+       -0.002,
+       0.057,
+       -0.007
+      ],
+      "gripper_qpos": [
+       0.015,
+       -0.015
+      ],
+      "object_pos": [
+       0.208,
+       0.098,
+       0.977
+      ],
+      "object_quat": [
+       0.007,
+       -0.055,
+       -0.0,
+       0.998
+      ],
+      "handle_pos": [
+       0.262,
+       0.098,
+       0.983
+      ],
+      "peg_pos": [
+       0.23,
+       0.1,
+       0.85
+      ]
+     }
+    },
+    {
+     "attempt": 14,
+     "success": true,
+     "steps": 147,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.22,
+       0.152,
+       0.87
+      ],
+      "eef_quat": [
+       0.702,
+       -0.711,
+       0.026,
+       -0.037
+      ],
+      "gripper_qpos": [
+       0.013,
+       -0.018
+      ],
+      "object_pos": [
+       0.224,
+       0.098,
+       0.869
+      ],
+      "object_quat": [
+       -0.027,
+       -0.037,
+       0.711,
+       0.701
+      ],
+      "handle_pos": [
+       0.223,
+       0.152,
+       0.87
+      ],
+      "peg_pos": [
+       0.23,
+       0.1,
+       0.85
+      ]
+     }
+    },
+    {
+     "attempt": 15,
+     "success": false,
+     "steps": 400,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.261,
+       0.098,
+       0.983
+      ],
+      "eef_quat": [
+       0.998,
+       -0.002,
+       0.057,
+       -0.007
+      ],
+      "gripper_qpos": [
+       0.015,
+       -0.015
+      ],
+      "object_pos": [
+       0.208,
+       0.098,
+       0.977
+      ],
+      "object_quat": [
+       0.007,
+       -0.055,
+       -0.0,
+       0.998
+      ],
+      "handle_pos": [
+       0.262,
+       0.098,
+       0.983
+      ],
+      "peg_pos": [
+       0.23,
+       0.1,
+       0.85
+      ]
+     }
+    },
+    {
+     "attempt": 16,
+     "success": true,
+     "steps": 164,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.168,
+       0.1,
+       0.863
+      ],
+      "eef_quat": [
+       1.0,
+       -0.001,
+       0.011,
+       -0.001
+      ],
+      "gripper_qpos": [
+       0.015,
+       -0.015
+      ],
+      "object_pos": [
+       0.229,
+       0.1,
+       0.864
+      ],
+      "object_quat": [
+       -0.002,
+       -0.001,
+       1.0,
+       -0.0
+      ],
+      "handle_pos": [
+       0.175,
+       0.1,
+       0.864
+      ],
+      "peg_pos": [
+       0.23,
+       0.1,
+       0.85
+      ]
+     }
+    },
+    {
+     "attempt": 17,
+     "success": false,
+     "steps": 400,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.26,
+       0.097,
+       0.982
+      ],
+      "eef_quat": [
+       0.999,
+       -0.002,
+       0.054,
+       -0.007
+      ],
+      "gripper_qpos": [
+       0.015,
+       -0.015
+      ],
+      "object_pos": [
+       0.207,
+       0.097,
+       0.976
+      ],
+      "object_quat": [
+       -0.007,
+       0.055,
+       0.0,
+       -0.998
+      ],
+      "handle_pos": [
+       0.26,
+       0.097,
+       0.982
+      ],
+      "peg_pos": [
+       0.23,
+       0.1,
+       0.85
+      ]
+     }
+    },
+    {
+     "attempt": 18,
+     "success": true,
+     "steps": 199,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.225,
+       0.044,
+       0.864
+      ],
+      "eef_quat": [
+       0.708,
+       0.706,
+       0.014,
+       0.013
+      ],
+      "gripper_qpos": [
+       0.015,
+       -0.015
+      ],
+      "object_pos": [
+       0.225,
+       0.1,
+       0.865
+      ],
+      "object_quat": [
+       -0.014,
+       0.013,
+       0.707,
+       -0.707
+      ],
+      "handle_pos": [
+       0.225,
+       0.046,
+       0.864
+      ],
+      "peg_pos": [
+       0.23,
+       0.1,
+       0.85
+      ]
+     }
+    },
+    {
+     "attempt": 19,
+     "success": false,
+     "steps": 400,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.261,
+       0.097,
+       0.983
+      ],
+      "eef_quat": [
+       0.998,
+       -0.002,
+       0.056,
+       -0.007
+      ],
+      "gripper_qpos": [
+       0.015,
+       -0.015
+      ],
+      "object_pos": [
+       0.208,
+       0.097,
+       0.977
+      ],
+      "object_quat": [
+       -0.007,
+       0.055,
+       0.0,
+       -0.998
+      ],
+      "handle_pos": [
+       0.261,
+       0.097,
+       0.983
+      ],
+      "peg_pos": [
+       0.23,
+       0.1,
+       0.85
+      ]
+     }
+    }
+   ]
+  }
+ },
+ {
+  "version": 2,
+  "model_call": {
+   "seconds": 95.5,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 7548,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 12094,
+    "output_tokens_details": {
+     "thinking_tokens": 5822
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 7548,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 12094,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 7548,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 7548
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "reported_cost_usd": 0.30227200000000004
+  },
+  "dev_seconds": 58.6,
+  "result": {
+   "attempts": 20,
+   "successes": 20,
+   "log": [
+    {
+     "attempt": 0,
+     "success": true,
+     "steps": 171,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.171,
+       0.1,
+       0.865
+      ],
+      "eef_quat": [
+       1.0,
+       -0.002,
+       0.003,
+       -0.001
+      ],
+      "gripper_qpos": [
+       0.015,
+       -0.015
+      ],
+      "object_pos": [
+       0.228,
+       0.1,
+       0.866
+      ],
+      "object_quat": [
+       -0.003,
+       -0.001,
+       1.0,
+       0.0
+      ],
+      "handle_pos": [
+       0.174,
+       0.1,
+       0.865
+      ],
+      "peg_pos": [
+       0.23,
+       0.1,
+       0.85
+      ]
+     }
+    },
+    {
+     "attempt": 1,
+     "success": true,
+     "steps": 172,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.172,
+       0.1,
+       0.864
+      ],
+      "eef_quat": [
+       1.0,
+       -0.002,
+       0.003,
+       -0.001
+      ],
+      "gripper_qpos": [
+       0.015,
+       -0.015
+      ],
+      "object_pos": [
+       0.229,
+       0.1,
+       0.865
+      ],
+      "object_quat": [
+       -0.002,
+       -0.001,
+       1.0,
+       0.0
+      ],
+      "handle_pos": [
+       0.175,
+       0.1,
+       0.865
+      ],
+      "peg_pos": [
+       0.23,
+       0.1,
+       0.85
+      ]
+     }
+    },
+    {
+     "attempt": 2,
+     "success": true,
+     "steps": 171,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.171,
+       0.1,
+       0.865
+      ],
+      "eef_quat": [
+       1.0,
+       -0.002,
+       0.005,
+       -0.001
+      ],
+      "gripper_qpos": [
+       0.015,
+       -0.015
+      ],
+      "object_pos": [
+       0.228,
+       0.1,
+       0.866
+      ],
+      "object_quat": [
+       -0.003,
+       -0.001,
+       1.0,
+       0.0
+      ],
+      "handle_pos": [
+       0.174,
+       0.1,
+       0.865
+      ],
+      "peg_pos": [
+       0.23,
+       0.1,
+       0.85
+      ]
+     }
+    },
+    {
+     "attempt": 3,
+     "success": true,
+     "steps": 187,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.172,
+       0.1,
+       0.867
+      ],
+      "eef_quat": [
+       0.001,
+       1.0,
+       0.002,
+       0.007
+      ],
+      "gripper_qpos": [
+       0.015,
+       -0.015
+      ],
+      "object_pos": [
+       0.228,
+       0.1,
+       0.869
+      ],
+      "object_quat": [
+       -0.007,
+       -0.002,
+       1.0,
+       -0.0
+      ],
+      "handle_pos": [
+       0.174,
+       0.1,
+       0.868
+      ],
+      "peg_pos": [
+       0.23,
+       0.1,
+       0.85
+      ]
+     }
+    },
+    {
+     "attempt": 4,
+     "success": true,
+     "steps": 178,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.175,
+       0.1,
+       0.866
+      ],
+      "eef_quat": [
+       0.001,
+       1.0,
+       0.001,
+       0.0
+      ],
+      "gripper_qpos": [
+       0.015,
+       -0.015
+      ],
+      "object_pos": [
+       0.229,
+       0.1,
+       0.867
+      ],
+      "object_quat": [
+       -0.003,
+       -0.001,
+       1.0,
+       -0.0
+      ],
+      "handle_pos": [
+       0.175,
+       0.1,
+       0.866
+      ],
+      "peg_pos": [
+       0.23,
+       0.1,
+       0.85
+      ]
+     }
+    },
+    {
+     "attempt": 5,
+     "success": true,
+     "steps": 176,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.173,
+       0.1,
+       0.868
+      ],
+      "eef_quat": [
+       1.0,
+       -0.001,
+       0.008,
+       -0.001
+      ],
+      "gripper_qpos": [
+       0.015,
+       -0.015
+      ],
+      "object_pos": [
+       0.228,
+       0.1,
+       0.869
+      ],
+      "object_quat": [
+       -0.007,
+       -0.001,
+       1.0,
+       0.0
+      ],
+      "handle_pos": [
+       0.174,
+       0.1,
+       0.868
+      ],
+      "peg_pos": [
+       0.23,
+       0.1,
+       0.85
+      ]
+     }
+    },
+    {
+     "attempt": 6,
+     "success": true,
+     "steps": 202,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.174,
+       0.1,
+       0.866
+      ],
+      "eef_quat": [
+       1.0,
+       -0.002,
+       0.001,
+       -0.001
+      ],
+      "gripper_qpos": [
+       0.015,
+       -0.015
+      ],
+      "object_pos": [
+       0.229,
+       0.1,
+       0.867
+      ],
+      "object_quat": [
+       -0.004,
+       -0.001,
+       1.0,
+       0.0
+      ],
+      "handle_pos": [
+       0.175,
+       0.1,
+       0.867
+      ],
+      "peg_pos": [
+       0.23,
+       0.1,
+       0.85
+      ]
+     }
+    },
+    {
+     "attempt": 7,
+     "success": true,
+     "steps": 197,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.174,
+       0.1,
+       0.868
+      ],
+      "eef_quat": [
+       1.0,
+       -0.002,
+       -0.001,
+       -0.001
+      ],
+      "gripper_qpos": [
+       0.015,
+       -0.015
+      ],
+      "object_pos": [
+       0.229,
+       0.1,
+       0.869
+      ],
+      "object_quat": [
+       -0.005,
+       -0.001,
+       1.0,
+       0.0
+      ],
+      "handle_pos": [
+       0.175,
+       0.1,
+       0.869
+      ],
+      "peg_pos": [
+       0.23,
+       0.1,
+       0.85
+      ]
+     }
+    },
+    {
+     "attempt": 8,
+     "success": true,
+     "steps": 175,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.171,
+       0.1,
+       0.866
+      ],
+      "eef_quat": [
+       1.0,
+       -0.002,
+       0.001,
+       -0.001
+      ],
+      "gripper_qpos": [
+       0.015,
+       -0.015
+      ],
+      "object_pos": [
+       0.228,
+       0.1,
+       0.867
+      ],
+      "object_quat": [
+       -0.003,
+       -0.001,
+       1.0,
+       0.0
+      ],
+      "handle_pos": [
+       0.174,
+       0.1,
+       0.867
+      ],
+      "peg_pos": [
+       0.23,
+       0.1,
+       0.85
+      ]
+     }
+    },
+    {
+     "attempt": 9,
+     "success": true,
+     "steps": 196,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.176,
+       0.1,
+       0.867
+      ],
+      "eef_quat": [
+       0.001,
+       1.0,
+       0.0,
+       -0.001
+      ],
+      "gripper_qpos": [
+       0.015,
+       -0.015
+      ],
+      "object_pos": [
+       0.23,
+       0.1,
+       0.867
+      ],
+      "object_quat": [
+       0.0,
+       0.0,
+       -1.0,
+       -0.0
+      ],
+      "handle_pos": [
+       0.176,
+       0.1,
+       0.867
+      ],
+      "peg_pos": [
+       0.23,
+       0.1,
+       0.85
+      ]
+     }
+    },
+    {
+     "attempt": 10,
+     "success": true,
+     "steps": 192,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.176,
+       0.1,
+       0.867
+      ],
+      "eef_quat": [
+       0.001,
+       1.0,
+       0.0,
+       -0.001
+      ],
+      "gripper_qpos": [
+       0.015,
+       -0.015
+      ],
+      "object_pos": [
+       0.23,
+       0.1,
+       0.867
+      ],
+      "object_quat": [
+       0.0,
+       0.0,
+       -1.0,
+       -0.0
+      ],
+      "handle_pos": [
+       0.176,
+       0.1,
+       0.867
+      ],
+      "peg_pos": [
+       0.23,
+       0.1,
+       0.85
+      ]
+     }
+    },
+    {
+     "attempt": 11,
+     "success": true,
+     "steps": 175,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.172,
+       0.1,
+       0.868
+      ],
+      "eef_quat": [
+       1.0,
+       -0.002,
+       -0.001,
+       -0.001
+      ],
+      "gripper_qpos": [
+       0.015,
+       -0.015
+      ],
+      "object_pos": [
+       0.228,
+       0.1,
+       0.867
+      ],
+      "object_quat": [
+       -0.003,
+       -0.001,
+       1.0,
+       0.0
+      ],
+      "handle_pos": [
+       0.174,
+       0.1,
+       0.867
+      ],
+      "peg_pos": [
+       0.23,
+       0.1,
+       0.85
+      ]
+     }
+    },
+    {
+     "attempt": 12,
+     "success": true,
+     "steps": 163,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.169,
+       0.1,
+       0.866
+      ],
+      "eef_quat": [
+       1.0,
+       -0.002,
+       0.011,
+       -0.001
+      ],
+      "gripper_qpos": [
+       0.015,
+       -0.015
+      ],
+      "object_pos": [
+       0.229,
+       0.1,
+       0.866
+      ],
+      "object_quat": [
+       -0.003,
+       -0.001,
+       1.0,
+       0.0
+      ],
+      "handle_pos": [
+       0.175,
+       0.1,
+       0.866
+      ],
+      "peg_pos": [
+       0.23,
+       0.1,
+       0.85
+      ]
+     }
+    },
+    {
+     "attempt": 13,
+     "success": true,
+     "steps": 175,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.175,
+       0.1,
+       0.867
+      ],
+      "eef_quat": [
+       0.001,
+       1.0,
+       0.001,
+       0.002
+      ],
+      "gripper_qpos": [
+       0.015,
+       -0.015
+      ],
+      "object_pos": [
+       0.228,
+       0.1,
+       0.868
+      ],
+      "object_quat": [
+       -0.004,
+       -0.001,
+       1.0,
+       -0.0
+      ],
+      "handle_pos": [
+       0.174,
+       0.1,
+       0.868
+      ],
+      "peg_pos": [
+       0.23,
+       0.1,
+       0.85
+      ]
+     }
+    },
+    {
+     "attempt": 14,
+     "success": true,
+     "steps": 171,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.172,
+       0.1,
+       0.864
+      ],
+      "eef_quat": [
+       1.0,
+       -0.002,
+       0.004,
+       -0.001
+      ],
+      "gripper_qpos": [
+       0.015,
+       -0.015
+      ],
+      "object_pos": [
+       0.229,
+       0.1,
+       0.864
+      ],
+      "object_quat": [
+       -0.002,
+       -0.001,
+       1.0,
+       0.0
+      ],
+      "handle_pos": [
+       0.175,
+       0.1,
+       0.864
+      ],
+      "peg_pos": [
+       0.23,
+       0.1,
+       0.85
+      ]
+     }
+    },
+    {
+     "attempt": 15,
+     "success": true,
+     "steps": 173,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.176,
+       0.1,
+       0.866
+      ],
+      "eef_quat": [
+       0.001,
+       1.0,
+       0.0,
+       -0.002
+      ],
+      "gripper_qpos": [
+       0.015,
+       -0.015
+      ],
+      "object_pos": [
+       0.23,
+       0.1,
+       0.866
+      ],
+      "object_quat": [
+       -0.001,
+       -0.0,
+       1.0,
+       -0.0
+      ],
+      "handle_pos": [
+       0.176,
+       0.1,
+       0.866
+      ],
+      "peg_pos": [
+       0.23,
+       0.1,
+       0.85
+      ]
+     }
+    },
+    {
+     "attempt": 16,
+     "success": true,
+     "steps": 163,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.167,
+       0.1,
+       0.864
+      ],
+      "eef_quat": [
+       1.0,
+       -0.001,
+       0.012,
+       -0.001
+      ],
+      "gripper_qpos": [
+       0.015,
+       -0.015
+      ],
+      "object_pos": [
+       0.229,
+       0.1,
+       0.864
+      ],
+      "object_quat": [
+       -0.002,
+       -0.001,
+       1.0,
+       -0.0
+      ],
+      "handle_pos": [
+       0.175,
+       0.1,
+       0.864
+      ],
+      "peg_pos": [
+       0.23,
+       0.1,
+       0.85
+      ]
+     }
+    },
+    {
+     "attempt": 17,
+     "success": true,
+     "steps": 203,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.174,
+       0.1,
+       0.868
+      ],
+      "eef_quat": [
+       1.0,
+       -0.002,
+       0.004,
+       -0.001
+      ],
+      "gripper_qpos": [
+       0.015,
+       -0.015
+      ],
+      "object_pos": [
+       0.229,
+       0.1,
+       0.869
+      ],
+      "object_quat": [
+       -0.004,
+       -0.001,
+       1.0,
+       0.0
+      ],
+      "handle_pos": [
+       0.175,
+       0.1,
+       0.869
+      ],
+      "peg_pos": [
+       0.23,
+       0.1,
+       0.85
+      ]
+     }
+    },
+    {
+     "attempt": 18,
+     "success": true,
+     "steps": 177,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.172,
+       0.1,
+       0.864
+      ],
+      "eef_quat": [
+       1.0,
+       -0.002,
+       0.002,
+       -0.001
+      ],
+      "gripper_qpos": [
+       0.015,
+       -0.015
+      ],
+      "object_pos": [
+       0.229,
+       0.1,
+       0.865
+      ],
+      "object_quat": [
+       -0.002,
+       -0.001,
+       1.0,
+       0.0
+      ],
+      "handle_pos": [
+       0.175,
+       0.1,
+       0.865
+      ],
+      "peg_pos": [
+       0.23,
+       0.1,
+       0.85
+      ]
+     }
+    },
+    {
+     "attempt": 19,
+     "success": true,
+     "steps": 195,
+     "error": null,
+     "end": {
+      "eef_pos": [
+       0.176,
+       0.1,
+       0.867
+      ],
+      "eef_quat": [
+       0.001,
+       1.0,
+       0.0,
+       -0.001
+      ],
+      "gripper_qpos": [
+       0.015,
+       -0.015
+      ],
+      "object_pos": [
+       0.23,
+       0.1,
+       0.867
+      ],
+      "object_quat": [
+       0.001,
+       0.0,
+       -1.0,
+       0.0
+      ],
+      "handle_pos": [
+       0.176,
+       0.1,
+       0.867
+      ],
+      "peg_pos": [
+       0.23,
+       0.1,
+       0.85
+      ]
+     }
+    }
+   ]
+  }
+ }
+]
