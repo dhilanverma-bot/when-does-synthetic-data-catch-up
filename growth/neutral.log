@@ -1,0 +1,29 @@
+original scores reproduced exactly: True
+rooms random 71.7 74.1
+rooms maps 72.3 79.1
+rooms maps verified - random +0.7 [-3.0, +4.3]
+rooms maps relabel - random +5.0 [+2.2, +7.7]
+rooms maps interaction +4.3 [-1.4, +10.0]
+rooms sonnet_programs 71.5 79.1
+rooms sonnet_programs verified - random -0.2 [-4.5, +4.1]
+rooms sonnet_programs relabel - random +5.0 [+3.4, +6.6]
+rooms sonnet_programs interaction +5.2 [+1.7, +8.6]
+rooms opus_programs 72.2 79.6
+rooms opus_programs verified - random +0.6 [-3.9, +5.0]
+rooms opus_programs relabel - random +5.5 [+2.8, +8.2]
+rooms opus_programs interaction +4.9 [-0.1, +10.0]
+rooms relabel - verified +6.1 [+3.6, +8.6]
+mazes random 73.0 76.3
+mazes maps 72.5 79.7
+mazes maps verified - random -0.5 [-4.6, +3.6]
+mazes maps relabel - random +3.4 [+0.1, +6.7]
+mazes maps interaction +3.9 [-2.0, +9.8]
+mazes sonnet_programs 69.2 79.9
+mazes sonnet_programs verified - random -3.8 [-8.7, +1.1]
+mazes sonnet_programs relabel - random +3.6 [+0.2, +6.9]
+mazes sonnet_programs interaction +7.4 [+1.1, +13.6]
+mazes opus_programs 68.6 80.1
+mazes opus_programs verified - random -4.4 [-10.7, +1.8]
+mazes opus_programs relabel - random +3.8 [+0.7, +6.9]
+mazes opus_programs interaction +8.3 [+1.8, +14.7]
+mazes relabel - verified +8.2 [+5.2, +11.2]

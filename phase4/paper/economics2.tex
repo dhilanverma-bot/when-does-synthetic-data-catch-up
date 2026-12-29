@@ -1,0 +1,15 @@
+\section{Economics of synthetic data: measured costs and reported market claims}\label{sec:econ2}
+\subsection{What we measured}
+\begin{table}[htbp]\centering\caption{Marginal generation cost of four programs (state data, one CPU core each).}\label{tab:genecon}\footnotesize\input{gen/p4_genecon}\end{table}
+Extrapolated in a straight line, which we have not tested, 1{,}000 simulated hours at these rates would take roughly 260 core-hours and 14~GB, and 10{,}000 hours ten times that. These are marginal costs only. They leave out building the simulator, tasks and success checks, writing programs for new tasks, human time (not measured), training, evaluation and verification; images would cost far more. More hours from one program are also not more information. We cannot yet state the cost of reaching a given verified success rate, which is the quantity a buyer would need.
+\subsection{What others report}
+The statements below are not ours and were not audited by us. Each is labeled by its kind. They motivate questions and support no finding of this study.
+\begin{itemize}
+\item \emph{Company statements.} Data vendors report fast revenue growth: Mercor's chief executive cited gross annualized revenue above \$2 billion, and micro1's above \$100 million in annual recurring revenue \cite{tcgrowth,tcmicro}. Gross run rates include expert pay and are not booked revenue.
+\item \emph{Audited filing.} One listed vendor, Innodata, reports that a single customer was about 58\% of its 2025 revenue and that customer agreements can generally be ended on 30 to 90 days' notice \cite{innodata}. It describes one firm, not private vendors or the market for reinforcement-learning environments.
+\item \emph{Analyst accounts.} Interview-based reports describe quarterly contracts for environments, few buyers per vendor, a premium for exclusive work, growing in-house building, and reward hacking and quality at scale as central problems \cite{epochenv,semianalysis}. One venture firm predicts that narrow environments will become a commodity \cite{wing}.
+\item \emph{Robotics programs.} Figure states a commitment of over \$1 billion to data and compute together, and Scale reports over 150{,}000 hours of physical-AI data delivered in 2025 \cite{figureindex,scaleera}. NVIDIA reports large synthetic trajectory generation and announces tooling that includes evaluation of training data \cite{groot,nvfactory}.
+\end{itemize}
+We found no reliable source for margins of private vendors, what AI laboratories spend, the size of the environment market, or the cost per verified useful example.
+\subsection{Where advantage might move}
+The hypothesis is that, if raw generation becomes easy, advantage moves toward faithful environments, independent verifiers, domain expertise, failure discovery, corrective generation and access to real outcomes. Short contracts, concentrated buyers and fast-changing model capabilities would matter for whether any such advantage lasts. Nothing in our experiments tests this.

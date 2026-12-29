@@ -1,0 +1,1 @@
+{"variant": "chunk", "task": "can", "arm": "h0", "seed": 1, "steps": 60000, "frames": 23207, "demos": 115, "test": {"lagged": 0.65}, "seconds": 1849}

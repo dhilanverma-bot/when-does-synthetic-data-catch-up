@@ -1,0 +1,15 @@
+landing_0     94.9  69.8  71.3 kept 1932 to90 [600, 1600, 800, 600, 800, 1200, 1000, 1200, 1000, 1200]
+landing_0.1   94.4  66.6  70.7 kept 1935 to90 [600, 1800, 800, 600, 1200, 1200, 1000, 1400, 1000, 1200]
+landing_0.3   87.9  40.8  62.6 kept 1944 to90 [1000, None, 1400, 1400, 1800, 2000, None, None, 1200, 1400]
+landing_1     27.1   0.1  19.8 kept 1976 to90 [None, None, None, None, None, None, None, None, None, None]
+direction     86.3  55.6  58.0 kept 2000 to90 [1400, None, None, 1000, None, None, None, None, 2000, None]
+passfail      93.0  55.7  66.2 kept 472 to90 [800, 2000, 1400, 600, 1800, 1800, 1200, 1800, 1200, 1600]
+oracle        95.8  64.8  72.6 kept 2000 to90 [400, 1200, 1000, 400, 800, 1200, 1000, 1000, 800, 1000]
+F1 landing-passfail +1.9 [+1.1, +2.7]
+F2 landing-direction +8.6 [+4.4, +12.8]
+F2 direction-passfail -6.7 [-10.7, -2.6]
+F3 landing-passfail at 400 +6.0 [+2.4, +9.5]
+F4 landing_0.3-passfail -5.1 [-9.0, -1.2]
+real 111.20
+user 414.39
+sys 2.82

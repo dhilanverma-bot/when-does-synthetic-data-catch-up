@@ -1,0 +1,27 @@
+held_out seed_only 53.0
+held_out random 81.5 84.2
+held_out maps 78.4 83.3
+held_out sonnet_programs 74.3 82.8
+held_out opus_programs 75.3 82.8
+held_out X1 relabel - verified +5.9 [+4.1, +7.7]
+held_out maps - random -2.0 [-3.8, -0.3]
+held_out sonnet_programs - random -4.3 [-6.9, -1.7]
+held_out opus_programs - random -3.8 [-6.9, -0.8]
+larger_map seed_only 41.9
+larger_map random 77.4 80.7
+larger_map maps 74.1 79.7
+larger_map sonnet_programs 69.3 79.0
+larger_map opus_programs 70.2 78.5
+larger_map X1 relabel - verified +6.7 [+4.3, +9.2]
+larger_map maps - random -2.1 [-4.4, +0.2]
+larger_map sonnet_programs - random -4.9 [-8.0, -1.9]
+larger_map opus_programs - random -4.7 [-8.0, -1.4]
+more_obstacles seed_only 35.5
+more_obstacles random 64.6 68.3
+more_obstacles maps 61.9 66.5
+more_obstacles sonnet_programs 56.9 66.5
+more_obstacles opus_programs 58.7 66.6
+more_obstacles X1 relabel - verified +6.4 [+4.7, +8.2]
+more_obstacles maps - random -2.2 [-4.1, -0.3]
+more_obstacles sonnet_programs - random -4.8 [-7.8, -1.8]
+more_obstacles opus_programs - random -3.8 [-6.7, -0.9]

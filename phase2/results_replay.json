@@ -1,0 +1,17 @@
+{
+ "lift": {
+  "demos": 20,
+  "replayed_success": 20,
+  "max_initial_obs_error": 1.1017753562270194e-07
+ },
+ "can": {
+  "demos": 20,
+  "replayed_success": 19,
+  "max_initial_obs_error": 1.9946828484535217
+ },
+ "square": {
+  "demos": 20,
+  "replayed_success": 14,
+  "max_initial_obs_error": 1.9883162379264832
+ }
+}

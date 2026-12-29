@@ -1,0 +1,10 @@
+random 0.1 78.6 72.7 60.2 precision 0.96
+random 0.25 72.7 66.4 54.3 precision 0.89
+random 0.5 68.3 61.5 51.5 precision 0.78
+near 0.1 78.4 74.1 61.0 precision 0.96
+near 0.25 74.1 68.8 57.3 precision 0.89
+near 0.5 69.3 62.8 51.8 precision 0.79
+far 0.1 79.7 73.8 61.3 precision 0.96
+far 0.25 75.8 69.1 57.6 precision 0.9
+far 0.5 71.4 62.4 52.7 precision 0.79
+random 0.0 83.1 78.3 66.3 precision 1.0

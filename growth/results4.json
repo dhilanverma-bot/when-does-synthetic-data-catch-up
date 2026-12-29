@@ -1,0 +1,1102 @@
+[
+ {
+  "kind": "random",
+  "rate": 0.1,
+  "seed": 200,
+  "precision": 0.9548813691170751,
+  "final": {
+   "held_out": 0.78,
+   "larger_map": 0.694,
+   "more_obstacles": 0.576
+  }
+ },
+ {
+  "kind": "random",
+  "rate": 0.1,
+  "seed": 201,
+  "precision": 0.9631675874769797,
+  "final": {
+   "held_out": 0.822,
+   "larger_map": 0.794,
+   "more_obstacles": 0.686
+  }
+ },
+ {
+  "kind": "random",
+  "rate": 0.1,
+  "seed": 202,
+  "precision": 0.948014735980352,
+  "final": {
+   "held_out": 0.732,
+   "larger_map": 0.638,
+   "more_obstacles": 0.522
+  }
+ },
+ {
+  "kind": "random",
+  "rate": 0.1,
+  "seed": 203,
+  "precision": 0.961926091825308,
+  "final": {
+   "held_out": 0.8,
+   "larger_map": 0.766,
+   "more_obstacles": 0.65
+  }
+ },
+ {
+  "kind": "random",
+  "rate": 0.1,
+  "seed": 204,
+  "precision": 0.9598940597805524,
+  "final": {
+   "held_out": 0.81,
+   "larger_map": 0.774,
+   "more_obstacles": 0.6
+  }
+ },
+ {
+  "kind": "random",
+  "rate": 0.1,
+  "seed": 205,
+  "precision": 0.9412265758091993,
+  "final": {
+   "held_out": 0.714,
+   "larger_map": 0.634,
+   "more_obstacles": 0.526
+  }
+ },
+ {
+  "kind": "random",
+  "rate": 0.1,
+  "seed": 206,
+  "precision": 0.9695682944090588,
+  "final": {
+   "held_out": 0.794,
+   "larger_map": 0.746,
+   "more_obstacles": 0.612
+  }
+ },
+ {
+  "kind": "random",
+  "rate": 0.1,
+  "seed": 207,
+  "precision": 0.9640762463343109,
+  "final": {
+   "held_out": 0.808,
+   "larger_map": 0.73,
+   "more_obstacles": 0.59
+  }
+ },
+ {
+  "kind": "random",
+  "rate": 0.1,
+  "seed": 208,
+  "precision": 0.9623415361670395,
+  "final": {
+   "held_out": 0.77,
+   "larger_map": 0.724,
+   "more_obstacles": 0.582
+  }
+ },
+ {
+  "kind": "random",
+  "rate": 0.1,
+  "seed": 209,
+  "precision": 0.9697076435364566,
+  "final": {
+   "held_out": 0.828,
+   "larger_map": 0.77,
+   "more_obstacles": 0.672
+  }
+ },
+ {
+  "kind": "random",
+  "rate": 0.25,
+  "seed": 200,
+  "precision": 0.863689776733255,
+  "final": {
+   "held_out": 0.636,
+   "larger_map": 0.604,
+   "more_obstacles": 0.454
+  }
+ },
+ {
+  "kind": "random",
+  "rate": 0.25,
+  "seed": 201,
+  "precision": 0.8827948910593538,
+  "final": {
+   "held_out": 0.72,
+   "larger_map": 0.68,
+   "more_obstacles": 0.544
+  }
+ },
+ {
+  "kind": "random",
+  "rate": 0.25,
+  "seed": 202,
+  "precision": 0.8689095127610209,
+  "final": {
+   "held_out": 0.686,
+   "larger_map": 0.584,
+   "more_obstacles": 0.502
+  }
+ },
+ {
+  "kind": "random",
+  "rate": 0.25,
+  "seed": 203,
+  "precision": 0.8942166910688141,
+  "final": {
+   "held_out": 0.736,
+   "larger_map": 0.666,
+   "more_obstacles": 0.578
+  }
+ },
+ {
+  "kind": "random",
+  "rate": 0.25,
+  "seed": 204,
+  "precision": 0.8934998163789938,
+  "final": {
+   "held_out": 0.756,
+   "larger_map": 0.702,
+   "more_obstacles": 0.566
+  }
+ },
+ {
+  "kind": "random",
+  "rate": 0.25,
+  "seed": 205,
+  "precision": 0.8650019508388607,
+  "final": {
+   "held_out": 0.676,
+   "larger_map": 0.586,
+   "more_obstacles": 0.474
+  }
+ },
+ {
+  "kind": "random",
+  "rate": 0.25,
+  "seed": 206,
+  "precision": 0.9139559286463799,
+  "final": {
+   "held_out": 0.796,
+   "larger_map": 0.738,
+   "more_obstacles": 0.608
+  }
+ },
+ {
+  "kind": "random",
+  "rate": 0.25,
+  "seed": 207,
+  "precision": 0.9017278617710583,
+  "final": {
+   "held_out": 0.766,
+   "larger_map": 0.7,
+   "more_obstacles": 0.578
+  }
+ },
+ {
+  "kind": "random",
+  "rate": 0.25,
+  "seed": 208,
+  "precision": 0.8838951310861424,
+  "final": {
+   "held_out": 0.72,
+   "larger_map": 0.664,
+   "more_obstacles": 0.508
+  }
+ },
+ {
+  "kind": "random",
+  "rate": 0.25,
+  "seed": 209,
+  "precision": 0.9138655462184874,
+  "final": {
+   "held_out": 0.782,
+   "larger_map": 0.716,
+   "more_obstacles": 0.62
+  }
+ },
+ {
+  "kind": "random",
+  "rate": 0.5,
+  "seed": 200,
+  "precision": 0.7459986082115518,
+  "final": {
+   "held_out": 0.654,
+   "larger_map": 0.562,
+   "more_obstacles": 0.47
+  }
+ },
+ {
+  "kind": "random",
+  "rate": 0.5,
+  "seed": 201,
+  "precision": 0.7726653033401499,
+  "final": {
+   "held_out": 0.72,
+   "larger_map": 0.626,
+   "more_obstacles": 0.536
+  }
+ },
+ {
+  "kind": "random",
+  "rate": 0.5,
+  "seed": 202,
+  "precision": 0.740909090909091,
+  "final": {
+   "held_out": 0.622,
+   "larger_map": 0.522,
+   "more_obstacles": 0.462
+  }
+ },
+ {
+  "kind": "random",
+  "rate": 0.5,
+  "seed": 203,
+  "precision": 0.7860512129380054,
+  "final": {
+   "held_out": 0.678,
+   "larger_map": 0.654,
+   "more_obstacles": 0.518
+  }
+ },
+ {
+  "kind": "random",
+  "rate": 0.5,
+  "seed": 204,
+  "precision": 0.7700717458148275,
+  "final": {
+   "held_out": 0.694,
+   "larger_map": 0.64,
+   "more_obstacles": 0.502
+  }
+ },
+ {
+  "kind": "random",
+  "rate": 0.5,
+  "seed": 205,
+  "precision": 0.7445917655268667,
+  "final": {
+   "held_out": 0.624,
+   "larger_map": 0.524,
+   "more_obstacles": 0.484
+  }
+ },
+ {
+  "kind": "random",
+  "rate": 0.5,
+  "seed": 206,
+  "precision": 0.8144363876071193,
+  "final": {
+   "held_out": 0.71,
+   "larger_map": 0.65,
+   "more_obstacles": 0.56
+  }
+ },
+ {
+  "kind": "random",
+  "rate": 0.5,
+  "seed": 207,
+  "precision": 0.8091931216931217,
+  "final": {
+   "held_out": 0.726,
+   "larger_map": 0.666,
+   "more_obstacles": 0.568
+  }
+ },
+ {
+  "kind": "random",
+  "rate": 0.5,
+  "seed": 208,
+  "precision": 0.7672826830937713,
+  "final": {
+   "held_out": 0.67,
+   "larger_map": 0.594,
+   "more_obstacles": 0.468
+  }
+ },
+ {
+  "kind": "random",
+  "rate": 0.5,
+  "seed": 209,
+  "precision": 0.8403090792015454,
+  "final": {
+   "held_out": 0.728,
+   "larger_map": 0.712,
+   "more_obstacles": 0.578
+  }
+ },
+ {
+  "kind": "near",
+  "rate": 0.1,
+  "seed": 200,
+  "precision": 0.9461570078092889,
+  "final": {
+   "held_out": 0.72,
+   "larger_map": 0.66,
+   "more_obstacles": 0.538
+  }
+ },
+ {
+  "kind": "near",
+  "rate": 0.1,
+  "seed": 201,
+  "precision": 0.9575525812619503,
+  "final": {
+   "held_out": 0.806,
+   "larger_map": 0.786,
+   "more_obstacles": 0.64
+  }
+ },
+ {
+  "kind": "near",
+  "rate": 0.1,
+  "seed": 202,
+  "precision": 0.9517351416035101,
+  "final": {
+   "held_out": 0.75,
+   "larger_map": 0.698,
+   "more_obstacles": 0.578
+  }
+ },
+ {
+  "kind": "near",
+  "rate": 0.1,
+  "seed": 203,
+  "precision": 0.9594543387646836,
+  "final": {
+   "held_out": 0.798,
+   "larger_map": 0.762,
+   "more_obstacles": 0.618
+  }
+ },
+ {
+  "kind": "near",
+  "rate": 0.1,
+  "seed": 204,
+  "precision": 0.963306152705708,
+  "final": {
+   "held_out": 0.78,
+   "larger_map": 0.748,
+   "more_obstacles": 0.616
+  }
+ },
+ {
+  "kind": "near",
+  "rate": 0.1,
+  "seed": 205,
+  "precision": 0.9504431909750202,
+  "final": {
+   "held_out": 0.766,
+   "larger_map": 0.726,
+   "more_obstacles": 0.592
+  }
+ },
+ {
+  "kind": "near",
+  "rate": 0.1,
+  "seed": 206,
+  "precision": 0.9690941385435169,
+  "final": {
+   "held_out": 0.794,
+   "larger_map": 0.778,
+   "more_obstacles": 0.636
+  }
+ },
+ {
+  "kind": "near",
+  "rate": 0.1,
+  "seed": 207,
+  "precision": 0.9610924055368499,
+  "final": {
+   "held_out": 0.8,
+   "larger_map": 0.7,
+   "more_obstacles": 0.59
+  }
+ },
+ {
+  "kind": "near",
+  "rate": 0.1,
+  "seed": 208,
+  "precision": 0.9639573372563442,
+  "final": {
+   "held_out": 0.814,
+   "larger_map": 0.746,
+   "more_obstacles": 0.622
+  }
+ },
+ {
+  "kind": "near",
+  "rate": 0.1,
+  "seed": 209,
+  "precision": 0.967948717948718,
+  "final": {
+   "held_out": 0.808,
+   "larger_map": 0.802,
+   "more_obstacles": 0.67
+  }
+ },
+ {
+  "kind": "near",
+  "rate": 0.25,
+  "seed": 200,
+  "precision": 0.8832582582582582,
+  "final": {
+   "held_out": 0.724,
+   "larger_map": 0.69,
+   "more_obstacles": 0.56
+  }
+ },
+ {
+  "kind": "near",
+  "rate": 0.25,
+  "seed": 201,
+  "precision": 0.8812664907651715,
+  "final": {
+   "held_out": 0.712,
+   "larger_map": 0.636,
+   "more_obstacles": 0.528
+  }
+ },
+ {
+  "kind": "near",
+  "rate": 0.25,
+  "seed": 202,
+  "precision": 0.8589490320031608,
+  "final": {
+   "held_out": 0.604,
+   "larger_map": 0.502,
+   "more_obstacles": 0.468
+  }
+ },
+ {
+  "kind": "near",
+  "rate": 0.25,
+  "seed": 203,
+  "precision": 0.8989496559217675,
+  "final": {
+   "held_out": 0.74,
+   "larger_map": 0.71,
+   "more_obstacles": 0.61
+  }
+ },
+ {
+  "kind": "near",
+  "rate": 0.25,
+  "seed": 204,
+  "precision": 0.903584229390681,
+  "final": {
+   "held_out": 0.774,
+   "larger_map": 0.756,
+   "more_obstacles": 0.594
+  }
+ },
+ {
+  "kind": "near",
+  "rate": 0.25,
+  "seed": 205,
+  "precision": 0.8754774637127578,
+  "final": {
+   "held_out": 0.73,
+   "larger_map": 0.646,
+   "more_obstacles": 0.542
+  }
+ },
+ {
+  "kind": "near",
+  "rate": 0.25,
+  "seed": 206,
+  "precision": 0.9013678905687545,
+  "final": {
+   "held_out": 0.758,
+   "larger_map": 0.75,
+   "more_obstacles": 0.586
+  }
+ },
+ {
+  "kind": "near",
+  "rate": 0.25,
+  "seed": 207,
+  "precision": 0.9083834453484259,
+  "final": {
+   "held_out": 0.794,
+   "larger_map": 0.736,
+   "more_obstacles": 0.632
+  }
+ },
+ {
+  "kind": "near",
+  "rate": 0.25,
+  "seed": 208,
+  "precision": 0.9042857142857142,
+  "final": {
+   "held_out": 0.78,
+   "larger_map": 0.732,
+   "more_obstacles": 0.572
+  }
+ },
+ {
+  "kind": "near",
+  "rate": 0.25,
+  "seed": 209,
+  "precision": 0.9158846020159889,
+  "final": {
+   "held_out": 0.79,
+   "larger_map": 0.718,
+   "more_obstacles": 0.634
+  }
+ },
+ {
+  "kind": "near",
+  "rate": 0.5,
+  "seed": 200,
+  "precision": 0.7816949152542373,
+  "final": {
+   "held_out": 0.688,
+   "larger_map": 0.624,
+   "more_obstacles": 0.51
+  }
+ },
+ {
+  "kind": "near",
+  "rate": 0.5,
+  "seed": 201,
+  "precision": 0.7838111298482293,
+  "final": {
+   "held_out": 0.72,
+   "larger_map": 0.624,
+   "more_obstacles": 0.52
+  }
+ },
+ {
+  "kind": "near",
+  "rate": 0.5,
+  "seed": 202,
+  "precision": 0.7409217877094972,
+  "final": {
+   "held_out": 0.616,
+   "larger_map": 0.526,
+   "more_obstacles": 0.466
+  }
+ },
+ {
+  "kind": "near",
+  "rate": 0.5,
+  "seed": 203,
+  "precision": 0.7979291917167669,
+  "final": {
+   "held_out": 0.696,
+   "larger_map": 0.646,
+   "more_obstacles": 0.546
+  }
+ },
+ {
+  "kind": "near",
+  "rate": 0.5,
+  "seed": 204,
+  "precision": 0.7874201143625967,
+  "final": {
+   "held_out": 0.71,
+   "larger_map": 0.65,
+   "more_obstacles": 0.5
+  }
+ },
+ {
+  "kind": "near",
+  "rate": 0.5,
+  "seed": 205,
+  "precision": 0.7449477351916376,
+  "final": {
+   "held_out": 0.614,
+   "larger_map": 0.524,
+   "more_obstacles": 0.456
+  }
+ },
+ {
+  "kind": "near",
+  "rate": 0.5,
+  "seed": 206,
+  "precision": 0.8211595152309205,
+  "final": {
+   "held_out": 0.7,
+   "larger_map": 0.674,
+   "more_obstacles": 0.54
+  }
+ },
+ {
+  "kind": "near",
+  "rate": 0.5,
+  "seed": 207,
+  "precision": 0.7912751677852349,
+  "final": {
+   "held_out": 0.732,
+   "larger_map": 0.654,
+   "more_obstacles": 0.55
+  }
+ },
+ {
+  "kind": "near",
+  "rate": 0.5,
+  "seed": 208,
+  "precision": 0.7887655566767575,
+  "final": {
+   "held_out": 0.706,
+   "larger_map": 0.64,
+   "more_obstacles": 0.512
+  }
+ },
+ {
+  "kind": "near",
+  "rate": 0.5,
+  "seed": 209,
+  "precision": 0.8316574764839442,
+  "final": {
+   "held_out": 0.752,
+   "larger_map": 0.716,
+   "more_obstacles": 0.584
+  }
+ },
+ {
+  "kind": "far",
+  "rate": 0.1,
+  "seed": 200,
+  "precision": 0.9590978593272171,
+  "final": {
+   "held_out": 0.786,
+   "larger_map": 0.726,
+   "more_obstacles": 0.608
+  }
+ },
+ {
+  "kind": "far",
+  "rate": 0.1,
+  "seed": 201,
+  "precision": 0.9612662942271881,
+  "final": {
+   "held_out": 0.81,
+   "larger_map": 0.746,
+   "more_obstacles": 0.624
+  }
+ },
+ {
+  "kind": "far",
+  "rate": 0.1,
+  "seed": 202,
+  "precision": 0.9594543387646836,
+  "final": {
+   "held_out": 0.794,
+   "larger_map": 0.718,
+   "more_obstacles": 0.606
+  }
+ },
+ {
+  "kind": "far",
+  "rate": 0.1,
+  "seed": 203,
+  "precision": 0.96274217585693,
+  "final": {
+   "held_out": 0.802,
+   "larger_map": 0.762,
+   "more_obstacles": 0.614
+  }
+ },
+ {
+  "kind": "far",
+  "rate": 0.1,
+  "seed": 204,
+  "precision": 0.9591291061879297,
+  "final": {
+   "held_out": 0.784,
+   "larger_map": 0.726,
+   "more_obstacles": 0.592
+  }
+ },
+ {
+  "kind": "far",
+  "rate": 0.1,
+  "seed": 205,
+  "precision": 0.9479081214109926,
+  "final": {
+   "held_out": 0.75,
+   "larger_map": 0.68,
+   "more_obstacles": 0.578
+  }
+ },
+ {
+  "kind": "far",
+  "rate": 0.1,
+  "seed": 206,
+  "precision": 0.9662063953488372,
+  "final": {
+   "held_out": 0.812,
+   "larger_map": 0.736,
+   "more_obstacles": 0.594
+  }
+ },
+ {
+  "kind": "far",
+  "rate": 0.1,
+  "seed": 207,
+  "precision": 0.9679740913997841,
+  "final": {
+   "held_out": 0.832,
+   "larger_map": 0.78,
+   "more_obstacles": 0.64
+  }
+ },
+ {
+  "kind": "far",
+  "rate": 0.1,
+  "seed": 208,
+  "precision": 0.9608286252354049,
+  "final": {
+   "held_out": 0.77,
+   "larger_map": 0.694,
+   "more_obstacles": 0.582
+  }
+ },
+ {
+  "kind": "far",
+  "rate": 0.1,
+  "seed": 209,
+  "precision": 0.9704641350210971,
+  "final": {
+   "held_out": 0.832,
+   "larger_map": 0.816,
+   "more_obstacles": 0.696
+  }
+ },
+ {
+  "kind": "far",
+  "rate": 0.25,
+  "seed": 200,
+  "precision": 0.8825075075075075,
+  "final": {
+   "held_out": 0.73,
+   "larger_map": 0.662,
+   "more_obstacles": 0.524
+  }
+ },
+ {
+  "kind": "far",
+  "rate": 0.25,
+  "seed": 201,
+  "precision": 0.896,
+  "final": {
+   "held_out": 0.784,
+   "larger_map": 0.74,
+   "more_obstacles": 0.594
+  }
+ },
+ {
+  "kind": "far",
+  "rate": 0.25,
+  "seed": 202,
+  "precision": 0.8708060161974547,
+  "final": {
+   "held_out": 0.698,
+   "larger_map": 0.602,
+   "more_obstacles": 0.518
+  }
+ },
+ {
+  "kind": "far",
+  "rate": 0.25,
+  "seed": 203,
+  "precision": 0.9043696275071633,
+  "final": {
+   "held_out": 0.758,
+   "larger_map": 0.674,
+   "more_obstacles": 0.564
+  }
+ },
+ {
+  "kind": "far",
+  "rate": 0.25,
+  "seed": 204,
+  "precision": 0.8843995510662177,
+  "final": {
+   "held_out": 0.738,
+   "larger_map": 0.652,
+   "more_obstacles": 0.544
+  }
+ },
+ {
+  "kind": "far",
+  "rate": 0.25,
+  "seed": 205,
+  "precision": 0.8756674294431731,
+  "final": {
+   "held_out": 0.676,
+   "larger_map": 0.596,
+   "more_obstacles": 0.51
+  }
+ },
+ {
+  "kind": "far",
+  "rate": 0.25,
+  "seed": 206,
+  "precision": 0.9147449336128581,
+  "final": {
+   "held_out": 0.828,
+   "larger_map": 0.772,
+   "more_obstacles": 0.656
+  }
+ },
+ {
+  "kind": "far",
+  "rate": 0.25,
+  "seed": 207,
+  "precision": 0.9130129779024904,
+  "final": {
+   "held_out": 0.796,
+   "larger_map": 0.714,
+   "more_obstacles": 0.612
+  }
+ },
+ {
+  "kind": "far",
+  "rate": 0.25,
+  "seed": 208,
+  "precision": 0.9068610024884465,
+  "final": {
+   "held_out": 0.788,
+   "larger_map": 0.718,
+   "more_obstacles": 0.61
+  }
+ },
+ {
+  "kind": "far",
+  "rate": 0.25,
+  "seed": 209,
+  "precision": 0.9236016371077762,
+  "final": {
+   "held_out": 0.78,
+   "larger_map": 0.782,
+   "more_obstacles": 0.632
+  }
+ },
+ {
+  "kind": "far",
+  "rate": 0.5,
+  "seed": 200,
+  "precision": 0.7579310344827587,
+  "final": {
+   "held_out": 0.716,
+   "larger_map": 0.586,
+   "more_obstacles": 0.5
+  }
+ },
+ {
+  "kind": "far",
+  "rate": 0.5,
+  "seed": 201,
+  "precision": 0.772928741902489,
+  "final": {
+   "held_out": 0.746,
+   "larger_map": 0.648,
+   "more_obstacles": 0.53
+  }
+ },
+ {
+  "kind": "far",
+  "rate": 0.5,
+  "seed": 202,
+  "precision": 0.7463414634146341,
+  "final": {
+   "held_out": 0.62,
+   "larger_map": 0.464,
+   "more_obstacles": 0.456
+  }
+ },
+ {
+  "kind": "far",
+  "rate": 0.5,
+  "seed": 203,
+  "precision": 0.8070291777188329,
+  "final": {
+   "held_out": 0.73,
+   "larger_map": 0.664,
+   "more_obstacles": 0.55
+  }
+ },
+ {
+  "kind": "far",
+  "rate": 0.5,
+  "seed": 204,
+  "precision": 0.7886233591383373,
+  "final": {
+   "held_out": 0.708,
+   "larger_map": 0.592,
+   "more_obstacles": 0.516
+  }
+ },
+ {
+  "kind": "far",
+  "rate": 0.5,
+  "seed": 205,
+  "precision": 0.7652711050102952,
+  "final": {
+   "held_out": 0.682,
+   "larger_map": 0.6,
+   "more_obstacles": 0.486
+  }
+ },
+ {
+  "kind": "far",
+  "rate": 0.5,
+  "seed": 206,
+  "precision": 0.820949263502455,
+  "final": {
+   "held_out": 0.734,
+   "larger_map": 0.654,
+   "more_obstacles": 0.552
+  }
+ },
+ {
+  "kind": "far",
+  "rate": 0.5,
+  "seed": 207,
+  "precision": 0.8280130293159609,
+  "final": {
+   "held_out": 0.734,
+   "larger_map": 0.67,
+   "more_obstacles": 0.562
+  }
+ },
+ {
+  "kind": "far",
+  "rate": 0.5,
+  "seed": 208,
+  "precision": 0.7941078004686977,
+  "final": {
+   "held_out": 0.706,
+   "larger_map": 0.646,
+   "more_obstacles": 0.524
+  }
+ },
+ {
+  "kind": "far",
+  "rate": 0.5,
+  "seed": 209,
+  "precision": 0.8455623197693047,
+  "final": {
+   "held_out": 0.766,
+   "larger_map": 0.714,
+   "more_obstacles": 0.596
+  }
+ },
+ {
+  "kind": "random",
+  "rate": 0.0,
+  "seed": 200,
+  "precision": 1.0,
+  "final": {
+   "held_out": 0.81,
+   "larger_map": 0.786,
+   "more_obstacles": 0.632
+  }
+ },
+ {
+  "kind": "random",
+  "rate": 0.0,
+  "seed": 201,
+  "precision": 1.0,
+  "final": {
+   "held_out": 0.84,
+   "larger_map": 0.808,
+   "more_obstacles": 0.668
+  }
+ },
+ {
+  "kind": "random",
+  "rate": 0.0,
+  "seed": 202,
+  "precision": 1.0,
+  "final": {
+   "held_out": 0.798,
+   "larger_map": 0.744,
+   "more_obstacles": 0.614
+  }
+ },
+ {
+  "kind": "random",
+  "rate": 0.0,
+  "seed": 203,
+  "precision": 1.0,
+  "final": {
+   "held_out": 0.858,
+   "larger_map": 0.788,
+   "more_obstacles": 0.71
+  }
+ },
+ {
+  "kind": "random",
+  "rate": 0.0,
+  "seed": 204,
+  "precision": 1.0,
+  "final": {
+   "held_out": 0.836,
+   "larger_map": 0.798,
+   "more_obstacles": 0.664
+  }
+ },
+ {
+  "kind": "random",
+  "rate": 0.0,
+  "seed": 205,
+  "precision": 1.0,
+  "final": {
+   "held_out": 0.846,
+   "larger_map": 0.778,
+   "more_obstacles": 0.672
+  }
+ },
+ {
+  "kind": "random",
+  "rate": 0.0,
+  "seed": 206,
+  "precision": 1.0,
+  "final": {
+   "held_out": 0.848,
+   "larger_map": 0.804,
+   "more_obstacles": 0.666
+  }
+ },
+ {
+  "kind": "random",
+  "rate": 0.0,
+  "seed": 207,
+  "precision": 1.0,
+  "final": {
+   "held_out": 0.834,
+   "larger_map": 0.766,
+   "more_obstacles": 0.67
+  }
+ },
+ {
+  "kind": "random",
+  "rate": 0.0,
+  "seed": 208,
+  "precision": 1.0,
+  "final": {
+   "held_out": 0.81,
+   "larger_map": 0.752,
+   "more_obstacles": 0.614
+  }
+ },
+ {
+  "kind": "random",
+  "rate": 0.0,
+  "seed": 209,
+  "precision": 1.0,
+  "final": {
+   "held_out": 0.834,
+   "larger_map": 0.804,
+   "more_obstacles": 0.718
+  }
+ }
+]

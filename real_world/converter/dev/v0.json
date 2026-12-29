@@ -1,0 +1,914 @@
+{
+ "module": "v0",
+ "params": {
+  "speed": 0.15,
+  "lead": 1,
+  "close_steps": 12,
+  "open_steps": 10,
+  "approach_steps": 30,
+  "yaw": true
+ },
+ "noise": 0.0,
+ "results": [
+  {
+   "demo": 0,
+   "success": true,
+   "max_lift_m": 0.147,
+   "tracking_error_m": 0.004454924337664443,
+   "added": 30,
+   "recorded": 762,
+   "dwell": 32
+  },
+  {
+   "demo": 1,
+   "success": true,
+   "max_lift_m": 0.217,
+   "tracking_error_m": 0.00501747961114098,
+   "added": 30,
+   "recorded": 761,
+   "dwell": 32
+  },
+  {
+   "demo": 2,
+   "success": true,
+   "max_lift_m": 0.245,
+   "tracking_error_m": 0.004202547820157996,
+   "added": 30,
+   "recorded": 735,
+   "dwell": 32
+  },
+  {
+   "demo": 3,
+   "success": true,
+   "max_lift_m": 0.198,
+   "tracking_error_m": 0.003803478889210225,
+   "added": 30,
+   "recorded": 628,
+   "dwell": 32
+  },
+  {
+   "demo": 4,
+   "success": true,
+   "max_lift_m": 0.193,
+   "tracking_error_m": 0.008582886562923888,
+   "added": 30,
+   "recorded": 655,
+   "dwell": 32
+  },
+  {
+   "demo": 5,
+   "success": true,
+   "max_lift_m": 0.272,
+   "tracking_error_m": 0.005258961571874801,
+   "added": 30,
+   "recorded": 868,
+   "dwell": 32
+  },
+  {
+   "demo": 6,
+   "success": true,
+   "max_lift_m": 0.251,
+   "tracking_error_m": 0.006591687528909112,
+   "added": 30,
+   "recorded": 748,
+   "dwell": 32
+  },
+  {
+   "demo": 7,
+   "success": false,
+   "max_lift_m": 0.224,
+   "tracking_error_m": 0.005624024421955672,
+   "added": 30,
+   "recorded": 748,
+   "dwell": 32
+  },
+  {
+   "demo": 8,
+   "success": false,
+   "max_lift_m": 0.19,
+   "tracking_error_m": 0.004993326601002752,
+   "added": 30,
+   "recorded": 828,
+   "dwell": 32
+  },
+  {
+   "demo": 9,
+   "success": true,
+   "max_lift_m": 0.182,
+   "tracking_error_m": 0.004540060262835112,
+   "added": 30,
+   "recorded": 775,
+   "dwell": 32
+  },
+  {
+   "demo": 10,
+   "success": true,
+   "max_lift_m": 0.219,
+   "tracking_error_m": 0.004398695159993384,
+   "added": 30,
+   "recorded": 841,
+   "dwell": 32
+  },
+  {
+   "demo": 11,
+   "success": false,
+   "max_lift_m": 0.26,
+   "tracking_error_m": 0.0069273826340731405,
+   "added": 30,
+   "recorded": 601,
+   "dwell": 32
+  },
+  {
+   "demo": 12,
+   "success": true,
+   "max_lift_m": 0.243,
+   "tracking_error_m": 0.004625945550270615,
+   "added": 30,
+   "recorded": 748,
+   "dwell": 32
+  },
+  {
+   "demo": 13,
+   "success": true,
+   "max_lift_m": 0.256,
+   "tracking_error_m": 0.00490501547257531,
+   "added": 30,
+   "recorded": 842,
+   "dwell": 32
+  },
+  {
+   "demo": 14,
+   "success": true,
+   "max_lift_m": 0.224,
+   "tracking_error_m": 0.0063437857645542136,
+   "added": 30,
+   "recorded": 735,
+   "dwell": 32
+  },
+  {
+   "demo": 15,
+   "success": true,
+   "max_lift_m": 0.226,
+   "tracking_error_m": 0.0054743955828409465,
+   "added": 30,
+   "recorded": 615,
+   "dwell": 32
+  },
+  {
+   "demo": 16,
+   "success": true,
+   "max_lift_m": 0.221,
+   "tracking_error_m": 0.004517812259506796,
+   "added": 30,
+   "recorded": 882,
+   "dwell": 32
+  },
+  {
+   "demo": 17,
+   "success": true,
+   "max_lift_m": 0.28,
+   "tracking_error_m": 0.0052867218275286145,
+   "added": 30,
+   "recorded": 695,
+   "dwell": 32
+  },
+  {
+   "demo": 18,
+   "success": true,
+   "max_lift_m": 0.21,
+   "tracking_error_m": 0.006708595366285669,
+   "added": 30,
+   "recorded": 601,
+   "dwell": 32
+  },
+  {
+   "demo": 19,
+   "success": true,
+   "max_lift_m": 0.201,
+   "tracking_error_m": 0.006221640715877449,
+   "added": 30,
+   "recorded": 722,
+   "dwell": 32
+  },
+  {
+   "demo": 20,
+   "success": true,
+   "max_lift_m": 0.221,
+   "tracking_error_m": 0.004535083067908644,
+   "added": 30,
+   "recorded": 588,
+   "dwell": 32
+  },
+  {
+   "demo": 21,
+   "success": true,
+   "max_lift_m": 0.249,
+   "tracking_error_m": 0.0061514945211072385,
+   "added": 30,
+   "recorded": 642,
+   "dwell": 32
+  },
+  {
+   "demo": 22,
+   "success": true,
+   "max_lift_m": 0.272,
+   "tracking_error_m": 0.007996401238287838,
+   "added": 30,
+   "recorded": 655,
+   "dwell": 32
+  },
+  {
+   "demo": 23,
+   "success": false,
+   "max_lift_m": 0.003,
+   "tracking_error_m": 0.0109275909681719,
+   "added": 30,
+   "recorded": 921,
+   "dwell": 32
+  },
+  {
+   "demo": 24,
+   "success": true,
+   "max_lift_m": 0.231,
+   "tracking_error_m": 0.00536487658866835,
+   "added": 30,
+   "recorded": 695,
+   "dwell": 32
+  },
+  {
+   "demo": 25,
+   "success": false,
+   "max_lift_m": 0.276,
+   "tracking_error_m": 0.004920410555865737,
+   "added": 30,
+   "recorded": 855,
+   "dwell": 32
+  },
+  {
+   "demo": 26,
+   "success": true,
+   "max_lift_m": 0.231,
+   "tracking_error_m": 0.004954146942931208,
+   "added": 30,
+   "recorded": 722,
+   "dwell": 32
+  },
+  {
+   "demo": 27,
+   "success": false,
+   "max_lift_m": 0.206,
+   "tracking_error_m": 0.00434985254187745,
+   "added": 30,
+   "recorded": 802,
+   "dwell": 32
+  },
+  {
+   "demo": 28,
+   "success": false,
+   "max_lift_m": 0.006,
+   "tracking_error_m": 0.008674855005615725,
+   "added": 30,
+   "recorded": 922,
+   "dwell": 32
+  },
+  {
+   "demo": 29,
+   "success": true,
+   "max_lift_m": 0.227,
+   "tracking_error_m": 0.005559323822195461,
+   "added": 30,
+   "recorded": 695,
+   "dwell": 32
+  },
+  {
+   "demo": 30,
+   "success": true,
+   "max_lift_m": 0.217,
+   "tracking_error_m": 0.005699211998755867,
+   "added": 30,
+   "recorded": 829,
+   "dwell": 32
+  },
+  {
+   "demo": 31,
+   "success": true,
+   "max_lift_m": 0.229,
+   "tracking_error_m": 0.0049984581516957635,
+   "added": 30,
+   "recorded": 615,
+   "dwell": 32
+  },
+  {
+   "demo": 32,
+   "success": true,
+   "max_lift_m": 0.202,
+   "tracking_error_m": 0.008413404378617423,
+   "added": 30,
+   "recorded": 708,
+   "dwell": 32
+  },
+  {
+   "demo": 33,
+   "success": true,
+   "max_lift_m": 0.249,
+   "tracking_error_m": 0.004397087866957687,
+   "added": 30,
+   "recorded": 749,
+   "dwell": 32
+  },
+  {
+   "demo": 34,
+   "success": true,
+   "max_lift_m": 0.196,
+   "tracking_error_m": 0.004436229172029156,
+   "added": 30,
+   "recorded": 682,
+   "dwell": 32
+  },
+  {
+   "demo": 35,
+   "success": false,
+   "max_lift_m": 0.271,
+   "tracking_error_m": 0.005432726356597826,
+   "added": 30,
+   "recorded": 722,
+   "dwell": 32
+  },
+  {
+   "demo": 36,
+   "success": true,
+   "max_lift_m": 0.217,
+   "tracking_error_m": 0.005698485502738989,
+   "added": 30,
+   "recorded": 669,
+   "dwell": 32
+  },
+  {
+   "demo": 37,
+   "success": true,
+   "max_lift_m": 0.205,
+   "tracking_error_m": 0.004799299283986462,
+   "added": 30,
+   "recorded": 748,
+   "dwell": 32
+  },
+  {
+   "demo": 38,
+   "success": true,
+   "max_lift_m": 0.187,
+   "tracking_error_m": 0.007483449346820283,
+   "added": 30,
+   "recorded": 695,
+   "dwell": 32
+  },
+  {
+   "demo": 39,
+   "success": false,
+   "max_lift_m": 0.212,
+   "tracking_error_m": 0.005653050255701162,
+   "added": 30,
+   "recorded": 734,
+   "dwell": 32
+  },
+  {
+   "demo": 40,
+   "success": true,
+   "max_lift_m": 0.244,
+   "tracking_error_m": 0.005863772568135203,
+   "added": 30,
+   "recorded": 762,
+   "dwell": 32
+  },
+  {
+   "demo": 41,
+   "success": true,
+   "max_lift_m": 0.263,
+   "tracking_error_m": 0.006033882882262825,
+   "added": 30,
+   "recorded": 882,
+   "dwell": 32
+  },
+  {
+   "demo": 42,
+   "success": true,
+   "max_lift_m": 0.176,
+   "tracking_error_m": 0.0068373760328878635,
+   "added": 30,
+   "recorded": 762,
+   "dwell": 32
+  },
+  {
+   "demo": 43,
+   "success": true,
+   "max_lift_m": 0.203,
+   "tracking_error_m": 0.005769694098375803,
+   "added": 30,
+   "recorded": 682,
+   "dwell": 32
+  },
+  {
+   "demo": 44,
+   "success": false,
+   "max_lift_m": 0.004,
+   "tracking_error_m": 0.011882036814681512,
+   "added": 30,
+   "recorded": 789,
+   "dwell": 32
+  },
+  {
+   "demo": 45,
+   "success": true,
+   "max_lift_m": 0.218,
+   "tracking_error_m": 0.006679306751430816,
+   "added": 30,
+   "recorded": 828,
+   "dwell": 32
+  },
+  {
+   "demo": 46,
+   "success": false,
+   "max_lift_m": 0.208,
+   "tracking_error_m": 0.004463801328772812,
+   "added": 30,
+   "recorded": 682,
+   "dwell": 32
+  },
+  {
+   "demo": 47,
+   "success": true,
+   "max_lift_m": 0.157,
+   "tracking_error_m": 0.004210255601454119,
+   "added": 30,
+   "recorded": 841,
+   "dwell": 32
+  },
+  {
+   "demo": 48,
+   "success": true,
+   "max_lift_m": 0.203,
+   "tracking_error_m": 0.006254318956730469,
+   "added": 30,
+   "recorded": 734,
+   "dwell": 32
+  },
+  {
+   "demo": 49,
+   "success": true,
+   "max_lift_m": 0.166,
+   "tracking_error_m": 0.005216214114121173,
+   "added": 30,
+   "recorded": 682,
+   "dwell": 32
+  },
+  {
+   "demo": 50,
+   "success": false,
+   "max_lift_m": 0.2,
+   "tracking_error_m": 0.005377941832329106,
+   "added": 30,
+   "recorded": 722,
+   "dwell": 32
+  },
+  {
+   "demo": 51,
+   "success": false,
+   "max_lift_m": 0.19,
+   "tracking_error_m": 0.005729667640433859,
+   "added": 30,
+   "recorded": 748,
+   "dwell": 32
+  },
+  {
+   "demo": 52,
+   "success": false,
+   "max_lift_m": 0.199,
+   "tracking_error_m": 0.0064189145785025015,
+   "added": 30,
+   "recorded": 775,
+   "dwell": 32
+  },
+  {
+   "demo": 53,
+   "success": false,
+   "max_lift_m": 0.236,
+   "tracking_error_m": 0.0071793102169714065,
+   "added": 30,
+   "recorded": 748,
+   "dwell": 32
+  },
+  {
+   "demo": 54,
+   "success": true,
+   "max_lift_m": 0.183,
+   "tracking_error_m": 0.004674545655414871,
+   "added": 30,
+   "recorded": 709,
+   "dwell": 32
+  },
+  {
+   "demo": 55,
+   "success": true,
+   "max_lift_m": 0.198,
+   "tracking_error_m": 0.0052291871348095756,
+   "added": 30,
+   "recorded": 655,
+   "dwell": 32
+  },
+  {
+   "demo": 56,
+   "success": true,
+   "max_lift_m": 0.207,
+   "tracking_error_m": 0.005853979319833224,
+   "added": 30,
+   "recorded": 655,
+   "dwell": 32
+  },
+  {
+   "demo": 57,
+   "success": false,
+   "max_lift_m": 0.255,
+   "tracking_error_m": 0.005403092408993986,
+   "added": 30,
+   "recorded": 775,
+   "dwell": 32
+  },
+  {
+   "demo": 58,
+   "success": false,
+   "max_lift_m": 0.262,
+   "tracking_error_m": 0.004744432137233639,
+   "added": 30,
+   "recorded": 815,
+   "dwell": 32
+  },
+  {
+   "demo": 59,
+   "success": true,
+   "max_lift_m": 0.202,
+   "tracking_error_m": 0.004881475403568771,
+   "added": 30,
+   "recorded": 735,
+   "dwell": 32
+  },
+  {
+   "demo": 60,
+   "success": false,
+   "max_lift_m": 0.231,
+   "tracking_error_m": 0.004907652069878986,
+   "added": 30,
+   "recorded": 628,
+   "dwell": 32
+  },
+  {
+   "demo": 61,
+   "success": false,
+   "max_lift_m": 0.088,
+   "tracking_error_m": 0.005226956781973463,
+   "added": 30,
+   "recorded": 735,
+   "dwell": 32
+  },
+  {
+   "demo": 62,
+   "success": true,
+   "max_lift_m": 0.201,
+   "tracking_error_m": 0.0054160916595837934,
+   "added": 30,
+   "recorded": 788,
+   "dwell": 32
+  },
+  {
+   "demo": 63,
+   "success": false,
+   "max_lift_m": 0.25,
+   "tracking_error_m": 0.004831886483562519,
+   "added": 30,
+   "recorded": 842,
+   "dwell": 32
+  },
+  {
+   "demo": 64,
+   "success": true,
+   "max_lift_m": 0.161,
+   "tracking_error_m": 0.006326789784872332,
+   "added": 30,
+   "recorded": 668,
+   "dwell": 32
+  },
+  {
+   "demo": 65,
+   "success": true,
+   "max_lift_m": 0.198,
+   "tracking_error_m": 0.004443941110146443,
+   "added": 30,
+   "recorded": 722,
+   "dwell": 32
+  },
+  {
+   "demo": 66,
+   "success": true,
+   "max_lift_m": 0.216,
+   "tracking_error_m": 0.005838473294169389,
+   "added": 30,
+   "recorded": 855,
+   "dwell": 32
+  },
+  {
+   "demo": 67,
+   "success": false,
+   "max_lift_m": 0.248,
+   "tracking_error_m": 0.005669411201551766,
+   "added": 30,
+   "recorded": 869,
+   "dwell": 32
+  },
+  {
+   "demo": 68,
+   "success": true,
+   "max_lift_m": 0.187,
+   "tracking_error_m": 0.005126483735596758,
+   "added": 30,
+   "recorded": 668,
+   "dwell": 32
+  },
+  {
+   "demo": 69,
+   "success": true,
+   "max_lift_m": 0.129,
+   "tracking_error_m": 0.005470697162068447,
+   "added": 30,
+   "recorded": 815,
+   "dwell": 32
+  },
+  {
+   "demo": 70,
+   "success": true,
+   "max_lift_m": 0.173,
+   "tracking_error_m": 0.007344797613643011,
+   "added": 30,
+   "recorded": 655,
+   "dwell": 32
+  },
+  {
+   "demo": 71,
+   "success": false,
+   "max_lift_m": 0.249,
+   "tracking_error_m": 0.006362628253599309,
+   "added": 30,
+   "recorded": 708,
+   "dwell": 32
+  },
+  {
+   "demo": 72,
+   "success": false,
+   "max_lift_m": 0.222,
+   "tracking_error_m": 0.006488211040748248,
+   "added": 30,
+   "recorded": 589,
+   "dwell": 32
+  },
+  {
+   "demo": 73,
+   "success": false,
+   "max_lift_m": 0.171,
+   "tracking_error_m": 0.005927558098622065,
+   "added": 30,
+   "recorded": 775,
+   "dwell": 32
+  },
+  {
+   "demo": 74,
+   "success": true,
+   "max_lift_m": 0.245,
+   "tracking_error_m": 0.00806267193251221,
+   "added": 30,
+   "recorded": 735,
+   "dwell": 32
+  },
+  {
+   "demo": 75,
+   "success": true,
+   "max_lift_m": 0.209,
+   "tracking_error_m": 0.007057735363002286,
+   "added": 30,
+   "recorded": 669,
+   "dwell": 32
+  },
+  {
+   "demo": 76,
+   "success": false,
+   "max_lift_m": 0.163,
+   "tracking_error_m": 0.0052502164817484495,
+   "added": 30,
+   "recorded": 642,
+   "dwell": 32
+  },
+  {
+   "demo": 77,
+   "success": true,
+   "max_lift_m": 0.249,
+   "tracking_error_m": 0.00748925672935474,
+   "added": 30,
+   "recorded": 788,
+   "dwell": 32
+  },
+  {
+   "demo": 78,
+   "success": true,
+   "max_lift_m": 0.245,
+   "tracking_error_m": 0.007555819007577394,
+   "added": 30,
+   "recorded": 642,
+   "dwell": 32
+  },
+  {
+   "demo": 79,
+   "success": false,
+   "max_lift_m": 0.216,
+   "tracking_error_m": 0.00621715158983366,
+   "added": 30,
+   "recorded": 601,
+   "dwell": 32
+  },
+  {
+   "demo": 80,
+   "success": true,
+   "max_lift_m": 0.157,
+   "tracking_error_m": 0.007292745378425238,
+   "added": 30,
+   "recorded": 709,
+   "dwell": 32
+  },
+  {
+   "demo": 81,
+   "success": false,
+   "max_lift_m": 0.12,
+   "tracking_error_m": 0.009464490761975738,
+   "added": 30,
+   "recorded": 975,
+   "dwell": 32
+  },
+  {
+   "demo": 82,
+   "success": false,
+   "max_lift_m": 0.227,
+   "tracking_error_m": 0.005039755546642712,
+   "added": 30,
+   "recorded": 601,
+   "dwell": 32
+  },
+  {
+   "demo": 83,
+   "success": true,
+   "max_lift_m": 0.223,
+   "tracking_error_m": 0.004002523212485442,
+   "added": 30,
+   "recorded": 695,
+   "dwell": 32
+  },
+  {
+   "demo": 84,
+   "success": true,
+   "max_lift_m": 0.228,
+   "tracking_error_m": 0.005693255517041891,
+   "added": 30,
+   "recorded": 681,
+   "dwell": 32
+  },
+  {
+   "demo": 85,
+   "success": true,
+   "max_lift_m": 0.223,
+   "tracking_error_m": 0.0062620789954431514,
+   "added": 30,
+   "recorded": 748,
+   "dwell": 32
+  },
+  {
+   "demo": 86,
+   "success": false,
+   "max_lift_m": 0.206,
+   "tracking_error_m": 0.004695276649571562,
+   "added": 30,
+   "recorded": 815,
+   "dwell": 32
+  },
+  {
+   "demo": 87,
+   "success": false,
+   "max_lift_m": 0.221,
+   "tracking_error_m": 0.006585971318131,
+   "added": 30,
+   "recorded": 561,
+   "dwell": 32
+  },
+  {
+   "demo": 88,
+   "success": true,
+   "max_lift_m": 0.153,
+   "tracking_error_m": 0.00637800911587069,
+   "added": 30,
+   "recorded": 748,
+   "dwell": 32
+  },
+  {
+   "demo": 89,
+   "success": true,
+   "max_lift_m": 0.201,
+   "tracking_error_m": 0.006045194351491378,
+   "added": 30,
+   "recorded": 748,
+   "dwell": 32
+  },
+  {
+   "demo": 90,
+   "success": true,
+   "max_lift_m": 0.172,
+   "tracking_error_m": 0.007540237251536625,
+   "added": 30,
+   "recorded": 855,
+   "dwell": 32
+  },
+  {
+   "demo": 91,
+   "success": true,
+   "max_lift_m": 0.251,
+   "tracking_error_m": 0.004633069806785394,
+   "added": 30,
+   "recorded": 735,
+   "dwell": 32
+  },
+  {
+   "demo": 92,
+   "success": false,
+   "max_lift_m": 0.223,
+   "tracking_error_m": 0.006194044657819961,
+   "added": 30,
+   "recorded": 708,
+   "dwell": 32
+  },
+  {
+   "demo": 93,
+   "success": true,
+   "max_lift_m": 0.19,
+   "tracking_error_m": 0.005647778580329745,
+   "added": 30,
+   "recorded": 615,
+   "dwell": 32
+  },
+  {
+   "demo": 94,
+   "success": true,
+   "max_lift_m": 0.21,
+   "tracking_error_m": 0.008181427315598785,
+   "added": 30,
+   "recorded": 828,
+   "dwell": 32
+  },
+  {
+   "demo": 95,
+   "success": false,
+   "max_lift_m": 0.006,
+   "tracking_error_m": 0.008063518120305955,
+   "added": 30,
+   "recorded": 788,
+   "dwell": 32
+  },
+  {
+   "demo": 96,
+   "success": true,
+   "max_lift_m": 0.309,
+   "tracking_error_m": 0.00465903132544023,
+   "added": 30,
+   "recorded": 908,
+   "dwell": 32
+  },
+  {
+   "demo": 97,
+   "success": true,
+   "max_lift_m": 0.184,
+   "tracking_error_m": 0.005607131440173146,
+   "added": 30,
+   "recorded": 668,
+   "dwell": 32
+  },
+  {
+   "demo": 98,
+   "success": true,
+   "max_lift_m": 0.168,
+   "tracking_error_m": 0.004866582121137554,
+   "added": 30,
+   "recorded": 709,
+   "dwell": 32
+  },
+  {
+   "demo": 99,
+   "success": true,
+   "max_lift_m": 0.195,
+   "tracking_error_m": 0.008246843084739096,
+   "added": 30,
+   "recorded": 735,
+   "dwell": 32
+  }
+ ]
+}

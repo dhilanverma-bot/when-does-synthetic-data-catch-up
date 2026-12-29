@@ -1,0 +1,3 @@
+square c version 1 12 / 20
+square c version 2 20 / 20
+{'task': 'square', 'replicate': 'c', 'version': 2, 'dev_successes': 20, 'attempts': 300, 'successes': 300, 'seconds': 823, 'frames': 65298}

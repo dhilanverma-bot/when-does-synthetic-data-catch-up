@@ -1,0 +1,45 @@
+\documentclass[20pt]{extarticle}
+\usepackage[paperwidth=36in,paperheight=24in,margin=1in]{geometry}
+\usepackage{multicol,xcolor}
+\input{preamble}
+\definecolor{accent}{HTML}{0072B2}
+\pagestyle{empty}
+\newcommand{\head}[1]{\par\vspace{0.9em}\noindent{\color{accent}\Large\bfseries #1}\par\vspace{0.3em}}
+\begin{document}
+\begin{center}
+{\fontsize{60}{70}\selectfont\bfseries\color{accent} When Does Synthetic Data Catch Up?}\\[0.4em]
+{\LARGE AI-written versus human demonstrations on two simulated manipulation tasks \quad|\quad Dhilan Verma, Vanderbilt University \quad|\quad Draft, December 2026}
+\end{center}
+\vspace{0.5in}
+\noindent
+\begin{minipage}[t]{0.32\textwidth}\vspace{0pt}\fontsize{32}{42}\selectfont\raggedright
+\head{Question}
+Does the difference between robot policies trained on demonstrations from programs a language model wrote, and on demonstrations from a person, change with training length?
+\head{Setup}
+robomimic Can and Square in robosuite. Same behaviour-cloning policy, equal training frames, 10 seeds, 100 fixed test states, three programs per task (Claude Opus 5.6). 130 runs, preregistered. ``Human'' means teleoperating a \emph{simulated} arm.
+\head{Result 1: the gap depends on training length}
+Controllers minus human: $-43$ (Can) and $-49$ (Square) points at 60k steps; $+4$ and $-5$ at 200k. Change: $+46$ [34, 58] and $+44$ [35, 53].
+\head{Result 2: why it narrowed}
+Controller-data policies gained 32 and 35 points; human-data policies lost 14 and 9 after peaking early.
+\end{minipage}\hfill
+\begin{minipage}[t]{0.32\textwidth}\vspace{0pt}\fontsize{32}{42}\selectfont\raggedright
+\includegraphics[width=\linewidth]{figs/curves.pdf}
+\vspace{1em}
+
+\resizebox{\linewidth}{!}{\input{gen/p3_success}}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.32\textwidth}\vspace{0pt}\fontsize{32}{42}\selectfont\raggedright
+\head{Result 3: not yet substitution}
+At 200k the controller data is noninferior on Can, not on Square. Averaged over programs, against human data at its best step (exploratory) it is still behind:
+
+\resizebox{\linewidth}{!}{\input{gen/p3_posthoc}}
+\head{Result 4: success is not data value}
+All six programs solved 300 of 300 states. At 60k steps the policies trained on them still ranged from 35\% to 58\% (Can) and 6\% to 18\% (Square); at 200k no pairwise difference was detectable.
+\head{Take-away}
+Report learning curves, and say whether you compare at a fixed budget or at each source's best.
+\head{Limits}
+Two tasks, state observations, one memoryless policy, one model's programs, simulation only. No video, physical robot or cost claim.
+\head{Disclosure}
+AI ran the experiments and drafted this poster. Not yet verified by a person.
+\end{minipage}
+\end{document}

@@ -1,0 +1,177 @@
+% Not compiled here (no LaTeX installed). Move into the venue's official template before submission.
+\documentclass[10pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage{pgfplots,url}
+\pgfplotsset{compat=1.17}
+\title{Relabel the Failures: Training Data from AI-Written Worlds in Small Simulations}
+\author{Dhilan Verma, Vanderbilt University}
+\date{}
+\begin{document}\maketitle
+\section*{Abstract}
+AI models can now write simulators and environments, which suggests training robots in worlds that no person recorded or engineered. In small 2D testbeds we ask what such worlds are worth, given how attempts are turned into training data. In a maze we crossed two labeling rules (keep successes; also relabel failures with where they ended) with four sources of training mazes. Relabeling added +5.9 [+4.1, +7.7] points averaged over sources, at data volume matched within each source. With successes only, policies trained in mazes from Claude-written programs trailed random-trained ones on random test mazes, but showed no clear difference on two test sets that no source produced. With relabeling they beat random-trained policies on those sets by 3.6 to 5.5 points. The interaction was not preregistered when first seen and its neutral-test check was partly supported. Relabeling is established; the tasks are toys; nothing involves video, people or robots.
+
+\section{Introduction}
+Robot learning is increasingly data-hungry, and demonstrations require people, hardware and places ~\cite{egomimic} ~\cite{oxe}. Generated experience is an alternative, and new tools make it look close: on December 21, 2026, OpenAI showed a restricted model building editable, interactive 3D game worlds ~\cite{openai}, and Anthropic reported stronger 3D and spatial ability in two new models ~\cite{anthropic}. Neither shows that such worlds train real robots. A pipeline from instruction to robot data has several links: build the world, choose scenarios, attempt the task, label the attempt and train. We ask which of these links matters in settings small enough to check exhaustively.
+
+Contributions, all at toy scale: (1) a label-rule by environment-source factorial in one maze, with a check on neutral test sets, suggesting that model-written worlds gain more from relabeling than random ones; (2) a test of model-written scenario generators, counting first-run success, validity, cost and downstream value; (3) negative results for adaptive selection and newer-model maps; (4) open code, results and failures. We do not claim relabeling, self-training or generated environments as new.
+
+\section{Related work}
+Relabeling an attempt with what it achieved is established ~\cite{her} ~\cite{gcsl}, and landing-point labels have trained real throwing ~\cite{tossing}. Self-training on filtered samples is common ~\cite{star} ~\cite{rest}, and unfiltered recursion can degrade models ~\cite{collapse}. Environments can be chosen adaptively ~\cite{paired} ~\cite{plr} or generated with language models, including scenes ~\cite{holodeck}, rewards ~\cite{eureka} and whole task pipelines ~\cite{robogen}. MimicGen and RoboCasa expand human demonstrations in simulation ~\cite{mimic} ~\cite{casa365}. Video models generate robot or human demonstrations ~\cite{dreamgen} ~\cite{gen2act} ~\cite{wh0}. Failure-driven data generation exists ~\cite{intervengen} ~\cite{f4r} ~\cite{failgen}, and verifier quality shapes outcomes ~\cite{neurobot} ~\cite{critic}. Outcome-conditioned imitation has known limits ~\cite{eysenbach}, and expert relabeling of visited states is classic ~\cite{dagger}. Robot work has compared relabeling, correction and success filtering ~\cite{lfh} ~\cite{sera} ~\cite{reguide}.
+
+\section{Method}
+\begin{verbatim}
+Algorithm 1: generate, attempt, label, retrain
+  data <- small set of seed demonstrations; train policy
+  for round in 1..R:
+      for scenario in SOURCE(round, outcomes so far):   # random | model-written | adaptive
+          trajectory <- roll out policy in scenario
+          (inputs, actions) <- LABEL(trajectory)         # pass/fail filter | relabel with achieved outcome
+          data <- data + (inputs, actions)
+      train policy on data
+  evaluate on held-out scenarios
+\end{verbatim}
+Maze navigation. A policy (one hidden layer, 32 units) moves on a $12\times12$ grid with 20\% walls, seeing a $5\times5$ window, goal direction and coarse distance, and its last action. It starts from 30 shortest-path demonstrations; 12 rounds of 300 attempts and 15,000 gradient steps. Loops are cut from kept trajectories. Relabeling sets the goal of a failed attempt to the cell where it ended and recomputes inputs.
+
+Basketball. A 2D projectile with drag and wind, fixed release angle; a 24-unit network chooses launch speed. 20 oracle shots, then 10 rounds of 200 noisy attempts and 8,000 steps. A landing label pairs the achieved distance with the speed used.
+
+Open world. $12\times12$ maps with up to eight randomly moving agents and sensor noise; 30 planner demonstrations, 10 rounds of 300 attempts, 12,000 steps. The planner sees the whole map without noise. The harder test uses $18\times18$, twelve agents.
+
+Environment sources. Map pools are 60 wall layouts per model, or 60 random ones, with start, goal and agents redrawn each attempt (open world, about 55\% success, so not comparable with maze numbers). Generator programs are complete scenario samplers written by a model from a plain-language task; we ran them in the open world, and, using only walls, start and goal, in the maze factorial. The sets named H, R, F, V, X, G and K in Table 2 are the hypotheses of successive studies; files are in the repository.
+
+\section{Experimental setup}
+Arms are compared on test scenarios never used in training, by paired differences over 10 seeds with 95\% t intervals. Hypotheses were written to local files before each confirmatory study; none was registered with a third party, and follow-ups motivated by earlier results say so. Holm correction is applied to the primary tests (Section 7); no power analysis. Model-written maps and programs were requested at low effort with one attempt each and no repair; 10 programs ran in a sandbox without network or write access, after inspection.
+
+\section{Results}
+\begin{figure}[h]\centering\begin{tikzpicture}\begin{axis}[width=0.55\linewidth,height=7cm,y dir=reverse,xlabel={paired difference (points)},ytick={1,...,13},yticklabels={{Relabel vs successes only, matched data (maze)},{Relabel vs planner data, matched data (maze)},{Relabel vs successes only, four sources (maze)},{Landing label vs pass/fail (ball)},{Noisy landing (0.3 m) vs pass/fail (ball)},{Sonnet 5.6 maps vs random maps},{Opus 5.6 maps vs random maps},{Sonnet 5.6 generators vs hand-written random},{Opus 5.6 generators vs hand-written random},{Failure-driven vs random (world)},{Difficulty-targeted vs random (world)},{Failure-driven vs random (ball)},{Difficulty-targeted vs random (ball)}},yticklabel style={font=\tiny},extra x ticks={0},extra x tick style={grid=major}]
+\addplot+[only marks,error bars/.cd,x dir=both,x explicit] coordinates {(3.60,1) += (1.16,0) -= (1.16,0)(4.30,2) += (1.92,0) -= (1.92,0)(5.89,3) += (1.78,0) -= (1.78,0)(1.91,4) += (0.83,0) -= (0.83,0)(-5.11,5) += (3.93,0) -= (3.93,0)(0.68,6) += (2.36,0) -= (2.36,0)(-0.59,7) += (2.44,0) -= (2.44,0)(-2.19,8) += (1.40,0) -= (1.40,0)(-3.11,9) += (1.65,0) -= (1.65,0)(-1.13,10) += (1.75,0) -= (1.75,0)(-1.74,11) += (1.82,0) -= (1.82,0)(-1.46,12) += (0.98,0) -= (0.98,0)(-3.31,13) += (0.88,0) -= (0.88,0)};
+\end{axis}\end{tikzpicture}\caption{What moved success and what did not. Each row is a paired comparison within one testbed (10 seeds); rows from different testbeds are not on a common scale of difficulty.}\end{figure}
+\subsection{Labeling failed attempts, at matched data volume}
+Relabeled data first beat successes only by +5.0 [+3.3, +6.7], with more training examples. Giving every arm the same number of new examples per round left +3.6 [+2.4, +4.8] over successes only and +4.3 [+2.4, +6.2] over planner data (at 30\% walls -0.3 [-3.6, +2.9]). The arms still differ in which states and goals they cover.
+
+\subsection{Labeling rule by environment source}
+\begin{table}[h]\centering\footnotesize\caption{Maze, label rule by environment source: held-out success (\%), matched data volume, 10 seeds.}\begin{tabular}{llll}\hline
+Source & Successes only & With relabeling & Interaction vs random \\ \hline
+Random & 81.5 & 84.2 & reference \\
+Model map layouts & 78.4 & 83.3 & +2.2 [-1.1, +5.5] \\
+Sonnet 5.6 programs & 74.3 & 82.8 & +5.8 [+1.8, +9.8] \\
+Opus 5.6 programs & 75.3 & 82.8 & +4.7 [+0.6, +8.8] \\
+\hline\end{tabular}\end{table}
+Averaged over sources, relabeling added +5.9 [+4.1, +7.7]. The labeling effect exceeded the largest source gap by +1.6 [-1.6, +4.7], which includes zero. A seed-demonstration-only policy scored 53.0\%. Exploratory: relabeling helped program-written sources more than random (Table 1). Each program serves two seeds; treating programs as the unit, the interaction is +5.8 [+1.8, +9.8] for Sonnet 5.6 and +4.7 [-1.5, +11.0] for Opus 5.6, so only the former holds. Volume is matched within a source, not across sources, so source gaps also mix in data amount.
+
+\subsection{Test mazes no source produced}
+Random test mazes favor the random source. We reran the factorial with identical seeds (original scores reproduced exactly) and also scored two new sets: straight-segment room layouts and carved mazes. The preregistered check was a positive interaction for each program source on each set: all four estimates are positive and three intervals exclude zero.
+
+\begin{table}[h]\centering\footnotesize\caption{Test mazes that no training source produced (success \%; gap is source minus random; exploratory except the interaction).}\begin{tabular}{llllll}\hline
+Test set, source & Successes only & With relabeling & Gap, successes only & Gap, relabeling & Interaction \\ \hline
+Room layouts, Random & 71.7 & 74.1 &  &  &  \\
+Room layouts, Model map layouts & 72.3 & 79.1 & +0.7 [-3.0, +4.3] & +5.0 [+2.2, +7.7] & +4.3 [-1.4, +10.0] \\
+Room layouts, Sonnet 5.6 programs & 71.5 & 79.1 & -0.2 [-4.5, +4.1] & +5.0 [+3.4, +6.6] & +5.2 [+1.7, +8.6] \\
+Room layouts, Opus 5.6 programs & 72.2 & 79.6 & +0.6 [-3.9, +5.0] & +5.5 [+2.8, +8.2] & +4.9 [-0.1, +10.0] \\
+Carved mazes, Random & 73.0 & 76.3 &  &  &  \\
+Carved mazes, Model map layouts & 72.5 & 79.7 & -0.5 [-4.6, +3.6] & +3.4 [+0.1, +6.7] & +3.9 [-2.0, +9.8] \\
+Carved mazes, Sonnet 5.6 programs & 69.2 & 79.9 & -3.8 [-8.7, +1.1] & +3.6 [+0.2, +6.9] & +7.4 [+1.1, +13.6] \\
+Carved mazes, Opus 5.6 programs & 68.6 & 80.1 & -4.4 [-10.7, +1.8] & +3.8 [+0.7, +6.9] & +8.3 [+1.8, +14.7] \\
+\hline\end{tabular}\end{table}
+\subsection{What kind of feedback}
+On the same basketball task and attempts, a landing label reached 94.9\%, made-or-missed 93.0\%, and a short-or-long correction of fixed size only 86.3\%. Landing noise of 0.3 m gave 87.9\% and 1 m gave 27.1\%. So a richer signal helped only when it yielded accurate labels. An exploratory sweep of correction size (0.1 to 1.0 m/s) did not rescue short-or-long feedback (best 86.3\%).
+
+\begin{figure}[h]\centering\begin{tikzpicture}\begin{axis}[width=0.7\linewidth,height=5cm,ylabel=success (\%),ymin=0,ymax=100,legend pos=outer north east,legend style={font=\tiny}]
+\addplot+[mark=none] coordinates {(0,50.4)(1,71.8)(2,78.5)(3,85.1)(4,87.8)(5,90.8)(6,92.5)(7,93.2)(8,93.6)(9,94.5)(10,94.9)};\addlegendentry{landing 0}
+\addplot+[mark=none] coordinates {(0,50.4)(1,71.3)(2,78.9)(3,84.5)(4,86.9)(5,90.1)(6,91.1)(7,93.0)(8,93.1)(9,94.6)(10,94.4)};\addlegendentry{landing 0.1}
+\addplot+[mark=none] coordinates {(0,50.4)(1,68.1)(2,72.9)(3,78.3)(4,80.6)(5,80.8)(6,86.7)(7,87.1)(8,87.8)(9,89.0)(10,87.9)};\addlegendentry{landing 0.3}
+\addplot+[mark=none] coordinates {(0,50.4)(1,35.2)(2,33.5)(3,31.3)(4,30.1)(5,33.4)(6,29.3)(7,29.6)(8,27.8)(9,29.3)(10,27.1)};\addlegendentry{landing 1}
+\addplot+[mark=none] coordinates {(0,50.4)(1,59.3)(2,63.9)(3,71.6)(4,75.2)(5,77.3)(6,81.6)(7,83.4)(8,83.5)(9,87.3)(10,86.3)};\addlegendentry{direction}
+\addplot+[mark=none] coordinates {(0,50.4)(1,63.9)(2,72.5)(3,79.5)(4,83.8)(5,86.2)(6,87.9)(7,90.4)(8,90.7)(9,91.6)(10,93.0)};\addlegendentry{passfail}
+\addplot+[mark=none] coordinates {(0,50.4)(1,72.4)(2,80.6)(3,84.6)(4,89.8)(5,92.0)(6,93.5)(7,94.2)(8,95.0)(9,94.8)(10,95.8)};\addlegendentry{oracle}
+\end{axis}\end{tikzpicture}\caption{Basketball in-range success by round under each feedback level (study 4).}\end{figure}
+\subsection{Model-written worlds with moving agents}
+Map pools from three models and a random pool were within a few points (held out: random 55.8\%, Sonnet 5.5 53.9\%, Sonnet 5.6 56.5\%, Opus 5.6 55.2\%). Sonnet 5.6 maps beat Sonnet 5.5 maps (+2.6 [+0.7, +4.5], exploratory) but not random maps. Asked in plain words for a whole scenario generator, 10 of 10 programs ran first time and produced valid scenarios, at a reported mean cost of \$0.04 (Sonnet 5.6) and \$0.12 (Opus 5.6) per program. Their data was slightly worse than the hand-written generator's on its own test distribution: -2.2 [-3.6, -0.8] and -3.1 [-4.8, -1.5]; on the larger test -1.1 [-2.4, +0.3] and -1.7 [-2.7, -0.8]. The test favors the hand-written generator, which an earlier AI session wrote, so this is not AI against human engineering. Treating the five programs per model as random widens the Sonnet held-out interval to include zero; each map pool is a single generation session.
+
+\subsection{Adaptive selection}
+Our first failure- and difficulty-driven samplers differed from uniform in at most about a tenth of draws, so their nulls meant little. A rank-based sampler (total variation distance 0.70) did not help in the open world (-1.1 [-2.9, +0.6], -1.7 [-3.6, +0.1]) and hurt in basketball (-1.5 [-2.4, -0.5], -3.3 [-4.2, -2.4]). This is one aggressive design: ties are broken by cell order, so early draws concentrate on the first cells.
+
+\section{Ablations}
+With a perfect verifier, loop cutting added +25.0 [+22.0, +28.1] points, though uncut arms also get fewer passes per example. False accepts of 1\% changed little (-0.2 [-1.7, +1.4]); at 25\% success fell by -9.7 [-13.0, -6.3]; false rejects of 50\% cost -5.5 [-7.5, -3.4] (Figure 3). Whether errors concentrated on particular failures are worse is unresolved, because our arms added unequal amounts of bad data.
+
+\begin{figure}[h]\centering\begin{tikzpicture}\begin{axis}[width=0.7\linewidth,height=5cm,ylabel=success (\%),ymin=0,ymax=100,legend pos=outer north east,legend style={font=\tiny}]
+\addplot+[mark=none] coordinates {(0.0,81.6)(0.01,81.4)(0.05,78.9)(0.1,76.0)(0.25,71.9)(0.5,66.7)(1.0,63.7)};\addlegendentry{False accepts}
+\addplot+[mark=none] coordinates {(0.0,81.6)(0.25,81.2)(0.5,76.1)(0.9,61.8)};\addlegendentry{False rejects}
+\end{axis}\end{tikzpicture}\caption{Held-out maze success against verifier error rate (study 2).}\end{figure}
+\section{Statistical analysis}
+\begin{table}[h]\centering\footnotesize\caption{Preregistered hypotheses and outcomes (local preregistration files).}\begin{tabular}{p{7cm}p{6cm}}\hline
+Hypothesis & Outcome \\ \hline
+H1 verifier errors degrade gradually (study 2) & Partly: false-reject prediction failed \\
+H2 self-generated noninferior to planner, successes only & Not supported \\
+H3 verification and loop cutting help & Supported (confounded with data volume) \\
+H4 failure-targeted maps help & Not established after wall-count control \\
+H5 concentrated errors differ from random & Inconclusive: arms added unequal bad data \\
+H6 rounds beat one static batch (ball) & In range only; negligible size \\
+H7, H10 adaptive scenarios help (weak sampler) & Inconclusive: sampler too close to random \\
+H8 fresh random beats fixed wall pool & Not supported \\
+H9 Sonnet 5.5 maps beat random maps & Not supported \\
+H7b, H10b adaptive help (sharp sampler) & Not supported; worse in basketball \\
+R1 relabeling beats successes only (maze) & Supported \\
+R2 relabeling noninferior to planner (maze) & Supported held out and larger; not shown at 30\% walls \\
+F1 landing labels beat pass/fail & Supported (replication) \\
+F2 landing $>$ short/long $>$ pass/fail & Not supported: short/long was worst \\
+F3 pass/fail shortfall larger at 400 attempts & Supported unadjusted only \\
+F4 noisy landing (0.3 m) beats pass/fail & Not supported: worse, unadjusted \\
+G1 Opus 5.6 maps beat random maps & Not supported \\
+G2 Opus 5.6 maps beat Sonnet 5.5 maps & Not supported \\
+K1 at least 8 of 10 generators work first time & Supported (10 of 10) \\
+K2 generators within 2 points of hand-written & Not supported for either model \\
+V1, V2 relabeling result holds at matched data volume & Supported \\
+X1 relabeling helps across four sources (maze) & Supported \\
+X2 labeling effect exceeds largest source gap & Not established \\
+X3 interaction survives neutral tests & Partly: 3 of 4 intervals above zero \\
+\hline\end{tabular}\end{table}
+Holm correction across the 23 primary tests (script in the repository; noninferiority one-sided) keeps H3, R1, V1 and X1, establishes noninferiority for R2 and V2, and keeps H7b in basketball in the direction opposite to the hypothesis. The family omits H1, the weak-sampler H7 and H10, K1 (a count) and study 10; H5 is represented by its far-goal test only. F3 (adjusted p = 0.06), F4 (p = 0.20), H6 and F2 do not survive, and neither does X2. Intervals describe seed-to-seed variation of one network design on fixed tests, not variation across tasks.
+
+\section{Discussion}
+In the maze, what a training world was worth depended on how its attempts were labeled and on which worlds were tested. A practical question about a virtual world is therefore what labels it can return for every attempt, as well as what it looks like and who wrote it. Video alone lacks actions and outcomes; an interactive world can provide them, if its physics is right and the achieved outcome is a goal the robot could have been asked for. Many manipulation tasks do not satisfy that simply. The implication for a purchased-data moat is narrow: generation may reduce demonstrations where outcomes can be labeled accurately; nothing here shows it for video or for real hardware.
+
+\section{Limitations}
+Toy 2D tasks, tiny networks, untuned settings; no video, vision, 3D physics, contact, retargeting, human data or robot. Planner and oracle are programs, not human demonstrators. The open-world runs were still improving when stopped, and loop cutting there can delete needed avoidance moves. Basketball is near its ceiling in range. The model studies cover only Claude models (one vendor), with one prompt per task and low effort. The neutral test sets were chosen by the same AI that ran the study, after seeing the first results.
+
+\section{Conclusion}
+Model-written generators were cheap and ran first time. Their value looked negative on tests that resembled the baseline, and positive on new test sets once failures were relabeled. A real test should compare label extraction methods on a manipulation benchmark, with generated and human egocentric video matched in amount and passed through one pipeline.
+
+\section*{Reproducibility checklist}
+Code, seeds, preregistrations, raw per-run results, model outputs and this build script are in the repository; standard-library Python 3.9 on an Apple M4. Model calls are not deterministic, so their saved outputs are the artifacts of record.
+
+\section*{AI-use disclosure}
+The author proposed the thesis and research directions and supplied a draft report. An AI system (Claude, Anthropic, including Claude Sonnet 5.6) designed the experiments, wrote and ran the code, analyzed results, searched and summarized literature, drafted this text and simulated its peer review. Claude models also wrote the model-authored maps and generator programs that are objects of study. Anthropic therefore both makes the drafting system and makes two of the models evaluated. No person has yet verified the code, numbers or citations.
+
+\begin{thebibliography}{99}
+\bibitem{egomimic} Kareer et al. EgoMimic: Scaling Imitation Learning via Egocentric Video. 2024. \url{https://arxiv.org/abs/2410.24221}
+\bibitem{oxe} Open X-Embodiment Collaboration. Open X-Embodiment: Robotic Learning Datasets and RT-X Models. 2023. \url{https://arxiv.org/abs/2310.08864}
+\bibitem{openai} OpenAI. The next generation of game development. December 21, 2026. \url{https://openai.com/index/next-generation-game-development/}
+\bibitem{anthropic} Anthropic. Introducing Claude Opus 5.6 and Claude Sonnet 5.6. December 21, 2026. \url{https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6}
+\bibitem{her} Andrychowicz et al. Hindsight Experience Replay. 2017. \url{https://arxiv.org/abs/1707.01495}
+\bibitem{gcsl} Ghosh et al. Learning to Reach Goals via Iterated Supervised Learning. 2019. \url{https://arxiv.org/abs/1912.06088}
+\bibitem{tossing} Zeng et al. TossingBot: Learning to Throw Arbitrary Objects with Residual Physics. 2019. \url{https://arxiv.org/abs/1903.11239}
+\bibitem{star} Zelikman et al. STaR: Bootstrapping Reasoning With Reasoning. 2022. \url{https://arxiv.org/abs/2203.14465}
+\bibitem{rest} Gulcehre et al. Reinforced Self-Training (ReST) for Language Modeling. 2023. \url{https://arxiv.org/abs/2308.08998}
+\bibitem{collapse} Shumailov et al. AI models collapse when trained on recursively generated data. Nature 631, 2024. \url{https://www.nature.com/articles/s41586-024-07566-y}
+\bibitem{paired} Dennis et al. Emergent Complexity and Zero-shot Transfer via Unsupervised Environment Design. 2020. \url{https://arxiv.org/abs/2012.02096}
+\bibitem{plr} Jiang et al. Prioritized Level Replay. 2020. \url{https://arxiv.org/abs/2010.03934}
+\bibitem{holodeck} Yang et al. Holodeck: Language Guided Generation of 3D Embodied AI Environments. CVPR 2024. \url{https://arxiv.org/abs/2312.09067}
+\bibitem{eureka} Ma et al. Eureka: Human-Level Reward Design via Coding Large Language Models. ICLR 2024. \url{https://arxiv.org/abs/2310.12931}
+\bibitem{robogen} Wang et al. RoboGen: Towards Unleashing Infinite Data for Automated Robot Learning via Generative Simulation. 2023. \url{https://arxiv.org/abs/2311.01455}
+\bibitem{mimic} Mandlekar et al. MimicGen: A Data Generation System for Scalable Robot Learning using Human Demonstrations. CoRL 2023. \url{https://proceedings.mlr.press/v229/mandlekar23a.html}
+\bibitem{casa365} Nasiriany et al. RoboCasa365: A Large-Scale Simulation Framework for Training and Benchmarking Generalist Robots. ICLR 2026. \url{https://arxiv.org/abs/2603.04356}
+\bibitem{dreamgen} Jang et al. DreamGen: Unlocking Generalization in Robot Learning through Video World Models. 2025. \url{https://arxiv.org/abs/2505.12705}
+\bibitem{gen2act} Bharadhwaj et al. Gen2Act: Human Video Generation in Novel Scenarios enables Generalizable Robot Manipulation. 2024. \url{https://arxiv.org/abs/2409.16283}
+\bibitem{wh0} Chen et al. Wh0: Generative World Models as Scalable Sources of Egocentric Human Hand Manipulation Data. 2026. \url{https://arxiv.org/abs/2606.22136}
+\bibitem{intervengen} Hoque et al. IntervenGen: Interventional Data Generation for Robust and Data-Efficient Robot Imitation Learning. 2024. \url{https://arxiv.org/abs/2405.01472}
+\bibitem{f4r} Yu et al. F4R: Failure-Driven Recognition, Reconstruction, Refinement, and Redeployment for Continual Robot Self-Improvement. 2026. \url{https://arxiv.org/abs/2609.35575}
+\bibitem{failgen} Santhosh, Sathe, Jhunjhunwala. FailureGen: Scalable Robot Failure Data Generation with World Models. 2026. \url{https://arxiv.org/abs/2611.22367}
+\bibitem{neurobot} Xu et al. NeuRobot: Self-Discovery-Driven Policy Evolution for Robot Manipulation. 2026. \url{https://arxiv.org/abs/2612.10197}
+\bibitem{critic} Luo et al. CriticHack: Evaluating Visual Rewards Under Robot Policy Optimization. 2026. \url{https://arxiv.org/abs/2610.02527}
+\bibitem{eysenbach} Eysenbach et al. Imitating Past Successes can be Very Suboptimal. 2022. \url{https://arxiv.org/abs/2206.03378}
+\bibitem{dagger} Ross, Gordon, Bagnell. A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning. 2010. \url{https://arxiv.org/abs/1011.0686}
+\bibitem{lfh} Xu et al. Learning from Hindsight for VLA Reinforcement Learning. 2026. \url{https://arxiv.org/abs/2607.09042}
+\bibitem{sera} Li et al. Old Experience, New Lessons: Relabeling Autonomous Robot Rollouts in Interactive Imitation Learning. 2026. \url{https://arxiv.org/abs/2611.24273}
+\bibitem{reguide} Lin et al. ReGuide: From Test-Time Guidance to Self-Improving Diffusion Policies. 2026. \url{https://arxiv.org/abs/2606.28939}
+\end{thebibliography}\end{document}

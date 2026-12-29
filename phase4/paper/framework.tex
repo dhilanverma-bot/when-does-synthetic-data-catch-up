@@ -1,0 +1,24 @@
+\section{A framework: what has to go right for synthetic data to be useful}\label{sec:framework}
+Generating trajectories is one step. Whether they improve a robot depends on at least six things that are easy to confuse. The framework below organizes questions; it is our proposal, not a tested model.
+\begin{center}\small
+generation $\rightarrow$ verification $\rightarrow$ coverage $\rightarrow$ training $\rightarrow$ evaluation $\rightarrow$ real outcomes (then back to generation)
+\end{center}
+\begin{table}[htbp]\centering\caption{Six factors, and what this project can say about each.}\label{tab:framework}\footnotesize
+\begin{tabular}{p{0.16\linewidth}p{0.3\linewidth}p{0.44\linewidth}}\toprule
+Factor & Question & In this project \\ \midrule
+Generation & Can trajectories be produced at will? & Measured for scripted programs in two known tasks \\
+Verification & Did the trajectory achieve what was meant, robustly and physically? & Task success only, by the simulator's human-written criterion \\
+Coverage & Which situations and recoveries appear? & One noise intervention (Phase 4): positive; mechanism not isolated \\
+Simulation fidelity & Would the outcome hold outside the simulator? & Not studied \\
+Human expertise & Who defines the task, the reward and what counts as failure? & Existing human-built benchmark; no expert condition \\
+Real-world feedback & Do deployed outcomes correct the generator? & None \\ \bottomrule
+\end{tabular}\end{table}
+\subsection{Volume is not verified experience}
+A trajectory that reaches a success predicate may still depend on luck, on a narrow friction value, or on behavior that would damage hardware. Replaying demonstrations under perturbed physics is one way to find such cases, and a recent preprint reports gains from filtering on it in one of our tasks \cite{lucky}. Learned and influence-based curation are related approaches \cite{hejna25,demoscore,agia25}. When the same kind of model writes both the data and the test of the data, errors can be shared and go unseen, and proxy objectives can be satisfied without the intended goal \cite{skalse}. In our study the success test was not written by the generating model, but it checks only task completion. The same gap appears outside robotics: a part can satisfy a geometric specification and still be impossible to manufacture. That example is an illustration, not a result.
+\subsection{Known failures and unknown ones}
+A generator can multiply the variations its author thought of. It is a hypothesis that it multiplies them faster than it discovers the ones nobody thought of, so that volume improves performance in distribution more than outside it. Related evidence exists on the components: policies lose substantial success under systematic perturbations \cite{colosseum}, which factors are varied during collection affects unseen combinations \cite{composition}, and feedback-driven or failure-targeted data can help \cite{adr,intervengen,pcat}. We tested no held-out perturbations. Our earlier two-dimensional failure-driven selection did not help, and hurt in one testbed, which is far too little to judge the general idea.
+\subsection{Embodiment-transfer efficiency}
+Data recorded from people's own hands must be turned into robot actions before a robot can learn from it. Call the fraction of recorded demonstrations that become successful robot demonstrations the \emph{embodiment-transfer efficiency}, reported together with the supervision the conversion added and a positive control for the converter. If it is low, more recording buys little until the converter improves, so it is a potential bottleneck alongside environments, verification and failure discovery. In one small pipeline it was 15\%, or 45\% with object-informed correction (Section~\ref{sec:pilot}); that is a property of the pipeline as much as of the data, and no general value is claimed.
+
+\subsection{Human expertise}
+Language models can write reward functions and environment variations that perform well given a simulator and a success signal \cite{eureka,dreureka}. In our pipeline the programs were written and repaired by a model without human code edits, from automatically returned failure states. The simulator, the tasks, the success criteria and the human demonstrations used for comparison were built by people, and a person set the question and scope. We cannot say whether expert oversight remains necessary, because we have no condition with and without it.

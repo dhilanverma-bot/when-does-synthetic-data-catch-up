@@ -1,0 +1,4 @@
+can 0.2 {'a': 20, 'b': 20, 'c': 20}
+can a {'attempts': 300, 'successes': 297, 'frames': 59801}
+can b {'attempts': 300, 'successes': 296, 'frames': 51474}
+can c {'attempts': 300, 'successes': 294, 'frames': 53361}

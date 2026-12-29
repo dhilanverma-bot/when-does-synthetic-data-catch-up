@@ -1,0 +1,52 @@
+\section{Embodiment transfer and data preprocessing: an exploratory investigation}\label{sec:pilot}
+Everything above called ``human'' is teleoperation of a simulated arm. This section asks what it takes to use movement that people made with their own hands. It is exploratory: one small dataset, one converter and one kind of task, although its protocol was committed before any test move was replayed.
+
+\subsection{Design}
+We took pick-and-place recordings from HO-Cap \cite{hocap}, which gives 3-D hand joints and object poses from a calibrated multi-camera rig (so not egocentric video alone). Each object move was rebuilt in simulation with a box of the object's size, and the thumb-tip and index-tip paths were turned into gripper actions. An AI-written program ran in the same scenes. Fourteen moves were used for development and 20, from five other people, for testing (the preregistration says six; one had no usable move).
+
+\subsection{Results}
+\begin{table}[htbp]\centering\caption{Successful demonstrations on 20 held-out human moves.}\label{tab:pilot}\small
+\begin{tabular}{lrrr}\toprule
+Source & All & Tall objects & Flat objects \\ \midrule
+AI-written program (closed loop, exact state) & 20/20 & 11/11 & 9/9 \\
+Retargeted hand paths (open loop) & 3/20 & 0/11 & 3/9 \\
+Hand paths with object-informed correction & 9/20 & 3/11 & 6/9 \\ \bottomrule
+\end{tabular}\end{table}
+The program succeeded on 17 moves where the uncorrected replay failed, with none the other way (exact McNemar $p<0.001$; moves cluster within people, so this is descriptive).
+
+\subsection{Why this is not evidence that human data is worse}
+\begin{itemize}
+\item \emph{Unequal feedback.} The program reads the object's position at every step and reacts. The hand replay is fixed in advance.
+\item \emph{Gripper constraints.} A two-finger gripper held vertical cannot copy a five-fingered hand or a side grasp. Holding it vertical was our design choice, and the uncorrected replay succeeded on none of the 11 tall objects.
+\item \emph{Conversion losses.} In a positive control, 40 unseen teleoperated demonstrations were reduced to two fingertip paths and converted the same way. Only 26 still succeeded, and 19 with 1~cm of added noise. The control used a different scene, so it bounds the interpretation and cannot be subtracted from the result.
+\item \emph{No downstream training.} No policy was trained. The counts measure conversion into successful demonstrations, not how well a robot would learn from them.
+\end{itemize}
+People completed these moves; the failures happened between their hands and our robot.
+
+\subsection{What the preprocessing involved}
+\begin{table}[htbp]\centering\caption{Steps between a recorded hand and a robot demonstration.}\label{tab:preproc}\small
+\begin{tabular}{p{0.24\linewidth}p{0.66\linewidth}}\toprule
+Step & In this pilot \\ \midrule
+Tracking & Hand joints and object poses came ready-made from the dataset's authors; we paid nothing for them \\
+Segmentation & Rules to find single object moves and to discard unusable ones \\
+Coordinate alignment & Camera to table frame, then each move re-centered on the simulated table \\
+Retargeting and grasp conversion & Two fingertips to gripper position, heading and closing times \\
+Timing & Playback slowed to 0.15 of recorded speed; frame-rate bug found and fixed in development \\
+Corrective supervision & Second arm only: object center, narrow side and box height used to move the grasp \\
+Verification & Every attempt replayed in physics and scored; most were rejected \\ \bottomrule
+\end{tabular}\end{table}
+
+\subsection{Economics: what a usable human demonstration costs}\label{sec:usable}
+Acquisition is what a data contract usually prices, but it is not the whole cost. A buyer needs demonstrations a robot can learn from, so a fuller account is
+\[
+C_{\text{usable}}=\frac{c_a+c_t+c_l+c_r+c_g+c_c+c_v}{y},
+\]
+where, per recorded demonstration, $c_a$ is acquisition, $c_t$ tracking, $c_l$ coordinate alignment, $c_r$ retargeting, $c_g$ grasp conversion, $c_c$ corrective supervision and $c_v$ verification, and the yield $y$ is the fraction of recordings that end up usable. Some terms are largely one-off engineering to be spread over the data, and some recur per recording. We measured no price for any term. We observed only the yield, for one converter: 0.15, or 0.45 with a correction that itself needs object poses. At a yield of 0.15, one usable demonstration needs about seven recordings; better tools could change that figure a great deal.
+
+Trajectories generated directly in a robot's action space skip hand tracking, retargeting and grasp conversion, because the action recorded is the action the robot took. That is a real structural advantage, and it has its own bill: a simulator, object models and success checks; writing and repairing the program for each task; compute; and verification. It also moves the transfer problem instead of removing it. The trajectories fit the robot and simulator they were made in, and another robot or the physical world needs its own evidence, which we do not have. A fair comparison prices both routes to the same verified policy success. We cannot do that yet.
+
+\subsection{A future controlled experiment (not run)}\label{sec:transferexp}
+First require the converter to keep at least 90\% of teleoperated demonstrations reduced to hand-like points, using full gripper orientation and object-relative correction developed on teleoperation data only. Then record new hand demonstrations of the simulated tasks, and train policies on retargeted hand data, teleoperation passed through the same converter, raw teleoperation and program data, with matched source counts and frames and a preregistered analysis. Also restrict the program to open-loop replay, to separate the effect of feedback. If the converter fails the first step, no comparison of data sources should be run.
+
+\subsection{A follow-up on the converter alone}
+The author then approved a budget-limited attempt to raise the converter to at least 90\% on robot teleoperation demonstrations reduced to two fingertips (Can). Development used demonstrations 0--99; the frozen converter was run once on demonstrations 100--199. It succeeded on 76 of 100 (Wilson 95\% interval 67--83\%) against 66 for the pilot's converter on the same demonstrations (paired: 14 against 4 discordant, exact $p=0.031$, secondary). The target was not met. The main change read grasp and release times from the fingertip path: taking the release from when the object stops moving had made the robot carry the object back after the demonstrator had let go. The converter was not rerun on the human hand moves, so the pilot's results are unchanged.

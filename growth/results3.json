@@ -1,0 +1,132 @@
+[
+ {
+  "arm": "targeted_fixed",
+  "seed": 100,
+  "final": {
+   "held_out": 0.848,
+   "larger_map": 0.8,
+   "more_obstacles": 0.692
+  },
+  "transitions": 22699,
+  "kept": 1941,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "targeted_fixed",
+  "seed": 101,
+  "final": {
+   "held_out": 0.848,
+   "larger_map": 0.808,
+   "more_obstacles": 0.622
+  },
+  "transitions": 21385,
+  "kept": 1846,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "targeted_fixed",
+  "seed": 102,
+  "final": {
+   "held_out": 0.734,
+   "larger_map": 0.734,
+   "more_obstacles": 0.594
+  },
+  "transitions": 19545,
+  "kept": 1735,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "targeted_fixed",
+  "seed": 103,
+  "final": {
+   "held_out": 0.858,
+   "larger_map": 0.786,
+   "more_obstacles": 0.658
+  },
+  "transitions": 22556,
+  "kept": 1905,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "targeted_fixed",
+  "seed": 104,
+  "final": {
+   "held_out": 0.828,
+   "larger_map": 0.804,
+   "more_obstacles": 0.672
+  },
+  "transitions": 23529,
+  "kept": 1989,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "targeted_fixed",
+  "seed": 105,
+  "final": {
+   "held_out": 0.856,
+   "larger_map": 0.828,
+   "more_obstacles": 0.65
+  },
+  "transitions": 22857,
+  "kept": 1995,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "targeted_fixed",
+  "seed": 106,
+  "final": {
+   "held_out": 0.834,
+   "larger_map": 0.776,
+   "more_obstacles": 0.652
+  },
+  "transitions": 19189,
+  "kept": 1723,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "targeted_fixed",
+  "seed": 107,
+  "final": {
+   "held_out": 0.838,
+   "larger_map": 0.81,
+   "more_obstacles": 0.644
+  },
+  "transitions": 23383,
+  "kept": 2008,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "targeted_fixed",
+  "seed": 108,
+  "final": {
+   "held_out": 0.858,
+   "larger_map": 0.83,
+   "more_obstacles": 0.694
+  },
+  "transitions": 23410,
+  "kept": 1970,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "targeted_fixed",
+  "seed": 109,
+  "final": {
+   "held_out": 0.796,
+   "larger_map": 0.766,
+   "more_obstacles": 0.612
+  },
+  "transitions": 20756,
+  "kept": 1834,
+  "precision": 1.0,
+  "shortfall": 0
+ }
+]

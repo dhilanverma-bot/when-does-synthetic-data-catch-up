@@ -1,0 +1,12 @@
+1408.8 v0 0 100 noise=0.0 {} -> dev/v0.json
+442.4 v1 0 0 noise=0.0 {"tilt":true} demos=32 -> dev/tilt.json
+457.0 v1 0 0 noise=0.0 {"settle_tol":0.01} demos=32 -> dev/settle.json
+457.9 v1 0 0 noise=0.0 {"lead":0} demos=32 -> dev/lead0.json
+615.9 v1 0 0 noise=0.0 {"speed":0.1} demos=32 -> dev/slow.json
+60.0 trace.py demos 8,11,25,23 (timed by hand, approximate)
+438.8 v1 0 0 noise=0.0 {"release":"far","grasp":"low"} demos=32 -> dev/events.json
+40.0 trace.py demos 28,53 (approximate)
+252.8 v1 0 0 noise=0.0 {"release":"far","grasp":"low","tilt":true} demos=18 -> dev/events_tilt.json
+172.3 v1 0 0 noise=0.0 {"release":"far","grasp":"low"} demos=12 -> dev/regress.json
+1397.0 v1 100 100 noise=0.0 {"release":"far","grasp":"low"} demos=100 -> val/v1.json
+1390.9 v0 100 100 noise=0.0 {} demos=100 -> val/v0.json

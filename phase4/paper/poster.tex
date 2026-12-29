@@ -1,0 +1,45 @@
+\documentclass[20pt]{extarticle}
+\usepackage[paperwidth=36in,paperheight=24in,margin=1in]{geometry}
+\usepackage{xcolor}
+\input{preamble}
+\definecolor{accent}{HTML}{0072B2}
+\pagestyle{empty}
+\newcommand{\head}[1]{\par\vspace{0.7em}\noindent{\color{accent}\LARGE\bfseries #1}\par\vspace{0.2em}}
+\newcommand{\col}[1]{\begin{minipage}[t]{0.32\textwidth}\vspace{0pt}\fontsize{33}{43}\selectfont\raggedright #1\end{minipage}}
+\begin{document}
+\begin{center}
+{\fontsize{60}{70}\selectfont\bfseries\color{accent} When Does Synthetic Data Catch Up?}\\[0.2em]
+{\fontsize{36}{44}\selectfont Training Budgets and Policy Architecture in Robotic Imitation Learning}\\[0.5em]
+{\LARGE Dhilan Verma, Vanderbilt University \quad|\quad Draft, December 2026. Not peer reviewed.}
+\end{center}
+\vspace{0.3in}
+\noindent
+\col{\head{Question}
+Can demonstrations from programs written by a language model substitute for human demonstrations when training a robot policy?
+\head{Design}
+robomimic Can and Square, simulated. Three controller programs per task. Equal training frames. Checkpoint selected on validation states, scored on separate test states. 150 preregistered runs. ``Human'' means teleoperation of a \emph{simulated} arm.
+\head{Confirmatory result}
+Memoryless policy, up to 500k steps, clean controller minus human:\\
+\textbf{Can $-4.1$ pp} [$-9.4$, $+1.2$]\\
+\textbf{Square $+5.3$ pp} [$+0.5$, $+10.2$]\\
+Both noninferior at a 10~pp margin. Square is not significantly better after correction.
+\head{Sensitivity}
+Resampling programs and test states too: Can [$-15.6$, $+5.2$], beyond the margin.}\hfill
+\col{\includegraphics[width=\linewidth]{figs/p4_curves.pdf}
+\vspace{0.5em}
+
+\head{Boundary: policy architecture (secondary)}
+Recurrent policy, 200k steps, clean controller minus human:\\
+\textbf{Can $-54$ pp, Square $-40$ pp.}\\
+Controller curves were still rising. The cause is not known.}\hfill
+\col{\head{Training budget (secondary)}
+At a fixed 60k steps, clean controller data trailed by 49 (Can) and 52 (Square) pp. The fixed 200k differences were $-6$ and $-3$ pp.
+\head{Execution noise (secondary)}
+Noise during collection raised success over clean data by \textbf{10 and 13 pp} at selected checkpoints (5 seeds). Noise injection is an established technique.
+\head{Take-away}
+State the training budget, checkpoint rule, policy class and collection procedure with any claim that generated data matches human data.
+\head{Limits}
+Two tasks, state observations, one model's programs, simulation only. No equivalence, general substitutability, real-robot, video or cost claim.
+\head{AI use}
+AI systems designed, ran, analyzed and drafted this work. No person has independently verified it.}
+\end{document}

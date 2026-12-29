@@ -1,0 +1,17 @@
+[
+  {"id": "pilot-not-found", "date": "2026-12-21", "script": "not_found_pilot/run.py", "results": "not_found_pilot/RESULTS.md", "preregistered": false, "status": "abandoned: ceiling on the one model tested"},
+  {"id": "growth-1", "date": "2026-12-21", "script": "growth/nav.py", "results": "growth/results.json", "seeds": [0, 4], "preregistered": false, "status": "complete"},
+  {"id": "growth-1-long", "date": "2026-12-21", "script": "growth/long.py", "results": "growth/results_long.json", "seeds": [0, 4], "preregistered": false, "status": "complete, added after seeing round 12"},
+  {"id": "growth-2", "date": "2026-12-21", "script": "growth/exp2.py", "results": "growth/results2.json", "seeds": [100, 109], "preregistered": "growth/PREREGISTRATION2.md (local)", "status": "complete: H1 partly, H2 failed, H3 held, H4 not established (see growth-3)"},
+  {"id": "growth-3", "date": "2026-12-21", "script": "growth/exp3.py", "results": "growth/results3.json", "seeds": [100, 109], "preregistered": false, "status": "complete: post-hoc fixed-density control after audit"},
+  {"id": "study-3S-systematic", "date": "2026-12-21", "script": "growth/exp4.py", "results": "growth/results4.json", "seeds": [200, 209], "preregistered": "growth/PREREGISTRATION3.md (local)", "status": "complete"},
+  {"id": "study-3A-basketball", "date": "2026-12-21", "script": "growth/basketball.py", "results": "growth/results_ball.json", "seeds": [200, 209], "preregistered": "growth/PREREGISTRATION3.md (local)", "status": "complete"},
+  {"id": "study-3B-openworld", "date": "2026-12-21", "script": "growth/openworld.py", "results": "growth/results_world.json", "seeds": [200, 209], "preregistered": "growth/PREREGISTRATION3.md (local)", "status": "complete"},
+  {"id": "study-4-feedback", "date": "2026-12-21", "script": "growth/feedback.py", "results": "growth/results_feedback.json", "seeds": [300, 309], "preregistered": "growth/PREREGISTRATION4.md (local)", "status": "complete"},
+  {"id": "study-5-model-maps", "date": "2026-12-21", "script": "growth/map_models.py", "results": "growth/results_models.json", "seeds": [310, 319], "preregistered": "growth/PREREGISTRATION5.md (local)", "status": "complete"},
+  {"id": "study-6-generators", "date": "2026-12-21", "script": "growth/ai_generator.py", "results": "growth/results_generator.json", "seeds": [320, 329], "preregistered": "growth/PREREGISTRATION6.md (local)", "status": "complete"},
+  {"id": "study-7-followup", "date": "2026-12-21", "script": "growth/followup.py", "results": "growth/results_followup.json", "seeds": [400, 409], "preregistered": "growth/PREREGISTRATION7.md (local)", "status": "complete"},
+  {"id": "study-8-volume", "date": "2026-12-21", "script": "growth/volume.py", "results": "growth/results_volume.json", "seeds": [500, 509], "preregistered": "growth/PREREGISTRATION8.md (local)", "status": "complete"},
+  {"id": "study-9-factorial", "date": "2026-12-21", "script": "growth/factorial.py", "results": "growth/results_factorial.json", "seeds": [600, 609], "preregistered": "growth/PREREGISTRATION9.md (local)", "status": "complete"},
+  {"id": "study-10-neutral", "date": "2026-12-21", "script": "growth/neutral.py", "results": "growth/results_neutral.json", "seeds": [600, 609], "preregistered": "growth/PREREGISTRATION10.md (local)", "status": "complete"}
+]

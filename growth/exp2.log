@@ -1,0 +1,31 @@
+20/210
+40/210
+60/210
+80/210
+100/210
+120/210
+140/210
+160/210
+180/210
+200/210
+seed_only     51.1  39.6  33.9  kept=0 shortfall=0
+fp_0.0        81.6  77.5  63.9 precision=1.00 kept=2590 shortfall=0
+fp_0.01       81.4  76.7  62.7 precision=1.00 kept=2601 shortfall=0
+fp_0.05       78.9  74.5  61.1 precision=0.98 kept=2617 shortfall=0
+fp_0.1        76.0  69.9  57.6 precision=0.95 kept=2584 shortfall=0
+fp_0.25       71.9  65.7  53.5 precision=0.89 kept=2700 shortfall=0
+fp_0.5        66.7  59.8  49.4 precision=0.77 kept=2941 shortfall=0
+fp_1.0        63.7  55.1  45.8 precision=0.61 kept=3600 shortfall=0
+fn_0.25       81.2  75.8  63.5 precision=1.00 kept=1911 shortfall=0
+fn_0.5        76.1  70.7  56.1 precision=1.00 kept=1228 shortfall=0
+fn_0.9        61.8  51.6  41.9 precision=1.00 kept=206 shortfall=0
+raw_fp_0.0    56.6  46.5  39.0 precision=1.00 kept=2060 shortfall=0
+raw_fp_0.1    49.5  39.2  33.1 precision=0.91 kept=2033 shortfall=0
+raw_fp_0.5    40.3  28.6  24.2 precision=0.62 kept=2611 shortfall=0
+raw_fp_1.0    34.2  22.0  19.8 precision=0.42 kept=3600 shortfall=0
+mix_0.0       74.9  69.1  56.8 precision=1.00 kept=1200 shortfall=0
+mix_0.25      83.6  80.3  67.1 precision=1.00 kept=900 shortfall=0
+mix_0.5       85.1  82.4  70.7 precision=1.00 kept=600 shortfall=0
+mix_0.75      83.8  81.3  69.7 precision=1.00 kept=300 shortfall=0
+mix_1.0       79.9  75.0  66.9  kept=0 shortfall=0
+targeted      83.1  79.8  67.1 precision=1.00 kept=1749 shortfall=0

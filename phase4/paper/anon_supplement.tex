@@ -1,0 +1,30 @@
+\documentclass{article}
+\def\ANON{}
+\usepackage[nonatbib]{neurips_2026}
+\input{preamble}\usepackage{float}
+\title{Supplementary Material:\\ When Does Synthetic Data Catch Up?}
+\author{Anonymous Author(s)}
+\begin{document}
+\maketitle
+\section{Design and evidence status}
+The study comprises 150 runs. An earlier preregistered study of 130 runs motivated it; no run is shared between them.
+\begin{table}[H]\centering\caption{Design and median training CPU minutes per run.}\footnotesize\setlength{\tabcolsep}{3.5pt}\input{gen/p4_design}\end{table}
+Confirmatory: clean controller minus human data, memoryless policy, validation-selected checkpoints within 500,000 steps. Secondary, preregistered: all other comparisons named in the preregistration. Exploratory: noise-augmented minus human data at selected checkpoints. Post hoc: the same at 60,000 steps.
+\section{Protocol details}
+\textbf{States.} Controller development seed 5000, demonstration collection 6000, validation 9000 (50 states), test 9100 (100 states). Pilots used 999 and 998. No validation start state coincides with a test start state.
+\textbf{Observation} (23 numbers): object-to-gripper position (3) and quaternion (4), object position (3) and quaternion (4), gripper position (3), quaternion (4) and joint positions (2). Actions: 7 numbers in $[-1,1]$.
+\textbf{Policies.} Memoryless: two ReLU layers of 1024 units. Recurrent: two LSTM layers of width 400, sequence length 10, hidden state reset every 10 steps at test. Both: five-component Gaussian mixture with $\tanh$ means and softplus standard deviations plus $10^{-4}$; at test a component is sampled and its mean executed. Adam, learning rate $10^{-4}$, batch size 100 (frames for the memoryless policy, windows of 10 frames for the recurrent one). Both train on the same demonstrations for a given task, data source, program and seed.
+\textbf{Selection.} Highest validation success among checkpoints within the budget, ties to the earlier step. Test rollouts happen only after a run has finished training and validation.
+\textbf{Statistics.} Unit: training seed. A controller seed's value is the mean over three programs. Paired $t$ intervals by seed; Holm correction over the two tasks for each primary test; noninferiority one-sided with a $-10$~pp margin. The bootstrap resamples seeds, programs and test states jointly (10,000 replicates).
+\section{Results}
+\begin{figure}[H]\centering\includegraphics[width=\linewidth]{figs/p4_curves.pdf}\caption{Validation success by optimization steps (95\% intervals over seeds).}\end{figure}
+\begin{table}[H]\centering\caption{Primary comparison (pp).}\footnotesize\setlength{\tabcolsep}{4pt}\input{gen/p4_primary}\end{table}
+\begin{table}[H]\centering\caption{Memoryless policy, clean controller minus human.}\footnotesize\setlength{\tabcolsep}{4pt}\input{gen/p4_gap}\end{table}
+\begin{table}[H]\centering\caption{Recurrent policy.}\footnotesize\input{gen/p4_rnn}\end{table}
+\begin{table}[H]\centering\caption{Noise-augmented minus clean.}\footnotesize\input{gen/p4_noise}\end{table}
+\begin{table}[H]\centering\caption{Noise-augmented minus human (exploratory).}\footnotesize\input{gen/p4_noisehuman}\end{table}
+\begin{table}[H]\centering\caption{By controller program (descriptive).}\footnotesize\input{gen/p4_percontroller}\end{table}
+\begin{table}[H]\centering\caption{Test success (\%) of every training seed at the selected checkpoint.}\scriptsize\setlength{\tabcolsep}{3pt}\input{gen/p4_perseed}\end{table}
+\section{Compliance with the preregistration}
+The preregistration and analysis script were committed before the first run. All 150 runs finished; none was excluded and no seed, step, noise level or selection rule was added. One job interruption was resumed from saved checkpoints with the same seeds. The controller programs, training code, per-run outputs and analysis scripts are in the accompanying code archive.
+\end{document}

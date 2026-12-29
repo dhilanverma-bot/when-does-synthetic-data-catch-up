@@ -1,0 +1,285 @@
+{
+ "all": {
+  "n": 20,
+  "hand": {
+   "success": 3,
+   "lifted": 5,
+   "median_goal_error_m": 0.0492
+  },
+  "hand_assisted": {
+   "success": 9,
+   "lifted": 11,
+   "median_goal_error_m": 0.025
+  },
+  "ai": {
+   "success": 20,
+   "lifted": 20,
+   "median_goal_error_m": 0.0023
+  },
+  "ai_vs_hand": {
+   "ai_only": 17,
+   "other_only": 0,
+   "difference": 0.85,
+   "p": 1.5e-05
+  },
+  "ai_vs_hand_assisted": {
+   "ai_only": 11,
+   "other_only": 0,
+   "difference": 0.55,
+   "p": 0.00098
+  }
+ },
+ "travel>=5cm": {
+  "n": 7,
+  "hand": {
+   "success": 3,
+   "lifted": 3,
+   "median_goal_error_m": 0.0463
+  },
+  "hand_assisted": {
+   "success": 3,
+   "lifted": 4,
+   "median_goal_error_m": 0.0655
+  },
+  "ai": {
+   "success": 7,
+   "lifted": 7,
+   "median_goal_error_m": 0.0026
+  },
+  "ai_vs_hand": {
+   "ai_only": 4,
+   "other_only": 0,
+   "difference": 0.571,
+   "p": 0.12
+  },
+  "ai_vs_hand_assisted": {
+   "ai_only": 4,
+   "other_only": 0,
+   "difference": 0.571,
+   "p": 0.12
+  }
+ },
+ "tall(h>=8cm)": {
+  "n": 11,
+  "hand": {
+   "success": 0,
+   "lifted": 0,
+   "median_goal_error_m": 0.1405
+  },
+  "hand_assisted": {
+   "success": 3,
+   "lifted": 4,
+   "median_goal_error_m": 0.0938
+  },
+  "ai": {
+   "success": 11,
+   "lifted": 11,
+   "median_goal_error_m": 0.0026
+  },
+  "ai_vs_hand": {
+   "ai_only": 11,
+   "other_only": 0,
+   "difference": 1.0,
+   "p": 0.00098
+  },
+  "ai_vs_hand_assisted": {
+   "ai_only": 8,
+   "other_only": 0,
+   "difference": 0.727,
+   "p": 0.0078
+  }
+ },
+ "flat(h<8cm)": {
+  "n": 9,
+  "hand": {
+   "success": 3,
+   "lifted": 5,
+   "median_goal_error_m": 0.0225
+  },
+  "hand_assisted": {
+   "success": 6,
+   "lifted": 7,
+   "median_goal_error_m": 0.0093
+  },
+  "ai": {
+   "success": 9,
+   "lifted": 9,
+   "median_goal_error_m": 0.0022
+  },
+  "ai_vs_hand": {
+   "ai_only": 6,
+   "other_only": 0,
+   "difference": 0.667,
+   "p": 0.031
+  },
+  "ai_vs_hand_assisted": {
+   "ai_only": 3,
+   "other_only": 0,
+   "difference": 0.333,
+   "p": 0.25
+  }
+ },
+ "subject_4": {
+  "n": 3,
+  "hand": {
+   "success": 0,
+   "lifted": 1,
+   "median_goal_error_m": 0.0396
+  },
+  "hand_assisted": {
+   "success": 0,
+   "lifted": 1,
+   "median_goal_error_m": 0.0066
+  },
+  "ai": {
+   "success": 3,
+   "lifted": 3,
+   "median_goal_error_m": 0.0013
+  },
+  "ai_vs_hand": {
+   "ai_only": 3,
+   "other_only": 0,
+   "difference": 1.0,
+   "p": 0.25
+  },
+  "ai_vs_hand_assisted": {
+   "ai_only": 3,
+   "other_only": 0,
+   "difference": 1.0,
+   "p": 0.25
+  }
+ },
+ "subject_5": {
+  "n": 2,
+  "hand": {
+   "success": 1,
+   "lifted": 1,
+   "median_goal_error_m": 0.106
+  },
+  "hand_assisted": {
+   "success": 0,
+   "lifted": 1,
+   "median_goal_error_m": 0.1107
+  },
+  "ai": {
+   "success": 2,
+   "lifted": 2,
+   "median_goal_error_m": 0.0031
+  },
+  "ai_vs_hand": {
+   "ai_only": 1,
+   "other_only": 0,
+   "difference": 0.5,
+   "p": 1.0
+  },
+  "ai_vs_hand_assisted": {
+   "ai_only": 2,
+   "other_only": 0,
+   "difference": 1.0,
+   "p": 0.5
+  }
+ },
+ "subject_6": {
+  "n": 7,
+  "hand": {
+   "success": 1,
+   "lifted": 1,
+   "median_goal_error_m": 0.0516
+  },
+  "hand_assisted": {
+   "success": 4,
+   "lifted": 4,
+   "median_goal_error_m": 0.0262
+  },
+  "ai": {
+   "success": 7,
+   "lifted": 7,
+   "median_goal_error_m": 0.0021
+  },
+  "ai_vs_hand": {
+   "ai_only": 6,
+   "other_only": 0,
+   "difference": 0.857,
+   "p": 0.031
+  },
+  "ai_vs_hand_assisted": {
+   "ai_only": 3,
+   "other_only": 0,
+   "difference": 0.429,
+   "p": 0.25
+  }
+ },
+ "subject_7": {
+  "n": 1,
+  "hand": {
+   "success": 1,
+   "lifted": 1,
+   "median_goal_error_m": 0.0088
+  },
+  "hand_assisted": {
+   "success": 1,
+   "lifted": 1,
+   "median_goal_error_m": 0.0132
+  },
+  "ai": {
+   "success": 1,
+   "lifted": 1,
+   "median_goal_error_m": 0.0054
+  },
+  "ai_vs_hand": {
+   "ai_only": 0,
+   "other_only": 0,
+   "difference": 0.0,
+   "p": 1.0
+  },
+  "ai_vs_hand_assisted": {
+   "ai_only": 0,
+   "other_only": 0,
+   "difference": 0.0,
+   "p": 1.0
+  }
+ },
+ "subject_9": {
+  "n": 7,
+  "hand": {
+   "success": 0,
+   "lifted": 1,
+   "median_goal_error_m": 0.1044
+  },
+  "hand_assisted": {
+   "success": 4,
+   "lifted": 4,
+   "median_goal_error_m": 0.0231
+  },
+  "ai": {
+   "success": 7,
+   "lifted": 7,
+   "median_goal_error_m": 0.0025
+  },
+  "ai_vs_hand": {
+   "ai_only": 7,
+   "other_only": 0,
+   "difference": 1.0,
+   "p": 0.016
+  },
+  "ai_vs_hand_assisted": {
+   "ai_only": 3,
+   "other_only": 0,
+   "difference": 0.429,
+   "p": 0.25
+  }
+ },
+ "cost": {
+  "hand": {
+   "steps_per_attempt": 948,
+   "added_and_dwell_steps": 62
+  },
+  "hand_assisted": {
+   "steps_per_attempt": 948,
+   "added_and_dwell_steps": 62
+  },
+  "ai": {
+   "steps_per_attempt": 72
+  }
+ }
+}

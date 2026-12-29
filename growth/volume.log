@@ -1,0 +1,9 @@
+verified held_out 81.2 larger_map 76.9 more_obstacles 65.0 added 28044
+hindsight held_out 84.8 larger_map 80.8 more_obstacles 67.9 added 28044
+planner held_out 80.5 larger_map 77.4 more_obstacles 68.2 added 28044
+held_out hindsight - verified +3.6 [+2.4, +4.8]
+held_out hindsight - planner +4.3 [+2.4, +6.2]
+larger_map hindsight - verified +3.9 [+1.4, +6.5]
+larger_map hindsight - planner +3.4 [+1.1, +5.8]
+more_obstacles hindsight - verified +2.9 [+0.6, +5.2]
+more_obstacles hindsight - planner -0.3 [-3.6, +2.9]

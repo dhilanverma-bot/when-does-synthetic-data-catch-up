@@ -1,0 +1,1 @@
+{"task": "square", "arm": "h50", "seed": 0, "frames": 30154, "human_frames": 15077, "demos": 175, "test": {"lagged": 0.4}, "seconds": 1540}

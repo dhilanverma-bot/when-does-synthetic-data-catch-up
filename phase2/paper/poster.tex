@@ -1,0 +1,46 @@
+\documentclass[20pt]{extarticle}
+\usepackage[paperwidth=36in,paperheight=24in,margin=1in]{geometry}
+\usepackage{multicol,xcolor}
+\input{preamble}
+\definecolor{accent}{HTML}{0072B2}
+\pagestyle{empty}
+\setlength{\columnsep}{1in}
+\newcommand{\head}[1]{\par\vspace{0.9em}\noindent{\color{accent}\Large\bfseries #1}\par\vspace{0.3em}}
+\begin{document}
+\begin{center}
+{\fontsize{60}{70}\selectfont\bfseries\color{accent} Training Length Changed the Verdict on AI-Written Demonstrations}\\[0.4em]
+{\LARGE A ratio study and follow-ups on two simulated manipulation tasks \quad|\quad Dhilan Verma, Vanderbilt University \quad|\quad Draft, December 2026}
+\end{center}
+\vspace{0.5in}
+\noindent
+\begin{minipage}[t]{0.32\textwidth}\vspace{0pt}\fontsize{28}{36}\selectfont\raggedright
+\head{Question}
+At a fixed number of training frames, what happens to a robot policy as demonstrations from a program written by a language model replace demonstrations from a person?
+\head{Setup}
+robomimic Can and Square in robosuite. Same memoryless behaviour-cloning policy, five seeds, 100 fixed test states. Claude Opus 5.6 wrote the controllers; they solved 300 of 300 fresh states per task. State observations; ``human'' means teleoperating a \emph{simulated} arm.
+\head{Result 1: large gap at 60k steps}
+All-human data: 86.4\% (Can), 53.4\% (Square). All-controller data: 46.8\%, 14.0\%. Noninferiority not established.
+\head{Result 2: adding it did not help}
+Exploratory control: each mix scored below its own human part alone, in 6 of 6 cells, by 8 to 21 points (2 intervals exclude zero).
+\end{minipage}\hfill
+\begin{minipage}[t]{0.32\textwidth}\vspace{0pt}\fontsize{28}{36}\selectfont\raggedright
+\includegraphics[width=\linewidth]{figs/ratio.pdf}
+\vspace{1em}
+
+\resizebox{\linewidth}{!}{\input{gen/arms}}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.32\textwidth}\vspace{0pt}\fontsize{28}{36}\selectfont\raggedright
+\head{Result 3: longer training}
+Chunked actions did not close the gap. At 200k steps it was $-6$ (Can) and $+4$ (Square) points, intervals wide: not detectable, not shown equivalent.
+
+\resizebox{\linewidth}{!}{\input{gen/follow}}
+\head{Result 4: observation timing}
+The public data store a one-step-old object pose (documented: robosuite issue 841; not our discovery). Policies trained on it lose 19 and 22 points on current-pose observations (preregistered, Holm-corrected).
+
+\includegraphics[width=\linewidth]{figs/timing.pdf}
+\head{Limits}
+Two tasks, one controller per task, a memoryless policy (with and without action chunking), simulation only. No video, physical robot or cost claim.
+\head{Disclosure}
+AI ran the experiments and drafted this poster. Not yet verified by a person.
+\end{minipage}
+\end{document}

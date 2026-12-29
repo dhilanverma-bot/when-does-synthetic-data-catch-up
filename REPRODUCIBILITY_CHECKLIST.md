@@ -1,0 +1,11 @@
+# Reproducibility checklist
+- [x] Code, seeds, preregistration files and raw per-run results in the repository
+- [x] Standard-library Python 3.9; no packages (requirements.txt is empty by design)
+- [x] Saved model outputs (maps, programs) with model ids and tool-reported cost
+- [x] Figures and tables regenerated from raw results by paper/build.py
+- [x] Failed and confounded experiments kept and described
+- [x] Clean rerun in a copy: studies 3A, 3S, 4-10 matched exactly; studies 1, 2 and 3B were not rerun this way
+- [ ] Clean rerun of studies 1, 2 and 3B
+- [ ] LaTeX compiled in an official template
+- [ ] Model calls reproducible (they are not; outputs are the record)
+- [ ] Independent human reproduction

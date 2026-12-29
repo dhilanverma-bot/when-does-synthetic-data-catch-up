@@ -1,0 +1,28 @@
+\section{Learned world models and training compute: SuperMimic}\label{sec:supermimic}
+This section reviews work by others. None of it was reproduced here, and none of it changes a result of this report. Numbers below are the authors' own \cite{supermimic}.
+
+\paragraph{What it does.} SuperMimic trains one controller for a Unitree G1 humanoid to track motion-capture reference clips. It fits a differentiable neural model of the simulator's dynamics to transitions that the current policy collects in MuJoCo Warp, then improves the policy by backpropagating the return through 32-step rollouts imagined by that model. The learning signal is a tracking reward. The human motion clips are \emph{targets to follow}; they contain no robot actions for the policy to copy.
+
+\paragraph{Reported compute.} The headline compares 3~h on one NVIDIA H100 with the reported 168~h on 128 L40 GPUs of the SONIC baseline: about $56\times$ less wall-clock time and about $7200\times$ fewer GPU-hours (stated as more than $1000\times$). This is not a controlled comparison. SuperMimic used 264.56~h of motion against SONIC's 611~h; by the authors' figures an H100 has $0.74\times$ the fp32 and $5.5\times$ the tensor-core peak throughput of an L40, and actual utilization of either run is unknown; SONIC is represented by its released checkpoint and reported training cost. The authors argue that these differences cannot account for the whole gap. On 129,514 motions, SuperMimic failed on 25 after 3~h and on none after 9.8~h on two GPUs, against 179 for SONIC. These are training motions for both methods, so the counts show coverage, not generalization. Seed variation is not reported for the training curves.
+
+The closer test is on the small LAFAN1 set (40 clips, 2.45~h) against the authors' own simulator-based PPO with matched motions, reward, networks and evaluation: SuperMimic reached a return of 0.82 within 1.2~h on one GPU, while the baseline did not reach it within 18~h (final returns 0.60, 0.70 and 0.72 on one, four and eight GPUs). The baseline used twice as many parallel environments per GPU. The authors also report world-model rollouts more than $10\times$ faster than the simulator at batch sizes of 2,000 to 16,000 environments (up to $62\times$ at 64,000), and about $64\times$ fewer imagined steps than PPO run inside the same world model to reach its best return, on walking and running motions.
+
+\paragraph{Real robot and limits.} One tracker is shown on a physical G1 performing four motions; no quantitative success rate on hardware is given. The authors state that the world model learns from simulator transitions only and that terrain and object interaction are not covered.
+
+\begin{table}[htbp]\centering\caption{SuperMimic and Phase 4 answer different questions.}\footnotesize
+\begin{tabular}{p{0.2\textwidth}p{0.34\textwidth}p{0.34\textwidth}}\toprule
+ & SuperMimic \cite{supermimic} & Phase 4 (this work)\\\midrule
+Learning & Model-based reinforcement learning & Behavior cloning \\
+Human data & Motion-capture clips as tracking targets & Teleoperated robot actions as labels \\
+AI involvement in data & None: transitions come from the policy in simulation & Demonstrations from programs written by a language model \\
+What is imagined & Future states, for policy gradients & Nothing \\
+Task & Humanoid motion tracking on flat ground & Arm manipulation of objects (Can, Square) \\
+Training compute & GPU-hours on H100 hardware & 271 CPU-hours in total on one laptop \\
+Real robot & Qualitative demonstrations & None \\\bottomrule
+\end{tabular}\end{table}
+
+\paragraph{Could a world model remove the extra compute seen in Phase 4?} Not by the mechanism SuperMimic demonstrates. Its savings come from replacing slow simulator rollouts in reinforcement learning and from replacing sampled policy gradients with analytic ones. Behavior cloning already has analytic gradients and collects no rollouts during training; our extra cost was more supervised updates before controller data was learned. Faster imagination does not shorten that. The following are hypotheses, none tested here: (i)~a learned model could screen checkpoints in place of some of the 50 validation rollouts, which only helps if its errors do not change which checkpoint is chosen; (ii)~it could propose states near the demonstrations for a program to label, although a simulator already offers this at our scale; (iii)~cloning could be followed by model-based reinforcement learning with a task reward, which would answer a different question and would need a model of contact with objects, outside what SuperMimic tested.
+
+\paragraph{Data quality.} Before training, the authors removed 12,553 clips by name and 153 more by a physical feasibility check, from 142,220. This supports treating reference data as something to filter, but the paper does not measure the effect of the filtering. Its optional action noise during collection widens the data used to fit the dynamics model; it is not the noise augmentation of our study, which perturbs execution and keeps the intended action as the label for cloning \cite{dart}.
+
+\paragraph{Economics.} The paper reports compute, not money, and acknowledges sponsored compute. If comparable savings held for other tasks, the price of policy training would fall and data would be a larger share of cost. That is a hypothesis. Nothing in SuperMimic or in our study measures the cost of collecting human data against generating it.

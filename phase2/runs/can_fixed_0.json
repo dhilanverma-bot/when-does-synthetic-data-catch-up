@@ -1,0 +1,1 @@
+{"task": "can", "arm": "fixed", "seed": 0, "frames": 23207, "human_frames": 23207, "demos": 200, "test": {"fixed": 0.92, "lagged": 0.91}, "seconds": 1592}

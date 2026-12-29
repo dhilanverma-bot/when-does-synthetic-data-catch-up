@@ -1,0 +1,22 @@
+{
+ "can": {
+  "frames_after_first": 23007,
+  "frames_object_moving": 12035,
+  "moving_mean_error_vs_current_m": 0.012930180617395553,
+  "moving_mean_error_vs_previous_m": 0.0,
+  "moving_max_error_vs_current_m": 0.09139920795053336,
+  "first_frame_mean_error_m": 0.8407419379808999,
+  "first_frames_wrong_over_1cm": 200,
+  "demos": 200
+ },
+ "square": {
+  "frames_after_first": 29954,
+  "frames_object_moving": 16377,
+  "moving_mean_error_vs_current_m": 0.0076566560343661084,
+  "moving_mean_error_vs_previous_m": 0.0,
+  "moving_max_error_vs_current_m": 0.05630505833867128,
+  "first_frame_mean_error_m": 0.8964661919817273,
+  "first_frames_wrong_over_1cm": 200,
+  "demos": 200
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "can_human": {
+  "motion_r2": [
+   0.354,
+   0.863,
+   0.603,
+   0.415,
+   0.563,
+   0.758
+  ],
+  "motion_r2_median": 0.563001939707946,
+  "gripper_sign_error_pct": 7.045288059637178,
+  "median_nearest_distance": 1.0758159709062582
+ },
+ "can_controller": {
+  "motion_r2": [
+   0.962,
+   0.97,
+   0.898,
+   0.996,
+   0.994,
+   0.946
+  ],
+  "motion_r2_median": 0.9621816169562518,
+  "gripper_sign_error_pct": 0.4869220493816521,
+  "median_nearest_distance": 0.540279887879747
+ },
+ "square_human": {
+  "motion_r2": [
+   0.64,
+   0.47,
+   0.538,
+   -0.119,
+   0.436,
+   0.611
+  ],
+  "motion_r2_median": 0.4701727040164292,
+  "gripper_sign_error_pct": 7.45174769516482,
+  "median_nearest_distance": 0.9398216727920289
+ },
+ "square_controller": {
+  "motion_r2": [
+   0.989,
+   0.985,
+   0.957,
+   0.949,
+   0.96,
+   0.961
+  ],
+  "motion_r2_median": 0.9601952091553486,
+  "gripper_sign_error_pct": 0.3714266763945082,
+  "median_nearest_distance": 0.20419865040777624
+ }
+}

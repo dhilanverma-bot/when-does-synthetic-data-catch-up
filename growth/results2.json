@@ -1,0 +1,2732 @@
+[
+ {
+  "arm": "fn_0.25",
+  "seed": 100,
+  "final": {
+   "held_out": 0.842,
+   "larger_map": 0.772,
+   "more_obstacles": 0.65
+  },
+  "transitions": 21479,
+  "kept": 1920,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "fn_0.25",
+  "seed": 101,
+  "final": {
+   "held_out": 0.818,
+   "larger_map": 0.74,
+   "more_obstacles": 0.618
+  },
+  "transitions": 21035,
+  "kept": 1921,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "fn_0.25",
+  "seed": 102,
+  "final": {
+   "held_out": 0.81,
+   "larger_map": 0.77,
+   "more_obstacles": 0.666
+  },
+  "transitions": 21132,
+  "kept": 1932,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "fn_0.25",
+  "seed": 103,
+  "final": {
+   "held_out": 0.818,
+   "larger_map": 0.786,
+   "more_obstacles": 0.662
+  },
+  "transitions": 20942,
+  "kept": 1892,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "fn_0.25",
+  "seed": 104,
+  "final": {
+   "held_out": 0.86,
+   "larger_map": 0.788,
+   "more_obstacles": 0.694
+  },
+  "transitions": 22700,
+  "kept": 2033,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "fn_0.25",
+  "seed": 105,
+  "final": {
+   "held_out": 0.864,
+   "larger_map": 0.816,
+   "more_obstacles": 0.678
+  },
+  "transitions": 22915,
+  "kept": 2060,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "fn_0.25",
+  "seed": 106,
+  "final": {
+   "held_out": 0.728,
+   "larger_map": 0.668,
+   "more_obstacles": 0.54
+  },
+  "transitions": 17830,
+  "kept": 1692,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "fn_0.25",
+  "seed": 107,
+  "final": {
+   "held_out": 0.782,
+   "larger_map": 0.774,
+   "more_obstacles": 0.622
+  },
+  "transitions": 22117,
+  "kept": 1985,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "fn_0.25",
+  "seed": 108,
+  "final": {
+   "held_out": 0.804,
+   "larger_map": 0.758,
+   "more_obstacles": 0.628
+  },
+  "transitions": 19572,
+  "kept": 1806,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "fn_0.25",
+  "seed": 109,
+  "final": {
+   "held_out": 0.79,
+   "larger_map": 0.704,
+   "more_obstacles": 0.59
+  },
+  "transitions": 20059,
+  "kept": 1872,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "fn_0.5",
+  "seed": 100,
+  "final": {
+   "held_out": 0.728,
+   "larger_map": 0.654,
+   "more_obstacles": 0.534
+  },
+  "transitions": 13530,
+  "kept": 1216,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "fn_0.5",
+  "seed": 101,
+  "final": {
+   "held_out": 0.804,
+   "larger_map": 0.738,
+   "more_obstacles": 0.592
+  },
+  "transitions": 13604,
+  "kept": 1224,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "fn_0.5",
+  "seed": 102,
+  "final": {
+   "held_out": 0.71,
+   "larger_map": 0.682,
+   "more_obstacles": 0.562
+  },
+  "transitions": 13449,
+  "kept": 1238,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "fn_0.5",
+  "seed": 103,
+  "final": {
+   "held_out": 0.792,
+   "larger_map": 0.736,
+   "more_obstacles": 0.588
+  },
+  "transitions": 14183,
+  "kept": 1258,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "fn_0.5",
+  "seed": 104,
+  "final": {
+   "held_out": 0.796,
+   "larger_map": 0.774,
+   "more_obstacles": 0.59
+  },
+  "transitions": 14847,
+  "kept": 1329,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "fn_0.5",
+  "seed": 105,
+  "final": {
+   "held_out": 0.784,
+   "larger_map": 0.74,
+   "more_obstacles": 0.574
+  },
+  "transitions": 14379,
+  "kept": 1307,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "fn_0.5",
+  "seed": 106,
+  "final": {
+   "held_out": 0.72,
+   "larger_map": 0.628,
+   "more_obstacles": 0.518
+  },
+  "transitions": 11632,
+  "kept": 1094,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "fn_0.5",
+  "seed": 107,
+  "final": {
+   "held_out": 0.762,
+   "larger_map": 0.728,
+   "more_obstacles": 0.56
+  },
+  "transitions": 13986,
+  "kept": 1262,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "fn_0.5",
+  "seed": 108,
+  "final": {
+   "held_out": 0.74,
+   "larger_map": 0.68,
+   "more_obstacles": 0.524
+  },
+  "transitions": 12186,
+  "kept": 1134,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "fn_0.5",
+  "seed": 109,
+  "final": {
+   "held_out": 0.778,
+   "larger_map": 0.708,
+   "more_obstacles": 0.57
+  },
+  "transitions": 13207,
+  "kept": 1217,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "fn_0.9",
+  "seed": 100,
+  "final": {
+   "held_out": 0.62,
+   "larger_map": 0.496,
+   "more_obstacles": 0.424
+  },
+  "transitions": 2566,
+  "kept": 214,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "fn_0.9",
+  "seed": 101,
+  "final": {
+   "held_out": 0.638,
+   "larger_map": 0.542,
+   "more_obstacles": 0.44
+  },
+  "transitions": 2368,
+  "kept": 203,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "fn_0.9",
+  "seed": 102,
+  "final": {
+   "held_out": 0.588,
+   "larger_map": 0.524,
+   "more_obstacles": 0.432
+  },
+  "transitions": 2507,
+  "kept": 217,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "fn_0.9",
+  "seed": 103,
+  "final": {
+   "held_out": 0.736,
+   "larger_map": 0.64,
+   "more_obstacles": 0.516
+  },
+  "transitions": 2459,
+  "kept": 208,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "fn_0.9",
+  "seed": 104,
+  "final": {
+   "held_out": 0.66,
+   "larger_map": 0.542,
+   "more_obstacles": 0.396
+  },
+  "transitions": 2604,
+  "kept": 216,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "fn_0.9",
+  "seed": 105,
+  "final": {
+   "held_out": 0.652,
+   "larger_map": 0.57,
+   "more_obstacles": 0.46
+  },
+  "transitions": 2678,
+  "kept": 233,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "fn_0.9",
+  "seed": 106,
+  "final": {
+   "held_out": 0.506,
+   "larger_map": 0.396,
+   "more_obstacles": 0.316
+  },
+  "transitions": 2113,
+  "kept": 182,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "fn_0.9",
+  "seed": 107,
+  "final": {
+   "held_out": 0.666,
+   "larger_map": 0.59,
+   "more_obstacles": 0.428
+  },
+  "transitions": 2700,
+  "kept": 220,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "fn_0.9",
+  "seed": 108,
+  "final": {
+   "held_out": 0.552,
+   "larger_map": 0.44,
+   "more_obstacles": 0.402
+  },
+  "transitions": 2019,
+  "kept": 175,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "fn_0.9",
+  "seed": 109,
+  "final": {
+   "held_out": 0.56,
+   "larger_map": 0.416,
+   "more_obstacles": 0.38
+  },
+  "transitions": 2218,
+  "kept": 190,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.0",
+  "seed": 100,
+  "final": {
+   "held_out": 0.836,
+   "larger_map": 0.798,
+   "more_obstacles": 0.662
+  },
+  "transitions": 29419,
+  "kept": 2636,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.0",
+  "seed": 101,
+  "final": {
+   "held_out": 0.836,
+   "larger_map": 0.782,
+   "more_obstacles": 0.652
+  },
+  "transitions": 28724,
+  "kept": 2627,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.0",
+  "seed": 102,
+  "final": {
+   "held_out": 0.77,
+   "larger_map": 0.768,
+   "more_obstacles": 0.614
+  },
+  "transitions": 27440,
+  "kept": 2528,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.0",
+  "seed": 103,
+  "final": {
+   "held_out": 0.848,
+   "larger_map": 0.81,
+   "more_obstacles": 0.674
+  },
+  "transitions": 30963,
+  "kept": 2705,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.0",
+  "seed": 104,
+  "final": {
+   "held_out": 0.826,
+   "larger_map": 0.798,
+   "more_obstacles": 0.668
+  },
+  "transitions": 30178,
+  "kept": 2739,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.0",
+  "seed": 105,
+  "final": {
+   "held_out": 0.854,
+   "larger_map": 0.786,
+   "more_obstacles": 0.66
+  },
+  "transitions": 29066,
+  "kept": 2653,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.0",
+  "seed": 106,
+  "final": {
+   "held_out": 0.796,
+   "larger_map": 0.726,
+   "more_obstacles": 0.608
+  },
+  "transitions": 25445,
+  "kept": 2398,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.0",
+  "seed": 107,
+  "final": {
+   "held_out": 0.8,
+   "larger_map": 0.794,
+   "more_obstacles": 0.616
+  },
+  "transitions": 29286,
+  "kept": 2656,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.0",
+  "seed": 108,
+  "final": {
+   "held_out": 0.808,
+   "larger_map": 0.76,
+   "more_obstacles": 0.624
+  },
+  "transitions": 26666,
+  "kept": 2460,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.0",
+  "seed": 109,
+  "final": {
+   "held_out": 0.786,
+   "larger_map": 0.726,
+   "more_obstacles": 0.608
+  },
+  "transitions": 26871,
+  "kept": 2493,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.01",
+  "seed": 100,
+  "final": {
+   "held_out": 0.83,
+   "larger_map": 0.792,
+   "more_obstacles": 0.654
+  },
+  "transitions": 30213,
+  "kept": 2706,
+  "precision": 0.9951958610495196,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.01",
+  "seed": 101,
+  "final": {
+   "held_out": 0.838,
+   "larger_map": 0.812,
+   "more_obstacles": 0.664
+  },
+  "transitions": 29288,
+  "kept": 2646,
+  "precision": 0.9947089947089947,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.01",
+  "seed": 102,
+  "final": {
+   "held_out": 0.768,
+   "larger_map": 0.746,
+   "more_obstacles": 0.612
+  },
+  "transitions": 26974,
+  "kept": 2498,
+  "precision": 0.9967974379503602,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.01",
+  "seed": 103,
+  "final": {
+   "held_out": 0.828,
+   "larger_map": 0.772,
+   "more_obstacles": 0.614
+  },
+  "transitions": 29268,
+  "kept": 2630,
+  "precision": 0.9965779467680609,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.01",
+  "seed": 104,
+  "final": {
+   "held_out": 0.84,
+   "larger_map": 0.806,
+   "more_obstacles": 0.66
+  },
+  "transitions": 30290,
+  "kept": 2736,
+  "precision": 0.9978070175438597,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.01",
+  "seed": 105,
+  "final": {
+   "held_out": 0.85,
+   "larger_map": 0.784,
+   "more_obstacles": 0.63
+  },
+  "transitions": 28445,
+  "kept": 2649,
+  "precision": 0.9954699886749717,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.01",
+  "seed": 106,
+  "final": {
+   "held_out": 0.744,
+   "larger_map": 0.652,
+   "more_obstacles": 0.538
+  },
+  "transitions": 24609,
+  "kept": 2340,
+  "precision": 0.9923076923076923,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.01",
+  "seed": 107,
+  "final": {
+   "held_out": 0.816,
+   "larger_map": 0.788,
+   "more_obstacles": 0.642
+  },
+  "transitions": 29755,
+  "kept": 2704,
+  "precision": 0.9970414201183432,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.01",
+  "seed": 108,
+  "final": {
+   "held_out": 0.828,
+   "larger_map": 0.788,
+   "more_obstacles": 0.65
+  },
+  "transitions": 27538,
+  "kept": 2548,
+  "precision": 0.9960753532182104,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.01",
+  "seed": 109,
+  "final": {
+   "held_out": 0.802,
+   "larger_map": 0.726,
+   "more_obstacles": 0.602
+  },
+  "transitions": 27408,
+  "kept": 2552,
+  "precision": 0.9964733542319749,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.05",
+  "seed": 100,
+  "final": {
+   "held_out": 0.792,
+   "larger_map": 0.73,
+   "more_obstacles": 0.596
+  },
+  "transitions": 30320,
+  "kept": 2683,
+  "precision": 0.9780096906448006,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.05",
+  "seed": 101,
+  "final": {
+   "held_out": 0.814,
+   "larger_map": 0.762,
+   "more_obstacles": 0.616
+  },
+  "transitions": 28382,
+  "kept": 2583,
+  "precision": 0.9814169570267132,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.05",
+  "seed": 102,
+  "final": {
+   "held_out": 0.722,
+   "larger_map": 0.726,
+   "more_obstacles": 0.602
+  },
+  "transitions": 27422,
+  "kept": 2558,
+  "precision": 0.9808444096950742,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.05",
+  "seed": 103,
+  "final": {
+   "held_out": 0.836,
+   "larger_map": 0.802,
+   "more_obstacles": 0.65
+  },
+  "transitions": 29931,
+  "kept": 2717,
+  "precision": 0.9804931910195068,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.05",
+  "seed": 104,
+  "final": {
+   "held_out": 0.824,
+   "larger_map": 0.79,
+   "more_obstacles": 0.656
+  },
+  "transitions": 29726,
+  "kept": 2735,
+  "precision": 0.9802559414990859,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.05",
+  "seed": 105,
+  "final": {
+   "held_out": 0.818,
+   "larger_map": 0.748,
+   "more_obstacles": 0.634
+  },
+  "transitions": 29275,
+  "kept": 2717,
+  "precision": 0.9827015090172985,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.05",
+  "seed": 106,
+  "final": {
+   "held_out": 0.716,
+   "larger_map": 0.634,
+   "more_obstacles": 0.526
+  },
+  "transitions": 24325,
+  "kept": 2364,
+  "precision": 0.9678510998307953,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.05",
+  "seed": 107,
+  "final": {
+   "held_out": 0.804,
+   "larger_map": 0.782,
+   "more_obstacles": 0.642
+  },
+  "transitions": 30174,
+  "kept": 2730,
+  "precision": 0.9886446886446887,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.05",
+  "seed": 108,
+  "final": {
+   "held_out": 0.794,
+   "larger_map": 0.772,
+   "more_obstacles": 0.626
+  },
+  "transitions": 27832,
+  "kept": 2556,
+  "precision": 0.9804381846635368,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.05",
+  "seed": 109,
+  "final": {
+   "held_out": 0.774,
+   "larger_map": 0.706,
+   "more_obstacles": 0.566
+  },
+  "transitions": 26837,
+  "kept": 2526,
+  "precision": 0.9778305621536025,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.1",
+  "seed": 100,
+  "final": {
+   "held_out": 0.79,
+   "larger_map": 0.716,
+   "more_obstacles": 0.602
+  },
+  "transitions": 27845,
+  "kept": 2604,
+  "precision": 0.9504608294930875,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.1",
+  "seed": 101,
+  "final": {
+   "held_out": 0.764,
+   "larger_map": 0.71,
+   "more_obstacles": 0.554
+  },
+  "transitions": 27670,
+  "kept": 2552,
+  "precision": 0.9561128526645768,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.1",
+  "seed": 102,
+  "final": {
+   "held_out": 0.7,
+   "larger_map": 0.692,
+   "more_obstacles": 0.57
+  },
+  "transitions": 27246,
+  "kept": 2583,
+  "precision": 0.9512195121951219,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.1",
+  "seed": 103,
+  "final": {
+   "held_out": 0.788,
+   "larger_map": 0.718,
+   "more_obstacles": 0.59
+  },
+  "transitions": 28057,
+  "kept": 2604,
+  "precision": 0.9550691244239631,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.1",
+  "seed": 104,
+  "final": {
+   "held_out": 0.784,
+   "larger_map": 0.74,
+   "more_obstacles": 0.58
+  },
+  "transitions": 28292,
+  "kept": 2665,
+  "precision": 0.9617260787992495,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.1",
+  "seed": 105,
+  "final": {
+   "held_out": 0.828,
+   "larger_map": 0.694,
+   "more_obstacles": 0.604
+  },
+  "transitions": 29044,
+  "kept": 2727,
+  "precision": 0.9570957095709571,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.1",
+  "seed": 106,
+  "final": {
+   "held_out": 0.648,
+   "larger_map": 0.57,
+   "more_obstacles": 0.504
+  },
+  "transitions": 23440,
+  "kept": 2309,
+  "precision": 0.9402338674750974,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.1",
+  "seed": 107,
+  "final": {
+   "held_out": 0.806,
+   "larger_map": 0.764,
+   "more_obstacles": 0.636
+  },
+  "transitions": 30884,
+  "kept": 2781,
+  "precision": 0.9737504494786048,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.1",
+  "seed": 108,
+  "final": {
+   "held_out": 0.756,
+   "larger_map": 0.718,
+   "more_obstacles": 0.596
+  },
+  "transitions": 26692,
+  "kept": 2498,
+  "precision": 0.9495596477181746,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.1",
+  "seed": 109,
+  "final": {
+   "held_out": 0.732,
+   "larger_map": 0.67,
+   "more_obstacles": 0.52
+  },
+  "transitions": 26354,
+  "kept": 2514,
+  "precision": 0.947096260938743,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.25",
+  "seed": 100,
+  "final": {
+   "held_out": 0.734,
+   "larger_map": 0.688,
+   "more_obstacles": 0.564
+  },
+  "transitions": 29506,
+  "kept": 2770,
+  "precision": 0.9014440433212997,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.25",
+  "seed": 101,
+  "final": {
+   "held_out": 0.736,
+   "larger_map": 0.664,
+   "more_obstacles": 0.516
+  },
+  "transitions": 27526,
+  "kept": 2632,
+  "precision": 0.8901975683890577,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.25",
+  "seed": 102,
+  "final": {
+   "held_out": 0.664,
+   "larger_map": 0.63,
+   "more_obstacles": 0.526
+  },
+  "transitions": 27173,
+  "kept": 2654,
+  "precision": 0.8779201205727204,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.25",
+  "seed": 103,
+  "final": {
+   "held_out": 0.766,
+   "larger_map": 0.684,
+   "more_obstacles": 0.528
+  },
+  "transitions": 30229,
+  "kept": 2795,
+  "precision": 0.8998211091234347,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.25",
+  "seed": 104,
+  "final": {
+   "held_out": 0.798,
+   "larger_map": 0.752,
+   "more_obstacles": 0.616
+  },
+  "transitions": 29739,
+  "kept": 2836,
+  "precision": 0.9090267983074753,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.25",
+  "seed": 105,
+  "final": {
+   "held_out": 0.774,
+   "larger_map": 0.69,
+   "more_obstacles": 0.554
+  },
+  "transitions": 29235,
+  "kept": 2807,
+  "precision": 0.9006056287851799,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.25",
+  "seed": 106,
+  "final": {
+   "held_out": 0.6,
+   "larger_map": 0.546,
+   "more_obstacles": 0.448
+  },
+  "transitions": 24560,
+  "kept": 2488,
+  "precision": 0.8488745980707395,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.25",
+  "seed": 107,
+  "final": {
+   "held_out": 0.754,
+   "larger_map": 0.728,
+   "more_obstacles": 0.564
+  },
+  "transitions": 30305,
+  "kept": 2846,
+  "precision": 0.9111033028812369,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.25",
+  "seed": 108,
+  "final": {
+   "held_out": 0.718,
+   "larger_map": 0.644,
+   "more_obstacles": 0.554
+  },
+  "transitions": 26392,
+  "kept": 2588,
+  "precision": 0.8759659969088099,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.25",
+  "seed": 109,
+  "final": {
+   "held_out": 0.648,
+   "larger_map": 0.54,
+   "more_obstacles": 0.48
+  },
+  "transitions": 25385,
+  "kept": 2582,
+  "precision": 0.8590240123934935,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.5",
+  "seed": 100,
+  "final": {
+   "held_out": 0.692,
+   "larger_map": 0.622,
+   "more_obstacles": 0.508
+  },
+  "transitions": 29726,
+  "kept": 2974,
+  "precision": 0.7817753866845999,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.5",
+  "seed": 101,
+  "final": {
+   "held_out": 0.676,
+   "larger_map": 0.59,
+   "more_obstacles": 0.472
+  },
+  "transitions": 27689,
+  "kept": 2898,
+  "precision": 0.7601794340924776,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.5",
+  "seed": 102,
+  "final": {
+   "held_out": 0.61,
+   "larger_map": 0.546,
+   "more_obstacles": 0.464
+  },
+  "transitions": 27950,
+  "kept": 2888,
+  "precision": 0.7635041551246537,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.5",
+  "seed": 103,
+  "final": {
+   "held_out": 0.692,
+   "larger_map": 0.618,
+   "more_obstacles": 0.528
+  },
+  "transitions": 28638,
+  "kept": 2928,
+  "precision": 0.7674180327868853,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.5",
+  "seed": 104,
+  "final": {
+   "held_out": 0.708,
+   "larger_map": 0.656,
+   "more_obstacles": 0.528
+  },
+  "transitions": 30828,
+  "kept": 3072,
+  "precision": 0.8147786458333334,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.5",
+  "seed": 105,
+  "final": {
+   "held_out": 0.74,
+   "larger_map": 0.634,
+   "more_obstacles": 0.536
+  },
+  "transitions": 29542,
+  "kept": 2986,
+  "precision": 0.8101138647019424,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.5",
+  "seed": 106,
+  "final": {
+   "held_out": 0.588,
+   "larger_map": 0.504,
+   "more_obstacles": 0.438
+  },
+  "transitions": 26134,
+  "kept": 2822,
+  "precision": 0.7313961729270021,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.5",
+  "seed": 107,
+  "final": {
+   "held_out": 0.718,
+   "larger_map": 0.688,
+   "more_obstacles": 0.542
+  },
+  "transitions": 30358,
+  "kept": 3027,
+  "precision": 0.7984803435744962,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.5",
+  "seed": 108,
+  "final": {
+   "held_out": 0.614,
+   "larger_map": 0.574,
+   "more_obstacles": 0.48
+  },
+  "transitions": 27731,
+  "kept": 2902,
+  "precision": 0.7501722949689869,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_0.5",
+  "seed": 109,
+  "final": {
+   "held_out": 0.632,
+   "larger_map": 0.552,
+   "more_obstacles": 0.442
+  },
+  "transitions": 27512,
+  "kept": 2914,
+  "precision": 0.7457103637611531,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_1.0",
+  "seed": 100,
+  "final": {
+   "held_out": 0.634,
+   "larger_map": 0.554,
+   "more_obstacles": 0.476
+  },
+  "transitions": 32104,
+  "kept": 3600,
+  "precision": 0.6105555555555555,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_1.0",
+  "seed": 101,
+  "final": {
+   "held_out": 0.65,
+   "larger_map": 0.578,
+   "more_obstacles": 0.422
+  },
+  "transitions": 32238,
+  "kept": 3600,
+  "precision": 0.5922222222222222,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_1.0",
+  "seed": 102,
+  "final": {
+   "held_out": 0.596,
+   "larger_map": 0.54,
+   "more_obstacles": 0.464
+  },
+  "transitions": 32845,
+  "kept": 3600,
+  "precision": 0.6058333333333333,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_1.0",
+  "seed": 103,
+  "final": {
+   "held_out": 0.648,
+   "larger_map": 0.58,
+   "more_obstacles": 0.46
+  },
+  "transitions": 33195,
+  "kept": 3600,
+  "precision": 0.6269444444444444,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_1.0",
+  "seed": 104,
+  "final": {
+   "held_out": 0.716,
+   "larger_map": 0.642,
+   "more_obstacles": 0.532
+  },
+  "transitions": 33568,
+  "kept": 3600,
+  "precision": 0.6694444444444444,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_1.0",
+  "seed": 105,
+  "final": {
+   "held_out": 0.672,
+   "larger_map": 0.548,
+   "more_obstacles": 0.49
+  },
+  "transitions": 32484,
+  "kept": 3600,
+  "precision": 0.6230555555555556,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_1.0",
+  "seed": 106,
+  "final": {
+   "held_out": 0.544,
+   "larger_map": 0.432,
+   "more_obstacles": 0.378
+  },
+  "transitions": 30594,
+  "kept": 3600,
+  "precision": 0.5394444444444444,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_1.0",
+  "seed": 107,
+  "final": {
+   "held_out": 0.716,
+   "larger_map": 0.644,
+   "more_obstacles": 0.522
+  },
+  "transitions": 34280,
+  "kept": 3600,
+  "precision": 0.6630555555555555,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_1.0",
+  "seed": 108,
+  "final": {
+   "held_out": 0.586,
+   "larger_map": 0.486,
+   "more_obstacles": 0.394
+  },
+  "transitions": 30425,
+  "kept": 3600,
+  "precision": 0.5527777777777778,
+  "shortfall": 0
+ },
+ {
+  "arm": "fp_1.0",
+  "seed": 109,
+  "final": {
+   "held_out": 0.612,
+   "larger_map": 0.506,
+   "more_obstacles": 0.44
+  },
+  "transitions": 31743,
+  "kept": 3600,
+  "precision": 0.6033333333333334,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_0.0",
+  "seed": 100,
+  "final": {
+   "held_out": 0.776,
+   "larger_map": 0.746,
+   "more_obstacles": 0.592
+  },
+  "transitions": 13281,
+  "kept": 1200,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_0.0",
+  "seed": 101,
+  "final": {
+   "held_out": 0.79,
+   "larger_map": 0.724,
+   "more_obstacles": 0.606
+  },
+  "transitions": 12941,
+  "kept": 1200,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_0.0",
+  "seed": 102,
+  "final": {
+   "held_out": 0.686,
+   "larger_map": 0.644,
+   "more_obstacles": 0.54
+  },
+  "transitions": 12854,
+  "kept": 1200,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_0.0",
+  "seed": 103,
+  "final": {
+   "held_out": 0.786,
+   "larger_map": 0.714,
+   "more_obstacles": 0.59
+  },
+  "transitions": 13421,
+  "kept": 1200,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_0.0",
+  "seed": 104,
+  "final": {
+   "held_out": 0.732,
+   "larger_map": 0.67,
+   "more_obstacles": 0.576
+  },
+  "transitions": 12918,
+  "kept": 1200,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_0.0",
+  "seed": 105,
+  "final": {
+   "held_out": 0.824,
+   "larger_map": 0.752,
+   "more_obstacles": 0.638
+  },
+  "transitions": 13164,
+  "kept": 1200,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_0.0",
+  "seed": 106,
+  "final": {
+   "held_out": 0.72,
+   "larger_map": 0.65,
+   "more_obstacles": 0.494
+  },
+  "transitions": 12685,
+  "kept": 1200,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_0.0",
+  "seed": 107,
+  "final": {
+   "held_out": 0.764,
+   "larger_map": 0.724,
+   "more_obstacles": 0.564
+  },
+  "transitions": 13259,
+  "kept": 1200,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_0.0",
+  "seed": 108,
+  "final": {
+   "held_out": 0.72,
+   "larger_map": 0.63,
+   "more_obstacles": 0.54
+  },
+  "transitions": 12905,
+  "kept": 1200,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_0.0",
+  "seed": 109,
+  "final": {
+   "held_out": 0.696,
+   "larger_map": 0.654,
+   "more_obstacles": 0.54
+  },
+  "transitions": 12706,
+  "kept": 1200,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_0.25",
+  "seed": 100,
+  "final": {
+   "held_out": 0.84,
+   "larger_map": 0.826,
+   "more_obstacles": 0.676
+  },
+  "transitions": 13460,
+  "kept": 900,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_0.25",
+  "seed": 101,
+  "final": {
+   "held_out": 0.85,
+   "larger_map": 0.826,
+   "more_obstacles": 0.696
+  },
+  "transitions": 13476,
+  "kept": 900,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_0.25",
+  "seed": 102,
+  "final": {
+   "held_out": 0.8,
+   "larger_map": 0.758,
+   "more_obstacles": 0.642
+  },
+  "transitions": 13409,
+  "kept": 900,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_0.25",
+  "seed": 103,
+  "final": {
+   "held_out": 0.806,
+   "larger_map": 0.754,
+   "more_obstacles": 0.636
+  },
+  "transitions": 13328,
+  "kept": 900,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_0.25",
+  "seed": 104,
+  "final": {
+   "held_out": 0.866,
+   "larger_map": 0.832,
+   "more_obstacles": 0.708
+  },
+  "transitions": 13357,
+  "kept": 900,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_0.25",
+  "seed": 105,
+  "final": {
+   "held_out": 0.844,
+   "larger_map": 0.804,
+   "more_obstacles": 0.682
+  },
+  "transitions": 13010,
+  "kept": 900,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_0.25",
+  "seed": 106,
+  "final": {
+   "held_out": 0.846,
+   "larger_map": 0.828,
+   "more_obstacles": 0.68
+  },
+  "transitions": 13136,
+  "kept": 900,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_0.25",
+  "seed": 107,
+  "final": {
+   "held_out": 0.854,
+   "larger_map": 0.794,
+   "more_obstacles": 0.688
+  },
+  "transitions": 13242,
+  "kept": 900,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_0.25",
+  "seed": 108,
+  "final": {
+   "held_out": 0.814,
+   "larger_map": 0.806,
+   "more_obstacles": 0.61
+  },
+  "transitions": 13383,
+  "kept": 900,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_0.25",
+  "seed": 109,
+  "final": {
+   "held_out": 0.842,
+   "larger_map": 0.798,
+   "more_obstacles": 0.692
+  },
+  "transitions": 13542,
+  "kept": 900,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_0.5",
+  "seed": 100,
+  "final": {
+   "held_out": 0.866,
+   "larger_map": 0.854,
+   "more_obstacles": 0.712
+  },
+  "transitions": 13604,
+  "kept": 600,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_0.5",
+  "seed": 101,
+  "final": {
+   "held_out": 0.852,
+   "larger_map": 0.814,
+   "more_obstacles": 0.664
+  },
+  "transitions": 13258,
+  "kept": 600,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_0.5",
+  "seed": 102,
+  "final": {
+   "held_out": 0.838,
+   "larger_map": 0.816,
+   "more_obstacles": 0.726
+  },
+  "transitions": 13246,
+  "kept": 600,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_0.5",
+  "seed": 103,
+  "final": {
+   "held_out": 0.87,
+   "larger_map": 0.828,
+   "more_obstacles": 0.726
+  },
+  "transitions": 13252,
+  "kept": 600,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_0.5",
+  "seed": 104,
+  "final": {
+   "held_out": 0.856,
+   "larger_map": 0.816,
+   "more_obstacles": 0.722
+  },
+  "transitions": 13661,
+  "kept": 600,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_0.5",
+  "seed": 105,
+  "final": {
+   "held_out": 0.834,
+   "larger_map": 0.83,
+   "more_obstacles": 0.722
+  },
+  "transitions": 13016,
+  "kept": 600,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_0.5",
+  "seed": 106,
+  "final": {
+   "held_out": 0.854,
+   "larger_map": 0.834,
+   "more_obstacles": 0.696
+  },
+  "transitions": 13367,
+  "kept": 600,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_0.5",
+  "seed": 107,
+  "final": {
+   "held_out": 0.864,
+   "larger_map": 0.842,
+   "more_obstacles": 0.746
+  },
+  "transitions": 13317,
+  "kept": 600,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_0.5",
+  "seed": 108,
+  "final": {
+   "held_out": 0.834,
+   "larger_map": 0.8,
+   "more_obstacles": 0.694
+  },
+  "transitions": 13336,
+  "kept": 600,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_0.5",
+  "seed": 109,
+  "final": {
+   "held_out": 0.84,
+   "larger_map": 0.808,
+   "more_obstacles": 0.658
+  },
+  "transitions": 13447,
+  "kept": 600,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_0.75",
+  "seed": 100,
+  "final": {
+   "held_out": 0.832,
+   "larger_map": 0.834,
+   "more_obstacles": 0.692
+  },
+  "transitions": 13456,
+  "kept": 300,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_0.75",
+  "seed": 101,
+  "final": {
+   "held_out": 0.844,
+   "larger_map": 0.852,
+   "more_obstacles": 0.69
+  },
+  "transitions": 13269,
+  "kept": 300,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_0.75",
+  "seed": 102,
+  "final": {
+   "held_out": 0.844,
+   "larger_map": 0.798,
+   "more_obstacles": 0.704
+  },
+  "transitions": 13287,
+  "kept": 300,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_0.75",
+  "seed": 103,
+  "final": {
+   "held_out": 0.836,
+   "larger_map": 0.81,
+   "more_obstacles": 0.726
+  },
+  "transitions": 13514,
+  "kept": 300,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_0.75",
+  "seed": 104,
+  "final": {
+   "held_out": 0.844,
+   "larger_map": 0.828,
+   "more_obstacles": 0.722
+  },
+  "transitions": 13537,
+  "kept": 300,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_0.75",
+  "seed": 105,
+  "final": {
+   "held_out": 0.838,
+   "larger_map": 0.8,
+   "more_obstacles": 0.696
+  },
+  "transitions": 13286,
+  "kept": 300,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_0.75",
+  "seed": 106,
+  "final": {
+   "held_out": 0.852,
+   "larger_map": 0.816,
+   "more_obstacles": 0.69
+  },
+  "transitions": 13386,
+  "kept": 300,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_0.75",
+  "seed": 107,
+  "final": {
+   "held_out": 0.812,
+   "larger_map": 0.796,
+   "more_obstacles": 0.658
+  },
+  "transitions": 13399,
+  "kept": 300,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_0.75",
+  "seed": 108,
+  "final": {
+   "held_out": 0.852,
+   "larger_map": 0.814,
+   "more_obstacles": 0.716
+  },
+  "transitions": 13271,
+  "kept": 300,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_0.75",
+  "seed": 109,
+  "final": {
+   "held_out": 0.822,
+   "larger_map": 0.782,
+   "more_obstacles": 0.674
+  },
+  "transitions": 13279,
+  "kept": 300,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_1.0",
+  "seed": 100,
+  "final": {
+   "held_out": 0.796,
+   "larger_map": 0.764,
+   "more_obstacles": 0.668
+  },
+  "transitions": 13208,
+  "kept": 0,
+  "precision": null,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_1.0",
+  "seed": 101,
+  "final": {
+   "held_out": 0.844,
+   "larger_map": 0.782,
+   "more_obstacles": 0.706
+  },
+  "transitions": 13355,
+  "kept": 0,
+  "precision": null,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_1.0",
+  "seed": 102,
+  "final": {
+   "held_out": 0.808,
+   "larger_map": 0.732,
+   "more_obstacles": 0.652
+  },
+  "transitions": 13273,
+  "kept": 0,
+  "precision": null,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_1.0",
+  "seed": 103,
+  "final": {
+   "held_out": 0.778,
+   "larger_map": 0.758,
+   "more_obstacles": 0.662
+  },
+  "transitions": 13219,
+  "kept": 0,
+  "precision": null,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_1.0",
+  "seed": 104,
+  "final": {
+   "held_out": 0.804,
+   "larger_map": 0.766,
+   "more_obstacles": 0.72
+  },
+  "transitions": 13554,
+  "kept": 0,
+  "precision": null,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_1.0",
+  "seed": 105,
+  "final": {
+   "held_out": 0.772,
+   "larger_map": 0.722,
+   "more_obstacles": 0.648
+  },
+  "transitions": 13439,
+  "kept": 0,
+  "precision": null,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_1.0",
+  "seed": 106,
+  "final": {
+   "held_out": 0.76,
+   "larger_map": 0.708,
+   "more_obstacles": 0.642
+  },
+  "transitions": 13520,
+  "kept": 0,
+  "precision": null,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_1.0",
+  "seed": 107,
+  "final": {
+   "held_out": 0.822,
+   "larger_map": 0.77,
+   "more_obstacles": 0.696
+  },
+  "transitions": 13311,
+  "kept": 0,
+  "precision": null,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_1.0",
+  "seed": 108,
+  "final": {
+   "held_out": 0.788,
+   "larger_map": 0.734,
+   "more_obstacles": 0.62
+  },
+  "transitions": 13316,
+  "kept": 0,
+  "precision": null,
+  "shortfall": 0
+ },
+ {
+  "arm": "mix_1.0",
+  "seed": 109,
+  "final": {
+   "held_out": 0.818,
+   "larger_map": 0.766,
+   "more_obstacles": 0.674
+  },
+  "transitions": 13452,
+  "kept": 0,
+  "precision": null,
+  "shortfall": 0
+ },
+ {
+  "arm": "raw_fp_0.0",
+  "seed": 100,
+  "final": {
+   "held_out": 0.564,
+   "larger_map": 0.47,
+   "more_obstacles": 0.372
+  },
+  "transitions": 24027,
+  "kept": 1995,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "raw_fp_0.0",
+  "seed": 101,
+  "final": {
+   "held_out": 0.592,
+   "larger_map": 0.452,
+   "more_obstacles": 0.388
+  },
+  "transitions": 24818,
+  "kept": 1980,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "raw_fp_0.0",
+  "seed": 102,
+  "final": {
+   "held_out": 0.588,
+   "larger_map": 0.488,
+   "more_obstacles": 0.436
+  },
+  "transitions": 24032,
+  "kept": 2105,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "raw_fp_0.0",
+  "seed": 103,
+  "final": {
+   "held_out": 0.53,
+   "larger_map": 0.446,
+   "more_obstacles": 0.384
+  },
+  "transitions": 23972,
+  "kept": 1999,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "raw_fp_0.0",
+  "seed": 104,
+  "final": {
+   "held_out": 0.576,
+   "larger_map": 0.51,
+   "more_obstacles": 0.38
+  },
+  "transitions": 25536,
+  "kept": 2121,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "raw_fp_0.0",
+  "seed": 105,
+  "final": {
+   "held_out": 0.6,
+   "larger_map": 0.452,
+   "more_obstacles": 0.414
+  },
+  "transitions": 25078,
+  "kept": 2088,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "raw_fp_0.0",
+  "seed": 106,
+  "final": {
+   "held_out": 0.494,
+   "larger_map": 0.424,
+   "more_obstacles": 0.374
+  },
+  "transitions": 21568,
+  "kept": 1913,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "raw_fp_0.0",
+  "seed": 107,
+  "final": {
+   "held_out": 0.61,
+   "larger_map": 0.516,
+   "more_obstacles": 0.398
+  },
+  "transitions": 26814,
+  "kept": 2261,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "raw_fp_0.0",
+  "seed": 108,
+  "final": {
+   "held_out": 0.556,
+   "larger_map": 0.444,
+   "more_obstacles": 0.378
+  },
+  "transitions": 24152,
+  "kept": 1989,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "raw_fp_0.0",
+  "seed": 109,
+  "final": {
+   "held_out": 0.546,
+   "larger_map": 0.444,
+   "more_obstacles": 0.38
+  },
+  "transitions": 25195,
+  "kept": 2148,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "raw_fp_0.1",
+  "seed": 100,
+  "final": {
+   "held_out": 0.548,
+   "larger_map": 0.406,
+   "more_obstacles": 0.352
+  },
+  "transitions": 32246,
+  "kept": 2108,
+  "precision": 0.9146110056925996,
+  "shortfall": 0
+ },
+ {
+  "arm": "raw_fp_0.1",
+  "seed": 101,
+  "final": {
+   "held_out": 0.436,
+   "larger_map": 0.32,
+   "more_obstacles": 0.268
+  },
+  "transitions": 28541,
+  "kept": 1840,
+  "precision": 0.8967391304347826,
+  "shortfall": 0
+ },
+ {
+  "arm": "raw_fp_0.1",
+  "seed": 102,
+  "final": {
+   "held_out": 0.512,
+   "larger_map": 0.44,
+   "more_obstacles": 0.338
+  },
+  "transitions": 29385,
+  "kept": 2072,
+  "precision": 0.9242277992277992,
+  "shortfall": 0
+ },
+ {
+  "arm": "raw_fp_0.1",
+  "seed": 103,
+  "final": {
+   "held_out": 0.534,
+   "larger_map": 0.456,
+   "more_obstacles": 0.394
+  },
+  "transitions": 31113,
+  "kept": 2061,
+  "precision": 0.9102377486656963,
+  "shortfall": 0
+ },
+ {
+  "arm": "raw_fp_0.1",
+  "seed": 104,
+  "final": {
+   "held_out": 0.472,
+   "larger_map": 0.38,
+   "more_obstacles": 0.316
+  },
+  "transitions": 30488,
+  "kept": 2051,
+  "precision": 0.9063871282301317,
+  "shortfall": 0
+ },
+ {
+  "arm": "raw_fp_0.1",
+  "seed": 105,
+  "final": {
+   "held_out": 0.566,
+   "larger_map": 0.414,
+   "more_obstacles": 0.392
+  },
+  "transitions": 32548,
+  "kept": 2150,
+  "precision": 0.913953488372093,
+  "shortfall": 0
+ },
+ {
+  "arm": "raw_fp_0.1",
+  "seed": 106,
+  "final": {
+   "held_out": 0.434,
+   "larger_map": 0.326,
+   "more_obstacles": 0.28
+  },
+  "transitions": 28485,
+  "kept": 1921,
+  "precision": 0.9016137428422697,
+  "shortfall": 0
+ },
+ {
+  "arm": "raw_fp_0.1",
+  "seed": 107,
+  "final": {
+   "held_out": 0.542,
+   "larger_map": 0.464,
+   "more_obstacles": 0.362
+  },
+  "transitions": 33251,
+  "kept": 2254,
+  "precision": 0.9347826086956522,
+  "shortfall": 0
+ },
+ {
+  "arm": "raw_fp_0.1",
+  "seed": 108,
+  "final": {
+   "held_out": 0.462,
+   "larger_map": 0.37,
+   "more_obstacles": 0.294
+  },
+  "transitions": 28892,
+  "kept": 1889,
+  "precision": 0.8946532556908418,
+  "shortfall": 0
+ },
+ {
+  "arm": "raw_fp_0.1",
+  "seed": 109,
+  "final": {
+   "held_out": 0.448,
+   "larger_map": 0.344,
+   "more_obstacles": 0.316
+  },
+  "transitions": 28528,
+  "kept": 1980,
+  "precision": 0.9111111111111111,
+  "shortfall": 0
+ },
+ {
+  "arm": "raw_fp_0.5",
+  "seed": 100,
+  "final": {
+   "held_out": 0.384,
+   "larger_map": 0.264,
+   "more_obstacles": 0.212
+  },
+  "transitions": 66813,
+  "kept": 2561,
+  "precision": 0.6106989457243265,
+  "shortfall": 0
+ },
+ {
+  "arm": "raw_fp_0.5",
+  "seed": 101,
+  "final": {
+   "held_out": 0.344,
+   "larger_map": 0.208,
+   "more_obstacles": 0.188
+  },
+  "transitions": 69504,
+  "kept": 2492,
+  "precision": 0.5509630818619583,
+  "shortfall": 0
+ },
+ {
+  "arm": "raw_fp_0.5",
+  "seed": 102,
+  "final": {
+   "held_out": 0.44,
+   "larger_map": 0.36,
+   "more_obstacles": 0.288
+  },
+  "transitions": 63481,
+  "kept": 2620,
+  "precision": 0.6442748091603053,
+  "shortfall": 0
+ },
+ {
+  "arm": "raw_fp_0.5",
+  "seed": 103,
+  "final": {
+   "held_out": 0.356,
+   "larger_map": 0.272,
+   "more_obstacles": 0.216
+  },
+  "transitions": 66226,
+  "kept": 2621,
+  "precision": 0.6272415108737123,
+  "shortfall": 0
+ },
+ {
+  "arm": "raw_fp_0.5",
+  "seed": 104,
+  "final": {
+   "held_out": 0.464,
+   "larger_map": 0.348,
+   "more_obstacles": 0.294
+  },
+  "transitions": 64935,
+  "kept": 2678,
+  "precision": 0.6504854368932039,
+  "shortfall": 0
+ },
+ {
+  "arm": "raw_fp_0.5",
+  "seed": 105,
+  "final": {
+   "held_out": 0.446,
+   "larger_map": 0.31,
+   "more_obstacles": 0.26
+  },
+  "transitions": 65970,
+  "kept": 2645,
+  "precision": 0.6495274102079395,
+  "shortfall": 0
+ },
+ {
+  "arm": "raw_fp_0.5",
+  "seed": 106,
+  "final": {
+   "held_out": 0.338,
+   "larger_map": 0.226,
+   "more_obstacles": 0.198
+  },
+  "transitions": 67380,
+  "kept": 2465,
+  "precision": 0.559026369168357,
+  "shortfall": 0
+ },
+ {
+  "arm": "raw_fp_0.5",
+  "seed": 107,
+  "final": {
+   "held_out": 0.502,
+   "larger_map": 0.384,
+   "more_obstacles": 0.31
+  },
+  "transitions": 62859,
+  "kept": 2836,
+  "precision": 0.7175599435825106,
+  "shortfall": 0
+ },
+ {
+  "arm": "raw_fp_0.5",
+  "seed": 108,
+  "final": {
+   "held_out": 0.352,
+   "larger_map": 0.236,
+   "more_obstacles": 0.202
+  },
+  "transitions": 69885,
+  "kept": 2543,
+  "precision": 0.5568226504128981,
+  "shortfall": 0
+ },
+ {
+  "arm": "raw_fp_0.5",
+  "seed": 109,
+  "final": {
+   "held_out": 0.406,
+   "larger_map": 0.256,
+   "more_obstacles": 0.256
+  },
+  "transitions": 65018,
+  "kept": 2646,
+  "precision": 0.628495842781557,
+  "shortfall": 0
+ },
+ {
+  "arm": "raw_fp_1.0",
+  "seed": 100,
+  "final": {
+   "held_out": 0.356,
+   "larger_map": 0.19,
+   "more_obstacles": 0.166
+  },
+  "transitions": 120096,
+  "kept": 3600,
+  "precision": 0.4036111111111111,
+  "shortfall": 0
+ },
+ {
+  "arm": "raw_fp_1.0",
+  "seed": 101,
+  "final": {
+   "held_out": 0.286,
+   "larger_map": 0.146,
+   "more_obstacles": 0.162
+  },
+  "transitions": 128330,
+  "kept": 3600,
+  "precision": 0.33944444444444444,
+  "shortfall": 0
+ },
+ {
+  "arm": "raw_fp_1.0",
+  "seed": 102,
+  "final": {
+   "held_out": 0.344,
+   "larger_map": 0.25,
+   "more_obstacles": 0.23
+  },
+  "transitions": 115270,
+  "kept": 3600,
+  "precision": 0.435,
+  "shortfall": 0
+ },
+ {
+  "arm": "raw_fp_1.0",
+  "seed": 103,
+  "final": {
+   "held_out": 0.294,
+   "larger_map": 0.18,
+   "more_obstacles": 0.172
+  },
+  "transitions": 118914,
+  "kept": 3600,
+  "precision": 0.4175,
+  "shortfall": 0
+ },
+ {
+  "arm": "raw_fp_1.0",
+  "seed": 104,
+  "final": {
+   "held_out": 0.384,
+   "larger_map": 0.284,
+   "more_obstacles": 0.252
+  },
+  "transitions": 115782,
+  "kept": 3600,
+  "precision": 0.4297222222222222,
+  "shortfall": 0
+ },
+ {
+  "arm": "raw_fp_1.0",
+  "seed": 105,
+  "final": {
+   "held_out": 0.348,
+   "larger_map": 0.214,
+   "more_obstacles": 0.22
+  },
+  "transitions": 115285,
+  "kept": 3600,
+  "precision": 0.44027777777777777,
+  "shortfall": 0
+ },
+ {
+  "arm": "raw_fp_1.0",
+  "seed": 106,
+  "final": {
+   "held_out": 0.324,
+   "larger_map": 0.214,
+   "more_obstacles": 0.174
+  },
+  "transitions": 118200,
+  "kept": 3600,
+  "precision": 0.4122222222222222,
+  "shortfall": 0
+ },
+ {
+  "arm": "raw_fp_1.0",
+  "seed": 107,
+  "final": {
+   "held_out": 0.482,
+   "larger_map": 0.35,
+   "more_obstacles": 0.28
+  },
+  "transitions": 102346,
+  "kept": 3600,
+  "precision": 0.5408333333333334,
+  "shortfall": 0
+ },
+ {
+  "arm": "raw_fp_1.0",
+  "seed": 108,
+  "final": {
+   "held_out": 0.276,
+   "larger_map": 0.17,
+   "more_obstacles": 0.156
+  },
+  "transitions": 125242,
+  "kept": 3600,
+  "precision": 0.3616666666666667,
+  "shortfall": 0
+ },
+ {
+  "arm": "raw_fp_1.0",
+  "seed": 109,
+  "final": {
+   "held_out": 0.322,
+   "larger_map": 0.204,
+   "more_obstacles": 0.17
+  },
+  "transitions": 119477,
+  "kept": 3600,
+  "precision": 0.39694444444444443,
+  "shortfall": 0
+ },
+ {
+  "arm": "seed_only",
+  "seed": 100,
+  "final": {
+   "held_out": 0.502,
+   "larger_map": 0.368,
+   "more_obstacles": 0.33
+  },
+  "transitions": 320,
+  "kept": 0,
+  "precision": null,
+  "shortfall": 0
+ },
+ {
+  "arm": "seed_only",
+  "seed": 101,
+  "final": {
+   "held_out": 0.49,
+   "larger_map": 0.368,
+   "more_obstacles": 0.286
+  },
+  "transitions": 291,
+  "kept": 0,
+  "precision": null,
+  "shortfall": 0
+ },
+ {
+  "arm": "seed_only",
+  "seed": 102,
+  "final": {
+   "held_out": 0.52,
+   "larger_map": 0.396,
+   "more_obstacles": 0.364
+  },
+  "transitions": 305,
+  "kept": 0,
+  "precision": null,
+  "shortfall": 0
+ },
+ {
+  "arm": "seed_only",
+  "seed": 103,
+  "final": {
+   "held_out": 0.53,
+   "larger_map": 0.406,
+   "more_obstacles": 0.37
+  },
+  "transitions": 323,
+  "kept": 0,
+  "precision": null,
+  "shortfall": 0
+ },
+ {
+  "arm": "seed_only",
+  "seed": 104,
+  "final": {
+   "held_out": 0.542,
+   "larger_map": 0.444,
+   "more_obstacles": 0.368
+  },
+  "transitions": 337,
+  "kept": 0,
+  "precision": null,
+  "shortfall": 0
+ },
+ {
+  "arm": "seed_only",
+  "seed": 105,
+  "final": {
+   "held_out": 0.558,
+   "larger_map": 0.422,
+   "more_obstacles": 0.378
+  },
+  "transitions": 312,
+  "kept": 0,
+  "precision": null,
+  "shortfall": 0
+ },
+ {
+  "arm": "seed_only",
+  "seed": 106,
+  "final": {
+   "held_out": 0.456,
+   "larger_map": 0.346,
+   "more_obstacles": 0.288
+  },
+  "transitions": 329,
+  "kept": 0,
+  "precision": null,
+  "shortfall": 0
+ },
+ {
+  "arm": "seed_only",
+  "seed": 107,
+  "final": {
+   "held_out": 0.59,
+   "larger_map": 0.516,
+   "more_obstacles": 0.388
+  },
+  "transitions": 369,
+  "kept": 0,
+  "precision": null,
+  "shortfall": 0
+ },
+ {
+  "arm": "seed_only",
+  "seed": 108,
+  "final": {
+   "held_out": 0.458,
+   "larger_map": 0.36,
+   "more_obstacles": 0.294
+  },
+  "transitions": 311,
+  "kept": 0,
+  "precision": null,
+  "shortfall": 0
+ },
+ {
+  "arm": "seed_only",
+  "seed": 109,
+  "final": {
+   "held_out": 0.46,
+   "larger_map": 0.338,
+   "more_obstacles": 0.32
+  },
+  "transitions": 307,
+  "kept": 0,
+  "precision": null,
+  "shortfall": 0
+ },
+ {
+  "arm": "targeted",
+  "seed": 100,
+  "final": {
+   "held_out": 0.858,
+   "larger_map": 0.778,
+   "more_obstacles": 0.67
+  },
+  "transitions": 19998,
+  "kept": 1725,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "targeted",
+  "seed": 101,
+  "final": {
+   "held_out": 0.818,
+   "larger_map": 0.812,
+   "more_obstacles": 0.668
+  },
+  "transitions": 19774,
+  "kept": 1718,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "targeted",
+  "seed": 102,
+  "final": {
+   "held_out": 0.776,
+   "larger_map": 0.764,
+   "more_obstacles": 0.664
+  },
+  "transitions": 19170,
+  "kept": 1694,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "targeted",
+  "seed": 103,
+  "final": {
+   "held_out": 0.85,
+   "larger_map": 0.814,
+   "more_obstacles": 0.684
+  },
+  "transitions": 20255,
+  "kept": 1745,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "targeted",
+  "seed": 104,
+  "final": {
+   "held_out": 0.842,
+   "larger_map": 0.814,
+   "more_obstacles": 0.67
+  },
+  "transitions": 21321,
+  "kept": 1820,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "targeted",
+  "seed": 105,
+  "final": {
+   "held_out": 0.86,
+   "larger_map": 0.818,
+   "more_obstacles": 0.712
+  },
+  "transitions": 21612,
+  "kept": 1867,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "targeted",
+  "seed": 106,
+  "final": {
+   "held_out": 0.82,
+   "larger_map": 0.778,
+   "more_obstacles": 0.618
+  },
+  "transitions": 18091,
+  "kept": 1615,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "targeted",
+  "seed": 107,
+  "final": {
+   "held_out": 0.806,
+   "larger_map": 0.812,
+   "more_obstacles": 0.658
+  },
+  "transitions": 21546,
+  "kept": 1818,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "targeted",
+  "seed": 108,
+  "final": {
+   "held_out": 0.862,
+   "larger_map": 0.828,
+   "more_obstacles": 0.716
+  },
+  "transitions": 20459,
+  "kept": 1756,
+  "precision": 1.0,
+  "shortfall": 0
+ },
+ {
+  "arm": "targeted",
+  "seed": 109,
+  "final": {
+   "held_out": 0.82,
+   "larger_map": 0.76,
+   "more_obstacles": 0.648
+  },
+  "transitions": 19823,
+  "kept": 1731,
+  "precision": 1.0,
+  "shortfall": 0
+ }
+]

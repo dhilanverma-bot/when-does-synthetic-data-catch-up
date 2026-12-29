@@ -1,0 +1,9 @@
+seed_only       43.5  26.9 transitions 336
+static_random   54.1  34.8 transitions 16202
+static_llm      54.5  33.8 transitions 18696
+fresh_random    54.4  36.0 transitions 15947
+curriculum      53.3  33.1 transitions 17548
+failure         53.3  35.4 transitions 14862
+difficulty      54.8  35.0 transitions 15885
+planner         61.6  44.6 transitions 29748
+hybrid          64.6  47.2 transitions 24588

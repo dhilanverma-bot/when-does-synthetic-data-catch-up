@@ -1,0 +1,184 @@
+<!doctype html><meta charset='utf-8'><title>Supplementary material: Relabel the Failures: Training Data from AI-Written Worlds in Small Simulations</title><style>@page{size:letter;margin:0.8in}body{font:10pt/1.3 'Times New Roman',serif}h1{font-size:15pt;text-align:center;margin:0 0 6px}
+h2{font-size:11.5pt;margin:10px 0 3px;break-after:avoid}h3{font-size:10pt;margin:7px 0 2px;break-after:avoid}p{margin:3px 0;text-align:justify}
+table{border-collapse:collapse;margin:6px auto;font-size:8.5pt;break-inside:avoid}td,th{padding:1px 6px;border-bottom:1px solid #ccc;text-align:left;vertical-align:top}
+figure{margin:5px 0;break-inside:avoid}figcaption,caption{font-size:8.5pt}li{font-size:8.5pt;word-break:break-word}pre{font-size:7.8pt;background:#f4f4f4;padding:5px;white-space:pre-wrap}</style><h1>Supplementary material: Relabel the Failures: Training Data from AI-Written Worlds in Small Simulations</h1><p style='text-align:center'>Dhilan Verma, Vanderbilt University</p><h2>A  All arms (success %, mean ± standard deviation, 10 seeds)</h2>
+<table><caption>Table 1. Study 2: verifier errors (fp, fn), no loop cutting (raw), planner share (mix).</caption><tr><th>Arm</th><th>Held out</th><th>Larger</th><th>30% walls</th></tr><tr><td>seed only</td><td>51.1 ± 4.6</td><td>39.6 ± 5.4</td><td>33.9 ± 4.0</td></tr><tr><td>fp 0.0</td><td>81.6 ± 2.8</td><td>77.5 ± 3.0</td><td>63.9 ± 2.7</td></tr><tr><td>fp 0.01</td><td>81.4 ± 3.4</td><td>76.7 ± 4.8</td><td>62.7 ± 3.8</td></tr><tr><td>fp 0.05</td><td>78.9 ± 4.1</td><td>74.5 ± 5.0</td><td>61.1 ± 4.1</td></tr><tr><td>fp 0.1</td><td>76.0 ± 5.4</td><td>69.9 ± 5.2</td><td>57.6 ± 4.0</td></tr><tr><td>fp 0.25</td><td>71.9 ± 6.3</td><td>65.7 ± 7.0</td><td>53.5 ± 4.7</td></tr><tr><td>fp 0.5</td><td>66.7 ± 5.2</td><td>59.8 ± 5.6</td><td>49.4 ± 3.9</td></tr><tr><td>fp 1.0</td><td>63.7 ± 5.5</td><td>55.1 ± 6.6</td><td>45.8 ± 5.1</td></tr><tr><td>fn 0.25</td><td>81.2 ± 4.0</td><td>75.8 ± 4.3</td><td>63.5 ± 4.6</td></tr><tr><td>fn 0.5</td><td>76.1 ± 3.4</td><td>70.7 ± 4.5</td><td>56.1 ± 2.7</td></tr><tr><td>fn 0.9</td><td>61.8 ± 6.7</td><td>51.6 ± 7.9</td><td>41.9 ± 5.2</td></tr><tr><td>raw fp 0.0</td><td>56.6 ± 3.5</td><td>46.5 ± 3.1</td><td>39.0 ± 2.0</td></tr><tr><td>raw fp 0.1</td><td>49.5 ± 5.0</td><td>39.2 ± 5.2</td><td>33.1 ± 4.4</td></tr><tr><td>raw fp 0.5</td><td>40.3 ± 5.7</td><td>28.6 ± 6.1</td><td>24.2 ± 4.5</td></tr><tr><td>raw fp 1.0</td><td>34.2 ± 6.0</td><td>22.0 ± 6.0</td><td>19.8 ± 4.4</td></tr><tr><td>mix 0.0</td><td>74.9 ± 4.5</td><td>69.1 ± 4.6</td><td>56.8 ± 4.1</td></tr><tr><td>mix 0.25</td><td>83.6 ± 2.2</td><td>80.3 ± 2.8</td><td>67.1 ± 3.1</td></tr><tr><td>mix 0.5</td><td>85.1 ± 1.4</td><td>82.4 ± 1.6</td><td>70.7 ± 2.8</td></tr><tr><td>mix 0.75</td><td>83.8 ± 1.3</td><td>81.3 ± 2.1</td><td>69.7 ± 2.1</td></tr><tr><td>mix 1.0</td><td>79.9 ± 2.5</td><td>75.0 ± 2.4</td><td>66.9 ± 3.1</td></tr><tr><td>targeted</td><td>83.1 ± 2.8</td><td>79.8 ± 2.5</td><td>67.1 ± 2.9</td></tr><tr><td>targeted fixed</td><td>83.0 ± 3.9</td><td>79.4 ± 2.9</td><td>64.9 ± 3.3</td></tr></table>
+<table><caption>Table 2. Study 3S: kind and rate of false accepts.</caption><tr><th>Arm</th><th>Held out</th><th>Larger</th><th>30% walls</th></tr><tr><td>random 0.0</td><td>83.1 ± 1.9</td><td>78.3 ± 2.3</td><td>66.3 ± 3.5</td></tr><tr><td>random 0.1</td><td>78.6 ± 3.8</td><td>72.7 ± 5.6</td><td>60.2 ± 5.6</td></tr><tr><td>random 0.25</td><td>72.7 ± 5.0</td><td>66.4 ± 5.5</td><td>54.3 ± 5.6</td></tr><tr><td>random 0.5</td><td>68.3 ± 4.0</td><td>61.5 ± 6.3</td><td>51.5 ± 4.4</td></tr><tr><td>near 0.1</td><td>78.4 ± 3.0</td><td>74.1 ± 4.5</td><td>61.0 ± 3.7</td></tr><tr><td>near 0.25</td><td>74.1 ± 5.6</td><td>68.8 ± 7.7</td><td>57.3 ± 5.1</td></tr><tr><td>near 0.5</td><td>69.3 ± 4.5</td><td>62.8 ± 6.0</td><td>51.8 ± 3.9</td></tr><tr><td>far 0.1</td><td>79.7 ± 2.6</td><td>73.8 ± 4.0</td><td>61.3 ± 3.5</td></tr><tr><td>far 0.25</td><td>75.8 ± 4.7</td><td>69.1 ± 6.5</td><td>57.6 ± 5.2</td></tr><tr><td>far 0.5</td><td>71.4 ± 4.0</td><td>62.4 ± 6.9</td><td>52.7 ± 4.0</td></tr></table>
+<table><caption>Table 3. Study 3A: basketball.</caption><tr><th>Arm</th><th>In range</th><th>Farther</th><th>Windier</th></tr><tr><td>seed only</td><td>67.3 ± 9.7</td><td>35.8 ± 9.3</td><td>41.3 ± 6.2</td></tr><tr><td>static</td><td>95.0 ± 1.4</td><td>71.6 ± 8.9</td><td>73.2 ± 6.4</td></tr><tr><td>random</td><td>95.8 ± 1.2</td><td>72.9 ± 8.7</td><td>73.3 ± 6.6</td></tr><tr><td>curriculum</td><td>92.1 ± 1.5</td><td>53.4 ± 10.9</td><td>70.4 ± 5.6</td></tr><tr><td>failure</td><td>95.8 ± 1.3</td><td>73.7 ± 10.5</td><td>72.0 ± 8.8</td></tr><tr><td>difficulty</td><td>95.9 ± 1.1</td><td>74.6 ± 9.4</td><td>74.0 ± 7.2</td></tr><tr><td>made only</td><td>93.4 ± 1.9</td><td>61.9 ± 14.8</td><td>68.4 ± 6.9</td></tr><tr><td>oracle</td><td>96.2 ± 1.4</td><td>66.9 ± 14.0</td><td>74.8 ± 7.1</td></tr><tr><td>hybrid</td><td>96.2 ± 1.1</td><td>71.2 ± 12.5</td><td>73.3 ± 6.9</td></tr></table>
+<table><caption>Table 4. Study 3B: open world. static_llm: Sonnet 5.5 wall layouts.</caption><tr><th>Arm</th><th>Held out</th><th>Larger, busier</th></tr><tr><td>seed only</td><td>43.5 ± 3.8</td><td>26.9 ± 2.9</td></tr><tr><td>static random</td><td>54.1 ± 5.4</td><td>34.8 ± 4.1</td></tr><tr><td>static llm</td><td>54.5 ± 2.3</td><td>33.8 ± 2.0</td></tr><tr><td>fresh random</td><td>54.4 ± 3.4</td><td>36.0 ± 2.3</td></tr><tr><td>curriculum</td><td>53.3 ± 3.7</td><td>33.1 ± 2.2</td></tr><tr><td>failure</td><td>53.3 ± 3.9</td><td>35.4 ± 2.3</td></tr><tr><td>difficulty</td><td>54.8 ± 3.4</td><td>35.0 ± 2.8</td></tr><tr><td>planner</td><td>61.6 ± 2.5</td><td>44.6 ± 1.9</td></tr><tr><td>hybrid</td><td>64.6 ± 3.4</td><td>47.2 ± 2.5</td></tr></table>
+<table><caption>Table 5. Study 4: feedback level.</caption><tr><th>Arm</th><th>In range</th><th>Farther</th><th>Windier</th></tr><tr><td>landing 0</td><td>94.9 ± 1.4</td><td>69.8 ± 10.4</td><td>71.3 ± 7.3</td></tr><tr><td>landing 0.1</td><td>94.4 ± 1.5</td><td>66.6 ± 12.5</td><td>70.7 ± 7.3</td></tr><tr><td>landing 0.3</td><td>87.9 ± 5.4</td><td>40.8 ± 14.1</td><td>62.6 ± 8.6</td></tr><tr><td>landing 1</td><td>27.1 ± 7.9</td><td>0.1 ± 0.3</td><td>19.8 ± 4.6</td></tr><tr><td>direction</td><td>86.3 ± 6.8</td><td>55.6 ± 13.0</td><td>58.0 ± 6.9</td></tr><tr><td>passfail</td><td>93.0 ± 2.1</td><td>55.7 ± 18.5</td><td>66.2 ± 6.8</td></tr><tr><td>oracle</td><td>95.8 ± 1.2</td><td>64.8 ± 13.5</td><td>72.6 ± 6.8</td></tr></table>
+<table><caption>Table 6. Study 5: wall-layout pools.</caption><tr><th>Arm</th><th>Held out</th><th>Larger, busier</th></tr><tr><td>random</td><td>55.8 ± 2.4</td><td>35.6 ± 2.9</td></tr><tr><td>claude-sonnet-5-5</td><td>53.9 ± 2.6</td><td>33.8 ± 4.0</td></tr><tr><td>claude-sonnet-5-6</td><td>56.5 ± 3.2</td><td>35.4 ± 2.6</td></tr><tr><td>claude-opus-5-6</td><td>55.2 ± 2.5</td><td>34.1 ± 1.7</td></tr></table>
+<table><caption>Table 7. Study 6: generated programs.</caption><tr><th>Program</th><th>Lines</th><th>Valid share</th><th>Reported cost ($)</th></tr><tr><td>claude-sonnet-5-6_0.py</td><td>244</td><td>1.000</td><td>0.041</td></tr><tr><td>claude-sonnet-5-6_1.py</td><td>196</td><td>1.000</td><td>0.032</td></tr><tr><td>claude-sonnet-5-6_2.py</td><td>258</td><td>1.000</td><td>0.046</td></tr><tr><td>claude-sonnet-5-6_3.py</td><td>219</td><td>1.000</td><td>0.035</td></tr><tr><td>claude-sonnet-5-6_4.py</td><td>274</td><td>1.000</td><td>0.042</td></tr><tr><td>claude-opus-5-6_0.py</td><td>403</td><td>1.000</td><td>0.138</td></tr><tr><td>claude-opus-5-6_1.py</td><td>420</td><td>1.000</td><td>0.138</td></tr><tr><td>claude-opus-5-6_2.py</td><td>321</td><td>1.000</td><td>0.111</td></tr><tr><td>claude-opus-5-6_3.py</td><td>345</td><td>1.000</td><td>0.117</td></tr><tr><td>claude-opus-5-6_4.py</td><td>305</td><td>1.000</td><td>0.098</td></tr></table>
+<table><caption>Table 8. Test mazes that no training source produced (success %; gap is source minus random; exploratory except the interaction).</caption><tr><th>Test set, source</th><th>Successes only</th><th>With relabeling</th><th>Gap, successes only</th><th>Gap, relabeling</th><th>Interaction</th></tr><tr><td>Room layouts, Random</td><td>71.7</td><td>74.1</td><td></td><td></td><td></td></tr><tr><td>Room layouts, Model map layouts</td><td>72.3</td><td>79.1</td><td>+0.7 [-3.0, +4.3]</td><td>+5.0 [+2.2, +7.7]</td><td>+4.3 [-1.4, +10.0]</td></tr><tr><td>Room layouts, Sonnet 5.6 programs</td><td>71.5</td><td>79.1</td><td>-0.2 [-4.5, +4.1]</td><td>+5.0 [+3.4, +6.6]</td><td>+5.2 [+1.7, +8.6]</td></tr><tr><td>Room layouts, Opus 5.6 programs</td><td>72.2</td><td>79.6</td><td>+0.6 [-3.9, +5.0]</td><td>+5.5 [+2.8, +8.2]</td><td>+4.9 [-0.1, +10.0]</td></tr><tr><td>Carved mazes, Random</td><td>73.0</td><td>76.3</td><td></td><td></td><td></td></tr><tr><td>Carved mazes, Model map layouts</td><td>72.5</td><td>79.7</td><td>-0.5 [-4.6, +3.6]</td><td>+3.4 [+0.1, +6.7]</td><td>+3.9 [-2.0, +9.8]</td></tr><tr><td>Carved mazes, Sonnet 5.6 programs</td><td>69.2</td><td>79.9</td><td>-3.8 [-8.7, +1.1]</td><td>+3.6 [+0.2, +6.9]</td><td>+7.4 [+1.1, +13.6]</td></tr><tr><td>Carved mazes, Opus 5.6 programs</td><td>68.6</td><td>80.1</td><td>-4.4 [-10.7, +1.8]</td><td>+3.8 [+0.7, +6.9]</td><td>+8.3 [+1.8, +14.7]</td></tr></table>
+<table><caption>Table 9. Study 8: matched data volume.</caption><tr><th>Arm</th><th>Held out</th><th>Larger</th><th>30% walls</th></tr><tr><td>verified</td><td>81.2 ± 2.9</td><td>76.9 ± 3.5</td><td>65.0 ± 2.5</td></tr><tr><td>hindsight</td><td>84.8 ± 2.0</td><td>80.8 ± 2.9</td><td>67.9 ± 3.1</td></tr><tr><td>planner</td><td>80.5 ± 2.4</td><td>77.4 ± 3.3</td><td>68.2 ± 3.4</td></tr></table>
+<table><caption>Table 10. Primary tests with Holm correction.</caption><tr><th>Test</th><th>p</th><th>Holm-adjusted p</th></tr><tr><td>H2 self-generated noninferior to planner</td><td>0.4909</td><td>1.0000</td></tr><tr><td>H3 verification and loop cutting help</td><td>0.0000</td><td>0.0000</td></tr><tr><td>H4 failure-targeted maps help (controlled)</td><td>0.1050</td><td>1.0000</td></tr><tr><td>H5 far-goal errors differ from random</td><td>0.0247</td><td>0.2713</td></tr><tr><td>H6 rounds beat one static batch</td><td>0.0077</td><td>0.1003</td></tr><tr><td>H8 fresh beats fixed wall pool</td><td>0.7283</td><td>1.0000</td></tr><tr><td>H9 Sonnet 5.5 maps beat random</td><td>0.7869</td><td>1.0000</td></tr><tr><td>H7b adaptive differs (ball)</td><td>0.0000</td><td>0.0005</td></tr><tr><td>H10b adaptive differs (open world)</td><td>0.1192</td><td>1.0000</td></tr><tr><td>R1 relabeling beats successes only</td><td>0.0001</td><td>0.0013</td></tr><tr><td>R2 relabeling noninferior to planner</td><td>0.0000</td><td>0.0000</td></tr><tr><td>V1 same, matched data volume</td><td>0.0001</td><td>0.0011</td></tr><tr><td>V2 noninferior to planner, matched</td><td>0.0000</td><td>0.0000</td></tr><tr><td>X1 relabeling beats, over four sources</td><td>0.0000</td><td>0.0007</td></tr><tr><td>X2 labeling effect exceeds source gap</td><td>0.2837</td><td>1.0000</td></tr><tr><td>F1 landing beats pass/fail</td><td>0.0005</td><td>0.0087</td></tr><tr><td>F2 landing &gt; short/long &gt; pass/fail</td><td>0.0046</td><td>0.0647</td></tr><tr><td>F3 shortfall at 400 attempts</td><td>0.0041</td><td>0.0610</td></tr><tr><td>F4 noisy landing differs from pass/fail</td><td>0.0165</td><td>0.1978</td></tr><tr><td>G1 Opus 5.6 maps beat random</td><td>0.5994</td><td>1.0000</td></tr><tr><td>G2 Opus 5.6 maps beat Sonnet 5.5</td><td>0.1352</td><td>1.0000</td></tr><tr><td>K2 Sonnet programs noninferior (2 points)</td><td>0.6167</td><td>1.0000</td></tr><tr><td>K2 Opus programs noninferior (2 points)</td><td>0.9182</td><td>1.0000</td></tr></table>
+<table><caption>Table 11. Study 7: relabeling.</caption><tr><th>Arm</th><th>Held out</th><th>Larger</th><th>30% walls</th></tr><tr><td>verified</td><td>80.3 ± 3.6</td><td>76.8 ± 3.7</td><td>63.8 ± 2.9</td></tr><tr><td>hindsight</td><td>85.3 ± 1.9</td><td>82.7 ± 2.5</td><td>69.1 ± 4.3</td></tr><tr><td>planner</td><td>82.9 ± 2.3</td><td>78.8 ± 3.1</td><td>71.7 ± 3.4</td></tr></table>
+<table><caption>Table 12. Study 7: sharp adaptive sampling, basketball.</caption><tr><th>Arm</th><th>In range</th><th>Farther</th><th>Windier</th></tr><tr><td>random</td><td>95.2 ± 1.5</td><td>72.9 ± 6.0</td><td>71.0 ± 7.3</td></tr><tr><td>failure</td><td>93.7 ± 1.9</td><td>70.6 ± 8.2</td><td>69.9 ± 5.0</td></tr><tr><td>difficulty</td><td>91.9 ± 2.0</td><td>62.6 ± 10.5</td><td>62.3 ± 10.5</td></tr></table>
+<table><caption>Table 13. Study 7: sharp adaptive sampling, open world.</caption><tr><th>Arm</th><th>Held out</th><th>Larger, busier</th></tr><tr><td>random</td><td>56.0 ± 2.5</td><td>35.6 ± 2.5</td></tr><tr><td>failure</td><td>54.9 ± 2.3</td><td>35.3 ± 3.0</td></tr><tr><td>difficulty</td><td>54.3 ± 2.5</td><td>35.2 ± 3.1</td></tr></table>
+<h2>B  Further figures</h2>
+<figure><svg viewBox="0 0 620 228" font-size="10" font-family="serif"><text x="12" y="140" transform="rotate(-90 12 140)">success (%)</text><text x="170" y="224">planner share</text><path d="M50 190.0H370" stroke="#ddd"/><text x="22" y="193.0">0</text><path d="M50 154.0H370" stroke="#ddd"/><text x="22" y="157.0">20</text><path d="M50 118.0H370" stroke="#ddd"/><text x="22" y="121.0">40</text><path d="M50 82.0H370" stroke="#ddd"/><text x="22" y="85.0">60</text><path d="M50 46.0H370" stroke="#ddd"/><text x="22" y="49.0">80</text><path d="M50 10.0H370" stroke="#ddd"/><text x="22" y="13.0">100</text><text x="44.0" y="206">0</text><text x="124.0" y="206">0.25</text><text x="204.0" y="206">0.5</text><text x="284.0" y="206">0.75</text><text x="364.0" y="206">1</text><polyline fill="none" stroke="#1f6fb2" stroke-width="1.6" points="50.0,55.1 130.0,39.5 210.0,36.9 290.0,39.2 370.0,46.2"/><path d="M385 24h22" stroke="#1f6fb2" stroke-width="3"/><text x="413" y="27">Held out</text><polyline fill="none" stroke="#e69500" stroke-width="1.6" points="50.0,65.7 130.0,45.5 210.0,41.6 290.0,43.7 370.0,55.0"/><path d="M385 41h22" stroke="#e69500" stroke-width="3"/><text x="413" y="44">Larger</text><polyline fill="none" stroke="#c0392b" stroke-width="1.6" points="50.0,87.8 130.0,69.2 210.0,62.8 290.0,64.6 370.0,69.6"/><path d="M385 58h22" stroke="#c0392b" stroke-width="3"/><text x="413" y="61">30% walls</text></svg><figcaption>Figure 1. Maze success against planner share of a fixed amount of added data (study 2).</figcaption></figure>
+<figure><svg viewBox="0 0 620 228" font-size="10" font-family="serif"><text x="12" y="140" transform="rotate(-90 12 140)">success (%)</text><text x="170" y="224">round</text><path d="M50 190.0H370" stroke="#ddd"/><text x="22" y="193.0">0</text><path d="M50 154.0H370" stroke="#ddd"/><text x="22" y="157.0">20</text><path d="M50 118.0H370" stroke="#ddd"/><text x="22" y="121.0">40</text><path d="M50 82.0H370" stroke="#ddd"/><text x="22" y="85.0">60</text><path d="M50 46.0H370" stroke="#ddd"/><text x="22" y="49.0">80</text><path d="M50 10.0H370" stroke="#ddd"/><text x="22" y="13.0">100</text><text x="44.0" y="206">0</text><text x="124.0" y="206">2.5</text><text x="204.0" y="206">5</text><text x="284.0" y="206">7.5</text><text x="364.0" y="206">10</text><polyline fill="none" stroke="#1f6fb2" stroke-width="1.6" points="50.0,88.7 82.0,83.1 114.0,78.1 146.0,75.4 178.0,74.0 210.0,72.0 242.0,70.7 274.0,69.7 306.0,69.3 338.0,68.6 370.0,68.8"/><path d="M385 24h22" stroke="#1f6fb2" stroke-width="3"/><text x="413" y="27">seed only</text><polyline fill="none" stroke="#e69500" stroke-width="1.6" points="50.0,88.7 82.0,54.4 114.0,38.8 146.0,30.3 178.0,26.4 210.0,25.0 242.0,23.1 274.0,20.7 306.0,20.0 338.0,19.2 370.0,18.9"/><path d="M385 41h22" stroke="#e69500" stroke-width="3"/><text x="413" y="44">static</text><polyline fill="none" stroke="#c0392b" stroke-width="1.6" points="50.0,88.7 82.0,54.4 114.0,42.3 146.0,30.2 178.0,25.9 210.0,23.5 242.0,21.8 274.0,20.3 306.0,19.4 338.0,18.6 370.0,17.5"/><path d="M385 58h22" stroke="#c0392b" stroke-width="3"/><text x="413" y="61">random</text><polyline fill="none" stroke="#2e8b57" stroke-width="1.6" points="50.0,88.7 82.0,70.3 114.0,64.6 146.0,60.5 178.0,55.3 210.0,46.9 242.0,39.3 274.0,32.6 306.0,28.8 338.0,26.0 370.0,24.3"/><path d="M385 75h22" stroke="#2e8b57" stroke-width="3"/><text x="413" y="78">curriculum</text><polyline fill="none" stroke="#7b4fa3" stroke-width="1.6" points="50.0,88.7 82.0,58.2 114.0,40.7 146.0,31.8 178.0,26.7 210.0,23.8 242.0,22.0 274.0,21.1 306.0,19.5 338.0,18.1 370.0,17.6"/><path d="M385 92h22" stroke="#7b4fa3" stroke-width="3"/><text x="413" y="95">failure</text><polyline fill="none" stroke="#555555" stroke-width="1.6" points="50.0,88.7 82.0,54.6 114.0,41.4 146.0,32.2 178.0,27.6 210.0,25.8 242.0,21.9 274.0,20.7 306.0,19.3 338.0,18.5 370.0,17.4"/><path d="M385 109h22" stroke="#555555" stroke-width="3"/><text x="413" y="112">difficulty</text><polyline fill="none" stroke="#1f6fb2" stroke-width="1.6" stroke-dasharray="5 3" points="50.0,88.7 82.0,67.6 114.0,52.0 146.0,40.0 178.0,35.0 210.0,30.3 242.0,27.0 274.0,25.2 306.0,24.4 338.0,22.0 370.0,21.9"/><path d="M385 126h22" stroke="#1f6fb2" stroke-width="3" stroke-dasharray="5 3"/><text x="413" y="129">made only</text><polyline fill="none" stroke="#e69500" stroke-width="1.6" stroke-dasharray="5 3" points="50.0,88.7 82.0,57.0 114.0,40.0 146.0,32.2 178.0,26.8 210.0,24.3 242.0,21.1 274.0,19.8 306.0,18.2 338.0,18.1 370.0,16.8"/><path d="M385 143h22" stroke="#e69500" stroke-width="3" stroke-dasharray="5 3"/><text x="413" y="146">oracle</text><polyline fill="none" stroke="#c0392b" stroke-width="1.6" stroke-dasharray="5 3" points="50.0,88.7 82.0,52.7 114.0,43.6 146.0,31.7 178.0,25.6 210.0,23.6 242.0,21.5 274.0,20.1 306.0,18.3 338.0,17.4 370.0,16.8"/><path d="M385 160h22" stroke="#c0392b" stroke-width="3" stroke-dasharray="5 3"/><text x="413" y="163">hybrid</text></svg><figcaption>Figure 2. Basketball in-range success by round, all arms (study 3A).</figcaption></figure>
+<figure><svg viewBox="0 0 620 228" font-size="10" font-family="serif"><text x="12" y="140" transform="rotate(-90 12 140)">success (%)</text><text x="170" y="224">round</text><path d="M50 190.0H370" stroke="#ddd"/><text x="22" y="193.0">0</text><path d="M50 154.0H370" stroke="#ddd"/><text x="22" y="157.0">20</text><path d="M50 118.0H370" stroke="#ddd"/><text x="22" y="121.0">40</text><path d="M50 82.0H370" stroke="#ddd"/><text x="22" y="85.0">60</text><path d="M50 46.0H370" stroke="#ddd"/><text x="22" y="49.0">80</text><path d="M50 10.0H370" stroke="#ddd"/><text x="22" y="13.0">100</text><text x="44.0" y="206">0</text><text x="124.0" y="206">2.5</text><text x="204.0" y="206">5</text><text x="284.0" y="206">7.5</text><text x="364.0" y="206">10</text><polyline fill="none" stroke="#1f6fb2" stroke-width="1.6" points="50.0,112.3 82.0,113.9 114.0,113.9 146.0,112.7 178.0,112.8 210.0,113.1 242.0,113.1 274.0,113.2 306.0,113.3 338.0,112.6 370.0,114.0"/><path d="M385 24h22" stroke="#1f6fb2" stroke-width="3"/><text x="413" y="27">seed only</text><polyline fill="none" stroke="#e69500" stroke-width="1.6" points="50.0,112.3 82.0,109.9 114.0,106.5 146.0,105.2 178.0,103.6 210.0,102.0 242.0,99.3 274.0,97.3 306.0,97.1 338.0,95.8 370.0,94.0"/><path d="M385 41h22" stroke="#e69500" stroke-width="3"/><text x="413" y="44">static random</text><polyline fill="none" stroke="#c0392b" stroke-width="1.6" points="50.0,112.3 82.0,109.1 114.0,106.2 146.0,105.0 178.0,104.0 210.0,100.7 242.0,99.1 274.0,96.4 306.0,96.6 338.0,97.4 370.0,95.8"/><path d="M385 58h22" stroke="#c0392b" stroke-width="3"/><text x="413" y="61">static llm</text><polyline fill="none" stroke="#2e8b57" stroke-width="1.6" points="50.0,112.3 82.0,111.9 114.0,108.1 146.0,103.5 178.0,103.1 210.0,100.3 242.0,99.5 274.0,96.7 306.0,96.0 338.0,94.2 370.0,94.1"/><path d="M385 75h22" stroke="#2e8b57" stroke-width="3"/><text x="413" y="78">fresh random</text><polyline fill="none" stroke="#7b4fa3" stroke-width="1.6" points="50.0,112.3 82.0,109.0 114.0,108.0 146.0,104.9 178.0,104.5 210.0,101.5 242.0,101.4 274.0,98.1 306.0,98.9 338.0,99.5 370.0,96.8"/><path d="M385 92h22" stroke="#7b4fa3" stroke-width="3"/><text x="413" y="95">curriculum</text><polyline fill="none" stroke="#555555" stroke-width="1.6" points="50.0,112.3 82.0,110.1 114.0,107.0 146.0,106.0 178.0,104.3 210.0,102.0 242.0,100.0 274.0,97.9 306.0,96.9 338.0,96.4 370.0,96.9"/><path d="M385 109h22" stroke="#555555" stroke-width="3"/><text x="413" y="112">failure</text><polyline fill="none" stroke="#1f6fb2" stroke-width="1.6" stroke-dasharray="5 3" points="50.0,112.3 82.0,109.9 114.0,107.0 146.0,105.1 178.0,102.7 210.0,100.9 242.0,98.2 274.0,96.9 306.0,97.8 338.0,95.3 370.0,94.6"/><path d="M385 126h22" stroke="#1f6fb2" stroke-width="3" stroke-dasharray="5 3"/><text x="413" y="129">difficulty</text><polyline fill="none" stroke="#e69500" stroke-width="1.6" stroke-dasharray="5 3" points="50.0,112.3 82.0,92.3 114.0,91.3 146.0,86.6 178.0,87.8 210.0,85.4 242.0,82.7 274.0,83.0 306.0,83.1 338.0,82.0 370.0,81.4"/><path d="M385 143h22" stroke="#e69500" stroke-width="3" stroke-dasharray="5 3"/><text x="413" y="146">planner</text><polyline fill="none" stroke="#c0392b" stroke-width="1.6" stroke-dasharray="5 3" points="50.0,112.3 82.0,95.0 114.0,88.9 146.0,87.6 178.0,83.9 210.0,80.6 242.0,79.0 274.0,80.0 306.0,77.1 338.0,79.7 370.0,77.5"/><path d="M385 160h22" stroke="#c0392b" stroke-width="3" stroke-dasharray="5 3"/><text x="413" y="163">hybrid</text></svg><figcaption>Figure 3. Open-world held-out success by round, all arms (study 3B).</figcaption></figure>
+<h2>C  Earlier results and deviations</h2>
+<p>Study 1 (5 seeds, not preregistered): training on all attempts 34.7%, seed data 51.7%, verified and cut 84.4%, planner 79.7%; after 36 rounds 89.4% against 85.2%. It was rerun in full after a test found a loop-cutting bug. An abandoned first idea is kept in not_found_pilot/.</p>
+<p>Known problems, kept in the record: study 2's targeted maps added walls (control added after); study 3's adaptive samplers were nearly uniform (rerun as study 7); study 3S arms added unequal bad data; the fixed pools fix wall layouts only, and the Sonnet 5.5 layouts are denser (24%) than random (about 20%); curriculum and Sonnet 5.5 layouts were worse than fresh random on the larger open-world test (-2.9 [-3.9, -1.9], -2.1 [-4.1, -0.2]); in study 3B the hybrid replaces half the planner attempts and still beat planner only (+2.9 [+1.8, +4.1]).</p>
+<h2>D  Preregistration files (verbatim)</h2>
+<h3>PREREGISTRATION2.md</h3>
+<pre># Second study: written before running it (21 Dec 2026)
+
+Testbed: the grid navigation loop in `nav.py`, unchanged. 12 rounds, 300 attempts per round, 10 new seeds (100-109) not used in the first study. Primary metric: success on the 500 held-out 12x12 maps after round 12. Comparisons are paired by seed with 95% t intervals. No correction for multiple comparisons; everything outside H1-H4 is exploratory.
+
+This is a toy analog of questions in "The Data Moat Illusion in Physical AI". It has no video, no computer vision, no human data and no robot. The "expert" is a shortest-path planner.
+
+- **H1 (noisy verifier).** The verifier accepts a failed attempt with probability FP, and rejects a success with probability FN. Prediction: success falls as FP rises; at FP = 0.10 the loop still beats seed demonstrations alone; FN up to 0.50 costs less than 5 points.
+- **H2 (substitution, the report's H1).** With 100 added trajectories per round, 0% expert / 100% self-generated is noninferior to 100% expert, margin 5 points.
+- **H3 (validation, the report's H3).** Verified and cleaned &gt; verified only &gt; unfiltered. A replication on new seeds.
+- **H4 (failure-driven generation).** Making half of each round's new maps small variations of maps failed in the previous round beats all-random maps, with the same number of attempts.
+
+Exploratory: noise without loop removal; 25/75, 50/50 and 75/25 mixes; larger and denser maps.
+</pre>
+<h3>PREREGISTRATION3.md</h3>
+<pre># Third study: written before running it (21 Dec 2026)
+
+All are small simulations. 10 seeds (200-209), paired by seed, 95% t intervals, no multiple-comparison correction. Anything not listed as a hypothesis is exploratory.
+
+## S: systematic verifier errors (grid navigation, `exp4.py`)
+Each round a verifier falsely accepts exactly round(rate x failures) failed attempts: chosen at random, or the failures ending nearest the goal ("near"), or farthest from it ("far"). Rates 0.1, 0.25, 0.5, with loop removal.
+- **H5.** At equal rates, errors concentrated on one kind of failure change success differently from random errors (two-sided, rate 0.25, near vs random and far vs random).
+
+## A: basketball shooting (`basketball.py`)
+An original 2D projectile simulator with drag and wind. A network chooses launch speed. Training data come from the policy's own shots, relabeled with where each actually landed. Attempt budgets are equal across self-generated arms.
+- **H6.** Shots collected adaptively over rounds beat a static set collected all at once.
+- **H7.** Failure-driven or difficulty-targeted scenario choice beats random scenario choice.
+
+## B: open-world navigation (`openworld.py`)
+Procedural grids with walls, moving agents and sensor noise. Environment sources: a static pool of 60 random maps, a static pool of 60 maps written by a language model, fresh random scenarios, a fixed curriculum, failure-driven and difficulty-targeted sampling, and planner demonstrations.
+- **H8.** Fresh random scenarios beat the static random pool.
+- **H9.** The language-model pool beats the random pool of the same size.
+- **H10.** Failure-driven or difficulty-targeted sampling beats fresh random sampling.
+
+The fixed curriculum was written by the AI author, not a person. No human-designed environments or human data are tested.
+</pre>
+<h3>PREREGISTRATION4.md</h3>
+<pre># Preregistration 4: does richer feedback make self-generated data more useful?
+
+Written before `feedback.py` was run. Local file, not registered with a third party.
+
+**Origin, disclosed:** the hypothesis came from looking at studies 2 and 3. In study 3A the made-shots-only arm was already worse than relabeling (seeds 200-209). This study repeats that contrast on new seeds and adds an intermediate feedback level, label noise and budget analysis. F1 is therefore a replication, not a fresh prediction.
+
+## Design
+Basketball simulator, network, seed shots (20), 10 rounds of 200 attempts and 8,000 steps per round, exactly as study 3A with random scenarios. Only the feedback differs. Seeds 300-309, paired.
+
+| Arm | What the learner is told after a shot | Training label |
+|---|---|---|
+| landing_0 | where the ball fell | (landing distance, speed used) |
+| landing_0.1, landing_0.3, landing_1 | same with Gaussian noise, sd in metres | (noisy distance, speed used) |
+| direction | made, short or long | speed used, or speed +/- 0.5 m/s |
+| passfail | made or missed | speed used, made shots only |
+| oracle | nothing; a solver gives the answer | exact speed |
+
+The arms keep different numbers of examples; that is part of what feedback level means, and is reported.
+
+## Hypotheses (two-sided paired 95% t intervals, in-range success)
+- **F1** (replication): at 2,000 attempts, landing_0 &gt; passfail.
+- **F2:** at 2,000 attempts, landing_0 &gt; direction &gt; passfail.
+- **F3:** the shortfall from oracle at 400 attempts is larger for passfail than for landing_0.
+- **F4:** landing_0.3 (noisy) still beats passfail (noiseless) at 2,000 attempts.
+
+## Secondary, descriptive
+Attempts needed to reach 90% in-range success (per seed; "not reached" reported); success on farther and windier shots. No correction for multiple comparisons. Ten seeds, no power analysis.
+</pre>
+<h3>PREREGISTRATION5.md</h3>
+<pre># Preregistration 5: do newer language models write more useful training maps?
+
+Written 2026-12-21, before any map was requested from the new models. Local file only.
+Motivation: Claude Opus 5.6 and Sonnet 5.6 were announced today with stronger reported spatial ability.
+
+Pools of 60 maps from claude-sonnet-5-5 (already saved, study 3B), claude-sonnet-5-6 and claude-opus-5-6, using the same
+prompt, themes, effort setting (low) and acceptance rules, at most 12 calls per model; plus a random pool.
+Training and tests as study 3B (static pool arms). New seeds 310-319, paired.
+
+- G1: the claude-opus-5-6 pool beats the random pool on held-out success.
+- G2: the claude-opus-5-6 pool beats the claude-sonnet-5-5 pool on held-out success.
+- Descriptive: claude-sonnet-5-6 pool; larger-busier success; calls, reported cost, rejected maps, wall density, solvability.
+
+Limits stated in advance: this tests 2D wall layouts only, not 3D modeling, animation or game building; test maps come
+from the random generator; one generation session per model; study 3B found no gain for the 5.5 pool.
+</pre>
+<h3>PREREGISTRATION6.md</h3>
+<pre># Preregistration 6: can a model build the scenario generator itself?
+
+Written 2026-12-21, before any generator was requested. Local file only.
+
+## Design
+Each of claude-sonnet-5-6 and claude-opus-5-6 gets the same plain-language task five times (independent sessions, one attempt, no repair, effort low) and must return one Python program that prints training scenarios for the open-world navigation task of study 3B. Programs are read before running and run in a macOS sandbox with network and file writes denied. A fixed checker (bounds, reachability, agent placement, noise range) accepts or rejects each scenario.
+
+A program **works first time** if it runs, prints JSON, and at least 95% of 3,000 scenarios pass the checker.
+
+Downstream: for each working program, the study-3B loop (30 seed demonstrations, 10 rounds of 300 attempts) is run with its scenarios, seeds 320-329, against the hand-written random generator on the same seeds. Both tests from study 3B are used.
+
+## Hypotheses
+- **K1:** at least 8 of the 10 programs work first time.
+- **K2:** averaged over working programs, held-out success is not worse than the hand-written generator by more than 2 points (paired over seeds, 95% t interval, per model).
+
+## Limits stated in advance
+- The "conventional" baseline was also written by an AI (in an earlier session); no human engineering time is measured, so no effort saving can be claimed.
+- A 2D grid. No graphics, animation, physics engine, video or robot.
+- The test scenarios come from the hand-written generator, which favours it.
+</pre>
+<h3>PREREGISTRATION7.md</h3>
+<pre># Preregistration 7: fixes for two problems an audit found in study 3
+
+Written 2026-12-21, after an AI audit of study 3 and before these runs. Local file only.
+
+## Why
+1. The audit measured that study 3's failure and difficulty samplers differed from random in only 2-10% of draws, so H7 and H10 were not really tested.
+2. Grid navigation "gave only pass or fail" because we did not relabel there, not because the simulator could not. The basketball/navigation contrast was therefore built into the method.
+
+## N. Hindsight relabeling in grid navigation (seeds 400-409, study-1 settings, loop-cut)
+Arms: `verified` (successful attempts only), `hindsight` (successes, plus each failed attempt relabeled with the goal set to where it ended), `planner` (a shortest path for each of the same 300 tasks per round). Arms differ in data volume.
+- **R1:** hindsight &gt; verified on held-out success.
+- **R2:** hindsight is noninferior to planner (margin 5 points).
+
+## P. Sharper adaptive sampling (seeds 400-409)
+Basketball and open world as study 3, but cells are ranked by score (failure: 1-p; difficulty: p(1-p)) and drawn with weight (1/rank)^2, with a 10% random floor. The total variation distance from uniform is recorded.
+- **H7b / H10b:** each adaptive arm beats random (basketball in-range and farther; open world held-out).
+If the mean distance is below 0.3 the manipulation counts as too weak and the result as inconclusive.
+
+H5 (concentrated verifier errors) is not rerun: its arms added different numbers of bad state-action pairs, so it is now reported as inconclusive.
+</pre>
+<h3>PREREGISTRATION8.md</h3>
+<pre># Preregistration 8: does relabeling still help with equal data volume?
+
+Written 2026-12-21 after a simulated review raised the volume confound, before this run. Local file only.
+Maze navigation as study 7, seeds 500-509. Each round every arm (verified, hindsight, planner) adds the same number of
+state-action pairs: the number the `verified` arm of the same seed produced that round, sampled uniformly from the arm's own
+round data (all of it if it has fewer).
+- **V1:** hindsight &gt; verified on held-out success.
+- **V2:** hindsight is noninferior to planner (margin 5 points).
+</pre>
+<h3>PREREGISTRATION9.md</h3>
+<pre># Preregistration 9: labeling rule x environment source, in one testbed
+
+Written 2026-12-21 after simulated reviews, before this run. Local file only.
+Maze navigation, seeds 600-609, 2 x 4: label rule (successes only, or successes plus relabeled failures) x source of
+(walls, start, goal): random; a pool of the 120 Sonnet 5.6 and Opus 5.6 map layouts (random start and goal); programs
+written by Sonnet 5.6; programs written by Opus 5.6 (seed i uses program i mod 5; agents and noise ignored).
+Data volume is matched: within a seed and source, both rules add as many pairs per round as successes-only produced.
+Seed demonstrations and test sets are those of study 7 (tests come from the random source, which favours it). A seed-only
+arm is added as a floor.
+- **X1:** relabeling beats successes-only, averaged over sources.
+- **X2:** that effect is larger in size than the largest difference between sources (averaged over label rules).
+</pre>
+<h3>PREREGISTRATION10.md</h3>
+<pre># Preregistration 10: does the relabeling x source interaction survive neutral test sets?
+
+Written 2026-12-21 after re-reviews, before this run. Local file only.
+Rerun of study 9 with identical seeds (training is deterministic), scoring the same policies on two test sets no training
+source produced: `rooms` (openworld.walls_for, straight wall segments, 25% density) and `mazes` (depth-first-search mazes
+on the odd lattice, with 30% of remaining interior walls removed). 500 tasks each.
+- **X3:** on each neutral set, relabel-minus-successes is larger for each program source than for random (interaction &gt; 0).
+- Also reported: the source gaps on neutral sets. If the interaction vanishes, the main message is withdrawn.
+</pre>
+<h2>E  Computational needs of the substitution experiment</h2>
+<p>LIBERO or RoboCasa, a first-person human dataset aligned to the simulator's action space, a video generator, a shared action-extraction pipeline with rejection logs, a replay gate showing extracted real actions can finish the task, and NVIDIA GPUs. As an illustration only: 100 hours of generated video at the list-price estimate above is about $22,000 before rejects. A pilot should first measure acceptance yield on a few hundred clips (order of $100). No money has been spent on cloud compute.</p>

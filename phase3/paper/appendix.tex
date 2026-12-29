@@ -1,0 +1,8 @@
+\appendix
+\section{Per-controller results, controllers and losses}
+\begin{table}[htbp]\centering\caption{Each controller against human data.}\label{tab:percontroller}\footnotesize\input{gen/p3_percontroller}\end{table}
+\begin{table}[htbp]\centering\caption{The controller programs. Model time and tokens were not recorded for program \emph{a}.}\footnotesize\setlength{\tabcolsep}{4pt}\input{gen/p3_controllers}\end{table}
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figs/losses.pdf}\caption{Negative log-likelihood on held-out demonstrations from the same source as the training data (median over runs).}\label{fig:losses}\end{figure}
+\clearpage
+\section{The earlier exploratory study}
+Before the preregistration above we ran a smaller study (5 seeds, one controller per task, other test states). At 60,000 steps all-controller data gave 46.8\% and 14.0\% success against 86.4\% and 53.4\% for human data, and predicting eight-action chunks did not close the gap. At 200,000 steps the gap could no longer be detected, which motivated the present test. The same study found that policies trained on the public files lose 19.2 [10.4, 28.0] and 22.2 [10.8, 33.6] points when tested with observations computed from the current instead of the previous object pose, a documented behaviour \cite{issue841} that we did not discover. That loss is a mismatch between training and test: training and testing both on current-pose observations did not differ detectably from both on lagged ones after correction (on Square the difference was $+13.8$ [$+2.0$, $+25.6$] before it).

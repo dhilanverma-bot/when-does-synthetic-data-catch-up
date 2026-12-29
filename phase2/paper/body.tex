@@ -1,0 +1,17 @@
+\begin{abstract}
+Can demonstrations produced by a program that a language model wrote take the place of demonstrations produced by a person? On the robomimic Can and Square tasks in simulation, we mix the two at fixed ratios with equal numbers of frames and train the same memoryless behaviour-cloning policy on each mix. The answer changed with training length. At the preregistered 60,000 gradient steps, all-controller data gave 46.8\% and 14.0\% success against 86.4\% and 53.4\% with all-human data, although the controllers solved all 300 fresh states per task; predicting eight-action chunks did not close the gap. At 200,000 steps, the default in robomimic's code, the gap was $-6.0$ [$-20.3$, $+8.3$] points on Can and $+3.8$ [$-31.2$, $+38.8$] on Square: no longer detectable, and too uncertain to call the sources equivalent. Separately, policies trained on the public files lose 19 and 22 points when a documented observation-timing defect is corrected at test time. A comparison of demonstration sources at one training length can therefore mislead. The results concern one controller per task, state observations and simulation only.
+\end{abstract}
+
+\section{Introduction}
+Demonstrations for robot learning need people, equipment and places, and datasets are being pooled and scaled to meet the demand \cite{oxe,robomimic}. Language models can now write control programs, which suggests replacing some of the people with code \cite{scaling,curation}. Whether that works depends on what a policy learns from the resulting data, which the program's own success rate does not show. We ask: \emph{at a fixed number of training frames, how does policy success change as demonstrations from a model-written controller replace human-operated demonstrations?}
+
+Contributions: (1) a preregistered ratio study on two established tasks, negative at its training length, with preregistered follow-ups showing that the gap between sources is not stable under longer training; (2) an exploratory control separating ``less human data'' from ``added controller data''; (3) a measurement of what a known observation-timing defect \cite{issue841} costs policies trained on the public files. We claim no new algorithm and no discovery of the defect.
+
+\input{bitter}
+\input{related}
+\input{setup}
+\input{results}
+\input{discussion}
+\input{disclosure}
+\section*{Reproducibility}
+The repository holds the preregistration, committed before any test rollout, the code, the model-written controllers, the per-run results for all 130 training runs and the scripts that rebuild every table and figure. Everything ran on one Apple M4 laptop with free software.

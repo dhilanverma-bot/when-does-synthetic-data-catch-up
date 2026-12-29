@@ -1,0 +1,25 @@
+nav verified held_out 80.3 larger_map 76.8 more_obstacles 63.8 tv 0.00
+nav hindsight held_out 85.3 larger_map 82.7 more_obstacles 69.1 tv 0.00
+nav planner held_out 82.9 larger_map 78.8 more_obstacles 71.7 tv 0.00
+nav held_out hindsight - verified +5.0 [+3.3, +6.7]
+nav held_out hindsight - planner +2.4 [+0.8, +4.1]
+nav larger_map hindsight - verified +6.0 [+3.9, +8.1]
+nav larger_map hindsight - planner +4.0 [+1.2, +6.7]
+nav more_obstacles hindsight - verified +5.3 [+2.7, +8.0]
+nav more_obstacles hindsight - planner -2.6 [-6.4, +1.2]
+ball random in_range 95.2 farther 72.9 windier 71.0 tv 0.00
+ball failure in_range 93.7 farther 70.6 windier 69.9 tv 0.65
+ball difficulty in_range 91.9 farther 62.6 windier 62.3 tv 0.65
+ball in_range failure - random -1.5 [-2.4, -0.5]
+ball in_range difficulty - random -3.3 [-4.2, -2.4]
+ball farther failure - random -2.3 [-10.0, +5.4]
+ball farther difficulty - random -10.3 [-15.4, -5.1]
+ball windier failure - random -1.1 [-5.3, +3.0]
+ball windier difficulty - random -8.7 [-13.5, -3.9]
+world random held_out 56.0 larger_busier 35.6 tv 0.00
+world failure held_out 54.9 larger_busier 35.3 tv 0.75
+world difficulty held_out 54.3 larger_busier 35.2 tv 0.75
+world held_out failure - random -1.1 [-2.9, +0.6]
+world held_out difficulty - random -1.7 [-3.6, +0.1]
+world larger_busier failure - random -0.3 [-2.1, +1.6]
+world larger_busier difficulty - random -0.4 [-2.7, +2.0]

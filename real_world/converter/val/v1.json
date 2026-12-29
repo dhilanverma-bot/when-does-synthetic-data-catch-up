@@ -1,0 +1,1422 @@
+{
+ "module": "v1",
+ "params": {
+  "speed": 0.15,
+  "lead": 1,
+  "close_steps": 12,
+  "open_steps": 10,
+  "approach_steps": 30,
+  "yaw": true,
+  "tilt": false,
+  "settle_tol": 0.0,
+  "settle_max": 40,
+  "gain": 1.0,
+  "z_offset": 0.0,
+  "lift": 0.0,
+  "release": "far",
+  "grasp": "low"
+ },
+ "noise": 0.0,
+ "results": [
+  {
+   "demo": 100,
+   "success": true,
+   "max_lift_m": 0.173,
+   "tracking_error_m": 0.006470169777744018,
+   "added": 30,
+   "recorded": 761,
+   "dwell": 32,
+   "final_error_m": [
+    -0.043,
+    -0.002,
+    -0.006
+   ]
+  },
+  {
+   "demo": 101,
+   "success": true,
+   "max_lift_m": 0.206,
+   "tracking_error_m": 0.007785367396492622,
+   "added": 30,
+   "recorded": 855,
+   "dwell": 32,
+   "final_error_m": [
+    -0.025,
+    -0.047,
+    -0.001
+   ]
+  },
+  {
+   "demo": 102,
+   "success": true,
+   "max_lift_m": 0.223,
+   "tracking_error_m": 0.006962807414638901,
+   "added": 30,
+   "recorded": 682,
+   "dwell": 32,
+   "final_error_m": [
+    -0.037,
+    -0.029,
+    -0.006
+   ]
+  },
+  {
+   "demo": 103,
+   "success": false,
+   "max_lift_m": 0.17,
+   "tracking_error_m": 0.005640548479154629,
+   "added": 30,
+   "recorded": 615,
+   "dwell": 32,
+   "final_error_m": [
+    -0.191,
+    -0.262,
+    -0.019
+   ]
+  },
+  {
+   "demo": 104,
+   "success": true,
+   "max_lift_m": 0.256,
+   "tracking_error_m": 0.015832954924327635,
+   "added": 30,
+   "recorded": 775,
+   "dwell": 32,
+   "final_error_m": [
+    0.011,
+    0.039,
+    -0.019
+   ]
+  },
+  {
+   "demo": 105,
+   "success": false,
+   "max_lift_m": 0.302,
+   "tracking_error_m": 0.006388636273892628,
+   "added": 30,
+   "recorded": 828,
+   "dwell": 32,
+   "final_error_m": [
+    -0.049,
+    -0.108,
+    -0.003
+   ]
+  },
+  {
+   "demo": 106,
+   "success": true,
+   "max_lift_m": 0.228,
+   "tracking_error_m": 0.00630074151395709,
+   "added": 30,
+   "recorded": 788,
+   "dwell": 32,
+   "final_error_m": [
+    -0.024,
+    -0.026,
+    -0.006
+   ]
+  },
+  {
+   "demo": 107,
+   "success": false,
+   "max_lift_m": 0.206,
+   "tracking_error_m": 0.00476776135905506,
+   "added": 30,
+   "recorded": 735,
+   "dwell": 32,
+   "final_error_m": [
+    -0.078,
+    -0.383,
+    -0.005
+   ]
+  },
+  {
+   "demo": 108,
+   "success": true,
+   "max_lift_m": 0.209,
+   "tracking_error_m": 0.004854119495903637,
+   "added": 30,
+   "recorded": 601,
+   "dwell": 32,
+   "final_error_m": [
+    -0.008,
+    -0.046,
+    -0.002
+   ]
+  },
+  {
+   "demo": 109,
+   "success": false,
+   "max_lift_m": 0.349,
+   "tracking_error_m": 0.0074325876806573855,
+   "added": 30,
+   "recorded": 801,
+   "dwell": 32,
+   "final_error_m": [
+    0.011,
+    -0.168,
+    -0.017
+   ]
+  },
+  {
+   "demo": 110,
+   "success": false,
+   "max_lift_m": 0.119,
+   "tracking_error_m": 0.006475278052610111,
+   "added": 30,
+   "recorded": 802,
+   "dwell": 32,
+   "final_error_m": [
+    -0.069,
+    -0.589,
+    -0.001
+   ]
+  },
+  {
+   "demo": 111,
+   "success": true,
+   "max_lift_m": 0.167,
+   "tracking_error_m": 0.005396115084141243,
+   "added": 30,
+   "recorded": 681,
+   "dwell": 32,
+   "final_error_m": [
+    -0.008,
+    -0.032,
+    -0.0
+   ]
+  },
+  {
+   "demo": 112,
+   "success": false,
+   "max_lift_m": 0.261,
+   "tracking_error_m": 0.006773362401536599,
+   "added": 30,
+   "recorded": 695,
+   "dwell": 32,
+   "final_error_m": [
+    -0.046,
+    -0.27,
+    -0.003
+   ]
+  },
+  {
+   "demo": 113,
+   "success": true,
+   "max_lift_m": 0.223,
+   "tracking_error_m": 0.005924302957473378,
+   "added": 30,
+   "recorded": 748,
+   "dwell": 32,
+   "final_error_m": [
+    0.028,
+    0.059,
+    -0.023
+   ]
+  },
+  {
+   "demo": 114,
+   "success": true,
+   "max_lift_m": 0.21,
+   "tracking_error_m": 0.008175798570152208,
+   "added": 30,
+   "recorded": 802,
+   "dwell": 32,
+   "final_error_m": [
+    -0.01,
+    0.01,
+    -0.021
+   ]
+  },
+  {
+   "demo": 115,
+   "success": true,
+   "max_lift_m": 0.26,
+   "tracking_error_m": 0.006680983165051797,
+   "added": 30,
+   "recorded": 681,
+   "dwell": 32,
+   "final_error_m": [
+    -0.022,
+    -0.055,
+    -0.001
+   ]
+  },
+  {
+   "demo": 116,
+   "success": true,
+   "max_lift_m": 0.192,
+   "tracking_error_m": 0.005340312544670845,
+   "added": 30,
+   "recorded": 522,
+   "dwell": 32,
+   "final_error_m": [
+    -0.008,
+    -0.029,
+    -0.006
+   ]
+  },
+  {
+   "demo": 117,
+   "success": true,
+   "max_lift_m": 0.181,
+   "tracking_error_m": 0.006752671196411042,
+   "added": 30,
+   "recorded": 828,
+   "dwell": 32,
+   "final_error_m": [
+    -0.03,
+    0.025,
+    -0.021
+   ]
+  },
+  {
+   "demo": 118,
+   "success": true,
+   "max_lift_m": 0.249,
+   "tracking_error_m": 0.006766014463012881,
+   "added": 30,
+   "recorded": 548,
+   "dwell": 32,
+   "final_error_m": [
+    -0.008,
+    -0.054,
+    -0.004
+   ]
+  },
+  {
+   "demo": 119,
+   "success": true,
+   "max_lift_m": 0.204,
+   "tracking_error_m": 0.004841356686326507,
+   "added": 30,
+   "recorded": 774,
+   "dwell": 32,
+   "final_error_m": [
+    -0.027,
+    -0.016,
+    -0.005
+   ]
+  },
+  {
+   "demo": 120,
+   "success": true,
+   "max_lift_m": 0.226,
+   "tracking_error_m": 0.006650160928144261,
+   "added": 30,
+   "recorded": 655,
+   "dwell": 32,
+   "final_error_m": [
+    -0.033,
+    -0.016,
+    -0.006
+   ]
+  },
+  {
+   "demo": 121,
+   "success": true,
+   "max_lift_m": 0.218,
+   "tracking_error_m": 0.0059118215905252,
+   "added": 30,
+   "recorded": 615,
+   "dwell": 32,
+   "final_error_m": [
+    -0.013,
+    -0.01,
+    -0.003
+   ]
+  },
+  {
+   "demo": 122,
+   "success": true,
+   "max_lift_m": 0.281,
+   "tracking_error_m": 0.006007788871775158,
+   "added": 30,
+   "recorded": 815,
+   "dwell": 32,
+   "final_error_m": [
+    0.016,
+    0.055,
+    -0.02
+   ]
+  },
+  {
+   "demo": 123,
+   "success": true,
+   "max_lift_m": 0.28,
+   "tracking_error_m": 0.006309090677820273,
+   "added": 30,
+   "recorded": 948,
+   "dwell": 32,
+   "final_error_m": [
+    -0.02,
+    -0.04,
+    -0.0
+   ]
+  },
+  {
+   "demo": 124,
+   "success": true,
+   "max_lift_m": 0.301,
+   "tracking_error_m": 0.006277421801248224,
+   "added": 30,
+   "recorded": 842,
+   "dwell": 32,
+   "final_error_m": [
+    0.003,
+    -0.006,
+    -0.019
+   ]
+  },
+  {
+   "demo": 125,
+   "success": false,
+   "max_lift_m": 0.007,
+   "tracking_error_m": 0.004211309438127293,
+   "added": 30,
+   "recorded": 855,
+   "dwell": 32,
+   "final_error_m": [
+    -0.072,
+    -0.593,
+    -0.002
+   ]
+  },
+  {
+   "demo": 126,
+   "success": true,
+   "max_lift_m": 0.243,
+   "tracking_error_m": 0.004116428112921496,
+   "added": 30,
+   "recorded": 762,
+   "dwell": 32,
+   "final_error_m": [
+    -0.01,
+    -0.038,
+    -0.004
+   ]
+  },
+  {
+   "demo": 127,
+   "success": true,
+   "max_lift_m": 0.189,
+   "tracking_error_m": 0.004524600269943638,
+   "added": 30,
+   "recorded": 668,
+   "dwell": 32,
+   "final_error_m": [
+    0.047,
+    -0.032,
+    -0.02
+   ]
+  },
+  {
+   "demo": 128,
+   "success": true,
+   "max_lift_m": 0.202,
+   "tracking_error_m": 0.004111804725237925,
+   "added": 30,
+   "recorded": 695,
+   "dwell": 32,
+   "final_error_m": [
+    -0.003,
+    -0.002,
+    -0.0
+   ]
+  },
+  {
+   "demo": 129,
+   "success": true,
+   "max_lift_m": 0.24,
+   "tracking_error_m": 0.004711689267099979,
+   "added": 30,
+   "recorded": 735,
+   "dwell": 32,
+   "final_error_m": [
+    0.011,
+    -0.037,
+    -0.005
+   ]
+  },
+  {
+   "demo": 130,
+   "success": false,
+   "max_lift_m": 0.006,
+   "tracking_error_m": 0.006650925865490091,
+   "added": 30,
+   "recorded": 882,
+   "dwell": 32,
+   "final_error_m": [
+    -0.238,
+    -0.784,
+    -0.006
+   ]
+  },
+  {
+   "demo": 131,
+   "success": true,
+   "max_lift_m": 0.276,
+   "tracking_error_m": 0.004727893307394507,
+   "added": 30,
+   "recorded": 815,
+   "dwell": 32,
+   "final_error_m": [
+    0.006,
+    0.036,
+    -0.005
+   ]
+  },
+  {
+   "demo": 132,
+   "success": true,
+   "max_lift_m": 0.166,
+   "tracking_error_m": 0.0041851370511989386,
+   "added": 30,
+   "recorded": 748,
+   "dwell": 32,
+   "final_error_m": [
+    -0.03,
+    -0.006,
+    -0.004
+   ]
+  },
+  {
+   "demo": 133,
+   "success": true,
+   "max_lift_m": 0.225,
+   "tracking_error_m": 0.004962381964732149,
+   "added": 30,
+   "recorded": 655,
+   "dwell": 32,
+   "final_error_m": [
+    -0.007,
+    -0.048,
+    -0.003
+   ]
+  },
+  {
+   "demo": 134,
+   "success": true,
+   "max_lift_m": 0.177,
+   "tracking_error_m": 0.006101627242970125,
+   "added": 30,
+   "recorded": 908,
+   "dwell": 32,
+   "final_error_m": [
+    -0.038,
+    -0.013,
+    -0.0
+   ]
+  },
+  {
+   "demo": 135,
+   "success": false,
+   "max_lift_m": 0.278,
+   "tracking_error_m": 0.006452654885081,
+   "added": 30,
+   "recorded": 815,
+   "dwell": 32,
+   "final_error_m": [
+    -0.014,
+    -0.14,
+    -0.021
+   ]
+  },
+  {
+   "demo": 136,
+   "success": true,
+   "max_lift_m": 0.168,
+   "tracking_error_m": 0.006156494247254394,
+   "added": 30,
+   "recorded": 708,
+   "dwell": 32,
+   "final_error_m": [
+    -0.009,
+    -0.045,
+    -0.001
+   ]
+  },
+  {
+   "demo": 137,
+   "success": true,
+   "max_lift_m": 0.273,
+   "tracking_error_m": 0.004679330282785406,
+   "added": 30,
+   "recorded": 828,
+   "dwell": 32,
+   "final_error_m": [
+    -0.001,
+    0.056,
+    -0.022
+   ]
+  },
+  {
+   "demo": 138,
+   "success": true,
+   "max_lift_m": 0.242,
+   "tracking_error_m": 0.006552984965464818,
+   "added": 30,
+   "recorded": 655,
+   "dwell": 32,
+   "final_error_m": [
+    -0.04,
+    0.025,
+    -0.022
+   ]
+  },
+  {
+   "demo": 139,
+   "success": true,
+   "max_lift_m": 0.23,
+   "tracking_error_m": 0.004802063890024264,
+   "added": 30,
+   "recorded": 801,
+   "dwell": 32,
+   "final_error_m": [
+    -0.004,
+    -0.005,
+    -0.022
+   ]
+  },
+  {
+   "demo": 140,
+   "success": true,
+   "max_lift_m": 0.225,
+   "tracking_error_m": 0.004003341670890562,
+   "added": 30,
+   "recorded": 627,
+   "dwell": 32,
+   "final_error_m": [
+    0.009,
+    0.033,
+    -0.019
+   ]
+  },
+  {
+   "demo": 141,
+   "success": true,
+   "max_lift_m": 0.242,
+   "tracking_error_m": 0.005300814837760739,
+   "added": 30,
+   "recorded": 854,
+   "dwell": 32,
+   "final_error_m": [
+    -0.017,
+    0.009,
+    -0.002
+   ]
+  },
+  {
+   "demo": 142,
+   "success": true,
+   "max_lift_m": 0.241,
+   "tracking_error_m": 0.004811405498886092,
+   "added": 30,
+   "recorded": 909,
+   "dwell": 32,
+   "final_error_m": [
+    -0.036,
+    -0.034,
+    -0.001
+   ]
+  },
+  {
+   "demo": 143,
+   "success": true,
+   "max_lift_m": 0.2,
+   "tracking_error_m": 0.005610001153863569,
+   "added": 30,
+   "recorded": 881,
+   "dwell": 32,
+   "final_error_m": [
+    -0.014,
+    -0.043,
+    -0.002
+   ]
+  },
+  {
+   "demo": 144,
+   "success": true,
+   "max_lift_m": 0.22,
+   "tracking_error_m": 0.005398965569534336,
+   "added": 30,
+   "recorded": 708,
+   "dwell": 32,
+   "final_error_m": [
+    -0.011,
+    -0.041,
+    -0.004
+   ]
+  },
+  {
+   "demo": 145,
+   "success": true,
+   "max_lift_m": 0.223,
+   "tracking_error_m": 0.004780086964442675,
+   "added": 30,
+   "recorded": 935,
+   "dwell": 32,
+   "final_error_m": [
+    0.001,
+    -0.022,
+    -0.001
+   ]
+  },
+  {
+   "demo": 146,
+   "success": true,
+   "max_lift_m": 0.203,
+   "tracking_error_m": 0.004563699248765353,
+   "added": 30,
+   "recorded": 882,
+   "dwell": 32,
+   "final_error_m": [
+    -0.013,
+    -0.046,
+    -0.003
+   ]
+  },
+  {
+   "demo": 147,
+   "success": true,
+   "max_lift_m": 0.256,
+   "tracking_error_m": 0.005413868951509435,
+   "added": 30,
+   "recorded": 775,
+   "dwell": 32,
+   "final_error_m": [
+    -0.009,
+    -0.041,
+    -0.003
+   ]
+  },
+  {
+   "demo": 148,
+   "success": true,
+   "max_lift_m": 0.19,
+   "tracking_error_m": 0.004742777493559137,
+   "added": 30,
+   "recorded": 761,
+   "dwell": 32,
+   "final_error_m": [
+    -0.015,
+    -0.036,
+    -0.002
+   ]
+  },
+  {
+   "demo": 149,
+   "success": false,
+   "max_lift_m": 0.184,
+   "tracking_error_m": 0.005962439852455846,
+   "added": 30,
+   "recorded": 895,
+   "dwell": 32,
+   "final_error_m": [
+    -0.05,
+    -0.486,
+    -0.001
+   ]
+  },
+  {
+   "demo": 150,
+   "success": true,
+   "max_lift_m": 0.225,
+   "tracking_error_m": 0.004890316132791786,
+   "added": 30,
+   "recorded": 814,
+   "dwell": 32,
+   "final_error_m": [
+    -0.042,
+    0.001,
+    -0.006
+   ]
+  },
+  {
+   "demo": 151,
+   "success": false,
+   "max_lift_m": 0.241,
+   "tracking_error_m": 0.005890155961524195,
+   "added": 30,
+   "recorded": 854,
+   "dwell": 32,
+   "final_error_m": [
+    -0.006,
+    -0.157,
+    -0.004
+   ]
+  },
+  {
+   "demo": 152,
+   "success": true,
+   "max_lift_m": 0.24,
+   "tracking_error_m": 0.0050957978741658985,
+   "added": 30,
+   "recorded": 774,
+   "dwell": 32,
+   "final_error_m": [
+    -0.006,
+    -0.049,
+    -0.005
+   ]
+  },
+  {
+   "demo": 153,
+   "success": true,
+   "max_lift_m": 0.247,
+   "tracking_error_m": 0.004221023834078576,
+   "added": 30,
+   "recorded": 694,
+   "dwell": 32,
+   "final_error_m": [
+    0.02,
+    -0.032,
+    -0.002
+   ]
+  },
+  {
+   "demo": 154,
+   "success": false,
+   "max_lift_m": 0.239,
+   "tracking_error_m": 0.0043026567581385166,
+   "added": 30,
+   "recorded": 988,
+   "dwell": 32,
+   "final_error_m": [
+    0.084,
+    -0.248,
+    -0.001
+   ]
+  },
+  {
+   "demo": 155,
+   "success": false,
+   "max_lift_m": 0.206,
+   "tracking_error_m": 0.005752455757572429,
+   "added": 30,
+   "recorded": 935,
+   "dwell": 32,
+   "final_error_m": [
+    -0.053,
+    -0.458,
+    -0.006
+   ]
+  },
+  {
+   "demo": 156,
+   "success": true,
+   "max_lift_m": 0.269,
+   "tracking_error_m": 0.0047696699308623835,
+   "added": 30,
+   "recorded": 801,
+   "dwell": 32,
+   "final_error_m": [
+    -0.014,
+    0.018,
+    -0.006
+   ]
+  },
+  {
+   "demo": 157,
+   "success": true,
+   "max_lift_m": 0.309,
+   "tracking_error_m": 0.009049052927297378,
+   "added": 30,
+   "recorded": 774,
+   "dwell": 32,
+   "final_error_m": [
+    -0.005,
+    0.032,
+    -0.022
+   ]
+  },
+  {
+   "demo": 158,
+   "success": true,
+   "max_lift_m": 0.254,
+   "tracking_error_m": 0.005200266405622925,
+   "added": 30,
+   "recorded": 801,
+   "dwell": 32,
+   "final_error_m": [
+    -0.008,
+    -0.024,
+    -0.006
+   ]
+  },
+  {
+   "demo": 159,
+   "success": true,
+   "max_lift_m": 0.19,
+   "tracking_error_m": 0.006253567971807156,
+   "added": 30,
+   "recorded": 655,
+   "dwell": 32,
+   "final_error_m": [
+    -0.011,
+    -0.066,
+    -0.001
+   ]
+  },
+  {
+   "demo": 160,
+   "success": false,
+   "max_lift_m": 0.166,
+   "tracking_error_m": 0.005229599644765898,
+   "added": 30,
+   "recorded": 707,
+   "dwell": 32,
+   "final_error_m": [
+    -0.032,
+    -0.255,
+    -0.018
+   ]
+  },
+  {
+   "demo": 161,
+   "success": true,
+   "max_lift_m": 0.207,
+   "tracking_error_m": 0.005374162222499188,
+   "added": 30,
+   "recorded": 775,
+   "dwell": 32,
+   "final_error_m": [
+    -0.007,
+    -0.026,
+    -0.006
+   ]
+  },
+  {
+   "demo": 162,
+   "success": true,
+   "max_lift_m": 0.229,
+   "tracking_error_m": 0.004372379556796177,
+   "added": 30,
+   "recorded": 855,
+   "dwell": 32,
+   "final_error_m": [
+    -0.028,
+    -0.046,
+    -0.002
+   ]
+  },
+  {
+   "demo": 163,
+   "success": true,
+   "max_lift_m": 0.22,
+   "tracking_error_m": 0.004652053791776723,
+   "added": 30,
+   "recorded": 908,
+   "dwell": 32,
+   "final_error_m": [
+    -0.014,
+    -0.02,
+    -0.006
+   ]
+  },
+  {
+   "demo": 164,
+   "success": true,
+   "max_lift_m": 0.179,
+   "tracking_error_m": 0.004602632536605926,
+   "added": 30,
+   "recorded": 708,
+   "dwell": 32,
+   "final_error_m": [
+    -0.015,
+    -0.037,
+    -0.003
+   ]
+  },
+  {
+   "demo": 165,
+   "success": true,
+   "max_lift_m": 0.207,
+   "tracking_error_m": 0.004910544145826017,
+   "added": 30,
+   "recorded": 761,
+   "dwell": 32,
+   "final_error_m": [
+    -0.016,
+    -0.018,
+    -0.005
+   ]
+  },
+  {
+   "demo": 166,
+   "success": true,
+   "max_lift_m": 0.138,
+   "tracking_error_m": 0.004435383717196451,
+   "added": 30,
+   "recorded": 868,
+   "dwell": 32,
+   "final_error_m": [
+    -0.008,
+    -0.025,
+    -0.002
+   ]
+  },
+  {
+   "demo": 167,
+   "success": false,
+   "max_lift_m": 0.209,
+   "tracking_error_m": 0.004128182086382149,
+   "added": 30,
+   "recorded": 641,
+   "dwell": 32,
+   "final_error_m": [
+    -0.0,
+    -0.066,
+    0.077
+   ]
+  },
+  {
+   "demo": 168,
+   "success": true,
+   "max_lift_m": 0.204,
+   "tracking_error_m": 0.0049255457510856155,
+   "added": 30,
+   "recorded": 668,
+   "dwell": 32,
+   "final_error_m": [
+    0.001,
+    -0.055,
+    -0.004
+   ]
+  },
+  {
+   "demo": 169,
+   "success": false,
+   "max_lift_m": 0.228,
+   "tracking_error_m": 0.0045508577281697694,
+   "added": 30,
+   "recorded": 654,
+   "dwell": 32,
+   "final_error_m": [
+    0.053,
+    -0.221,
+    -0.005
+   ]
+  },
+  {
+   "demo": 170,
+   "success": true,
+   "max_lift_m": 0.192,
+   "tracking_error_m": 0.005220017263515467,
+   "added": 30,
+   "recorded": 668,
+   "dwell": 32,
+   "final_error_m": [
+    -0.013,
+    -0.043,
+    -0.002
+   ]
+  },
+  {
+   "demo": 171,
+   "success": true,
+   "max_lift_m": 0.206,
+   "tracking_error_m": 0.0046318593961227365,
+   "added": 30,
+   "recorded": 721,
+   "dwell": 32,
+   "final_error_m": [
+    -0.002,
+    -0.047,
+    -0.0
+   ]
+  },
+  {
+   "demo": 172,
+   "success": false,
+   "max_lift_m": 0.223,
+   "tracking_error_m": 0.004998942508370156,
+   "added": 30,
+   "recorded": 815,
+   "dwell": 32,
+   "final_error_m": [
+    -0.055,
+    -0.446,
+    -0.001
+   ]
+  },
+  {
+   "demo": 173,
+   "success": false,
+   "max_lift_m": 0.163,
+   "tracking_error_m": 0.0068773410322951235,
+   "added": 30,
+   "recorded": 708,
+   "dwell": 32,
+   "final_error_m": [
+    -0.095,
+    -0.415,
+    -0.001
+   ]
+  },
+  {
+   "demo": 174,
+   "success": true,
+   "max_lift_m": 0.266,
+   "tracking_error_m": 0.0050374948965425746,
+   "added": 30,
+   "recorded": 775,
+   "dwell": 32,
+   "final_error_m": [
+    -0.009,
+    -0.021,
+    -0.02
+   ]
+  },
+  {
+   "demo": 175,
+   "success": false,
+   "max_lift_m": 0.211,
+   "tracking_error_m": 0.007575330842222784,
+   "added": 30,
+   "recorded": 735,
+   "dwell": 32,
+   "final_error_m": [
+    -0.035,
+    -0.233,
+    -0.021
+   ]
+  },
+  {
+   "demo": 176,
+   "success": true,
+   "max_lift_m": 0.248,
+   "tracking_error_m": 0.004720012523649623,
+   "added": 30,
+   "recorded": 882,
+   "dwell": 32,
+   "final_error_m": [
+    -0.001,
+    -0.019,
+    -0.006
+   ]
+  },
+  {
+   "demo": 177,
+   "success": false,
+   "max_lift_m": 0.069,
+   "tracking_error_m": 0.007311837913643094,
+   "added": 30,
+   "recorded": 815,
+   "dwell": 32,
+   "final_error_m": [
+    -0.2,
+    -0.62,
+    -0.006
+   ]
+  },
+  {
+   "demo": 178,
+   "success": true,
+   "max_lift_m": 0.188,
+   "tracking_error_m": 0.004178919067052591,
+   "added": 30,
+   "recorded": 774,
+   "dwell": 32,
+   "final_error_m": [
+    -0.002,
+    -0.037,
+    -0.002
+   ]
+  },
+  {
+   "demo": 179,
+   "success": true,
+   "max_lift_m": 0.208,
+   "tracking_error_m": 0.0040218188370786745,
+   "added": 30,
+   "recorded": 668,
+   "dwell": 32,
+   "final_error_m": [
+    -0.023,
+    -0.006,
+    -0.022
+   ]
+  },
+  {
+   "demo": 180,
+   "success": true,
+   "max_lift_m": 0.241,
+   "tracking_error_m": 0.005580089210277579,
+   "added": 30,
+   "recorded": 908,
+   "dwell": 32,
+   "final_error_m": [
+    -0.018,
+    -0.026,
+    -0.002
+   ]
+  },
+  {
+   "demo": 181,
+   "success": false,
+   "max_lift_m": 0.074,
+   "tracking_error_m": 0.005383171686657029,
+   "added": 30,
+   "recorded": 787,
+   "dwell": 32,
+   "final_error_m": [
+    -0.158,
+    -0.533,
+    -0.005
+   ]
+  },
+  {
+   "demo": 182,
+   "success": true,
+   "max_lift_m": 0.215,
+   "tracking_error_m": 0.005498996170026163,
+   "added": 30,
+   "recorded": 814,
+   "dwell": 32,
+   "final_error_m": [
+    -0.0,
+    -0.035,
+    -0.001
+   ]
+  },
+  {
+   "demo": 183,
+   "success": true,
+   "max_lift_m": 0.195,
+   "tracking_error_m": 0.003990034153934398,
+   "added": 30,
+   "recorded": 787,
+   "dwell": 32,
+   "final_error_m": [
+    -0.019,
+    0.011,
+    -0.005
+   ]
+  },
+  {
+   "demo": 184,
+   "success": true,
+   "max_lift_m": 0.187,
+   "tracking_error_m": 0.0040213689305088,
+   "added": 30,
+   "recorded": 841,
+   "dwell": 32,
+   "final_error_m": [
+    0.001,
+    -0.025,
+    -0.0
+   ]
+  },
+  {
+   "demo": 185,
+   "success": false,
+   "max_lift_m": 0.214,
+   "tracking_error_m": 0.004341892048568165,
+   "added": 30,
+   "recorded": 841,
+   "dwell": 32,
+   "final_error_m": [
+    -0.034,
+    -0.34,
+    0.075
+   ]
+  },
+  {
+   "demo": 186,
+   "success": true,
+   "max_lift_m": 0.238,
+   "tracking_error_m": 0.005357771053774234,
+   "added": 30,
+   "recorded": 682,
+   "dwell": 32,
+   "final_error_m": [
+    -0.006,
+    -0.04,
+    -0.002
+   ]
+  },
+  {
+   "demo": 187,
+   "success": true,
+   "max_lift_m": 0.224,
+   "tracking_error_m": 0.005546880445555426,
+   "added": 30,
+   "recorded": 708,
+   "dwell": 32,
+   "final_error_m": [
+    -0.014,
+    -0.046,
+    -0.0
+   ]
+  },
+  {
+   "demo": 188,
+   "success": true,
+   "max_lift_m": 0.188,
+   "tracking_error_m": 0.0036285682946123666,
+   "added": 30,
+   "recorded": 762,
+   "dwell": 32,
+   "final_error_m": [
+    -0.006,
+    0.013,
+    -0.002
+   ]
+  },
+  {
+   "demo": 189,
+   "success": false,
+   "max_lift_m": 0.056,
+   "tracking_error_m": 0.00563572931275805,
+   "added": 30,
+   "recorded": 961,
+   "dwell": 32,
+   "final_error_m": [
+    -0.005,
+    -0.657,
+    -0.002
+   ]
+  },
+  {
+   "demo": 190,
+   "success": true,
+   "max_lift_m": 0.202,
+   "tracking_error_m": 0.005036961867868399,
+   "added": 30,
+   "recorded": 708,
+   "dwell": 32,
+   "final_error_m": [
+    -0.016,
+    -0.03,
+    -0.001
+   ]
+  },
+  {
+   "demo": 191,
+   "success": true,
+   "max_lift_m": 0.197,
+   "tracking_error_m": 0.005700952958069549,
+   "added": 30,
+   "recorded": 614,
+   "dwell": 32,
+   "final_error_m": [
+    -0.019,
+    -0.037,
+    -0.003
+   ]
+  },
+  {
+   "demo": 192,
+   "success": true,
+   "max_lift_m": 0.222,
+   "tracking_error_m": 0.005031348474947772,
+   "added": 30,
+   "recorded": 747,
+   "dwell": 32,
+   "final_error_m": [
+    -0.012,
+    -0.047,
+    -0.004
+   ]
+  },
+  {
+   "demo": 193,
+   "success": false,
+   "max_lift_m": 0.133,
+   "tracking_error_m": 0.004684657151993362,
+   "added": 30,
+   "recorded": 895,
+   "dwell": 32,
+   "final_error_m": [
+    -0.058,
+    -0.499,
+    -0.002
+   ]
+  },
+  {
+   "demo": 194,
+   "success": true,
+   "max_lift_m": 0.167,
+   "tracking_error_m": 0.005828630544599781,
+   "added": 30,
+   "recorded": 695,
+   "dwell": 32,
+   "final_error_m": [
+    -0.032,
+    -0.041,
+    -0.002
+   ]
+  },
+  {
+   "demo": 195,
+   "success": true,
+   "max_lift_m": 0.234,
+   "tracking_error_m": 0.007575353073801363,
+   "added": 30,
+   "recorded": 708,
+   "dwell": 32,
+   "final_error_m": [
+    -0.03,
+    -0.054,
+    -0.001
+   ]
+  },
+  {
+   "demo": 196,
+   "success": true,
+   "max_lift_m": 0.203,
+   "tracking_error_m": 0.0038943291203477194,
+   "added": 30,
+   "recorded": 734,
+   "dwell": 32,
+   "final_error_m": [
+    -0.007,
+    -0.037,
+    -0.003
+   ]
+  },
+  {
+   "demo": 197,
+   "success": true,
+   "max_lift_m": 0.202,
+   "tracking_error_m": 0.0036070185335091705,
+   "added": 30,
+   "recorded": 735,
+   "dwell": 32,
+   "final_error_m": [
+    -0.008,
+    0.041,
+    -0.02
+   ]
+  },
+  {
+   "demo": 198,
+   "success": true,
+   "max_lift_m": 0.258,
+   "tracking_error_m": 0.0059561027577233775,
+   "added": 30,
+   "recorded": 815,
+   "dwell": 32,
+   "final_error_m": [
+    -0.018,
+    -0.045,
+    -0.003
+   ]
+  },
+  {
+   "demo": 199,
+   "success": true,
+   "max_lift_m": 0.195,
+   "tracking_error_m": 0.004817249358293607,
+   "added": 30,
+   "recorded": 615,
+   "dwell": 32,
+   "final_error_m": [
+    -0.007,
+    -0.059,
+    -0.002
+   ]
+  }
+ ]
+}

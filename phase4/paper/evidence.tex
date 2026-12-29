@@ -1,0 +1,16 @@
+\section{Broader implications and how far the evidence reaches}\label{sec:evidence}
+``Partly'' means the evidence bears on a narrow version of the statement only.
+\begin{table}[htbp]\centering\caption{Claim and evidence map.}\label{tab:evidence}\footnotesize
+\begin{tabular}{p{0.37\linewidth}p{0.11\linewidth}p{0.42\linewidth}}\toprule
+Statement & Support & Basis and limit \\ \midrule
+Generated demonstrations can be produced cheaply at the margin & Partly & Measured CPU and model time; excludes building the simulator, checks and engineering \\
+How data sources compare depends on training compute & Direct & Phases 3 and 4, preregistered: two tasks, state input; result differs between two policy classes \\
+Generated data can match human data & Partly & Selected checkpoints within 500{,}000 steps: noninferior for a memoryless policy, far behind for a recurrent one at 200{,}000 \\
+Equal collection success does not imply equal training value & Partly & Six programs; differences seen at 60{,}000 steps, none detected at 200{,}000 \\
+Coverage explains slower learning & Partly & Execution noise helped, as predicted; noise also adds corrective pairs, so mechanism is not isolated \\
+Independent verification makes synthetic data more useful & Untested & No verifier comparison in the manipulation tasks \\
+Synthetic data scales known failures but misses unknown ones & Untested & No held-out perturbations \\
+Human expertise is the remaining bottleneck & Untested & No expert condition \\
+Advantage migrates to environments, verifiers and feedback loops & Untested & Commercial hypothesis; no market data of ours \\
+Results carry over to physical robots or video & Untested & Simulation with state input only \\ \bottomrule
+\end{tabular}\end{table}

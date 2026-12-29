@@ -1,0 +1,1 @@
+{"variant": "long", "task": "square", "arm": "h0", "seed": 4, "steps": 200000, "frames": 30154, "demos": 149, "test": {"lagged": 0.62}, "seconds": 1961}

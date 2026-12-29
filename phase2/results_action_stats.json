@@ -1,0 +1,30 @@
+{
+ "can_human": {
+  "demos": 200,
+  "frames": 23207,
+  "mean_length": 116.035,
+  "near_zero_pct": 0.44814064721851166,
+  "saturated_pct": 39.88020855776274
+ },
+ "can_controller": {
+  "demos": 300,
+  "frames": 60802,
+  "mean_length": 202.67333333333335,
+  "near_zero_pct": 1.432518667149107,
+  "saturated_pct": 7.614881089437847
+ },
+ "square_human": {
+  "demos": 200,
+  "frames": 30154,
+  "mean_length": 150.77,
+  "near_zero_pct": 0.2686210784638854,
+  "saturated_pct": 11.056576241957949
+ },
+ "square_controller": {
+  "demos": 300,
+  "frames": 60908,
+  "mean_length": 203.02666666666667,
+  "near_zero_pct": 11.53707230577264,
+  "saturated_pct": 3.2787154396795164
+ }
+}

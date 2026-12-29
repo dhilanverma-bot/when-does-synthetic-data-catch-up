@@ -1,0 +1,201 @@
+\documentclass{article}
+\usepackage[preprint,nonatbib]{neurips_2026}
+\input{preamble}
+\title{Experimental Supplement:\\ Training Length and AI-Written Demonstrations (Phases 2 to 4)}
+\author{Dhilan Verma\\Vanderbilt University\\\textit{December 25, 2026}}
+\begin{document}
+\maketitle
+\section{Software and hardware}
+Python 3.12, robosuite 1.5.2, MuJoCo 3.3.2 (MuJoCo 4.2.0 is incompatible with this robosuite release), NumPy 2.5.5, PyTorch 2.16 (CPU), robomimic v1.5 proficient-human low-dimensional files. Training and evaluation ran on one Apple M4 laptop with 16~GB memory, up to seven single-threaded processes at once; controllers were written by a hosted model.
+\section{Phase 4: full results}
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figs/p4_curves.pdf}\caption{Validation success by training steps.}\end{figure}
+\begin{table}[htbp]\centering\caption{Primary comparison.}\footnotesize\input{gen/p4_primary}\end{table}
+\begin{table}[htbp]\centering\caption{Memoryless policy, controller minus human by budget.}\footnotesize\input{gen/p4_gap}\end{table}
+\begin{table}[htbp]\centering\caption{Execution noise, noisy minus clean.}\footnotesize\input{gen/p4_noise}\end{table}
+\begin{table}[htbp]\centering\caption{Noisy controller minus human.}\footnotesize\input{gen/p4_noisehuman}\end{table}
+\begin{table}[htbp]\centering\caption{Recurrent policy.}\footnotesize\input{gen/p4_rnn}\end{table}
+\begin{table}[htbp]\centering\caption{By controller program.}\footnotesize\input{gen/p4_percontroller}\end{table}
+Preregistration and analysis script: \texttt{phase4/PREREGISTRATION.md} and \texttt{analyze4.py}, commit \texttt{c1cafc3}. Raw runs: \texttt{phase4/runs/}. Independent recomputation: \texttt{verify4.py}. All 150 preregistered runs completed; none was excluded.
+\section{Phase 3: full results}
+\begin{table}[htbp]\centering\caption{Success (\%) by training steps.}\footnotesize\input{gen/p3_success}\end{table}
+\begin{table}[htbp]\centering\caption{Primary tests.}\footnotesize\input{gen/p3_primary}\end{table}
+\begin{table}[htbp]\centering\caption{Noninferiority at 200,000 steps.}\footnotesize\input{gen/p3_noninf}\end{table}
+\begin{table}[htbp]\centering\caption{Secondary and descriptive comparisons.}\footnotesize\input{gen/p3_secondary}\end{table}
+\begin{table}[htbp]\centering\caption{Each controller against human data.}\footnotesize\input{gen/p3_percontroller}\end{table}
+\begin{table}[htbp]\centering\caption{Controller programs.}\footnotesize\input{gen/p3_controllers}\end{table}
+Phase 3 test states use seed 8000 and training seeds 10--19. Per-seed values are in \texttt{results\_phase3.json}. The preregistration is \texttt{phase3/PREREGISTRATION.md}, committed before the first run; a first launch crashed every run at import (a file name shadowed a standard library module) and was restarted before any result existed.
+\section{Policy and evaluation details}
+Observation (23 numbers): object-to-gripper position (3) and quaternion (4), object position (3) and quaternion (4), gripper position (3), quaternion (4), gripper joint positions (2). Actions: 7 numbers in $[-1,1]$. Network: two ReLU layers of 1024; five Gaussians with $\tanh$ means and softplus standard deviations plus $10^{-4}$; at test a mixture component is sampled and its mean executed. Phase 2 test initial states use seed 7000; controller development used seed 5000; controller data collection used seed 6000; the pilot used seed 999.
+\section{Simulator replay check}
+Replaying the recorded actions from each recorded initial state for the first 20 demonstrations per task succeeded in 20 of 20 (Lift), 19 of 20 (Can) and 14 of 20 (Square). Open-loop replay need not succeed when contact is sensitive, so evaluation here compares policies with each other in the same simulator, not with the recordings.
+\section{Data composition and observation audit}
+\begin{table}[htbp]\centering\caption{Frames and demonstrations per arm.}\footnotesize\input{gen/composition}\end{table}
+\begin{table}[htbp]\centering\caption{Which object pose the public files use.}\footnotesize\setlength{\tabcolsep}{3pt}\input{gen/audit}\end{table}
+\begin{table}[htbp]\centering\caption{Post-hoc description of actions.}\footnotesize\input{gen/actions}\end{table}
+\section{Full statistical results}
+\begin{table}[htbp]\centering\caption{Preregistered tests.}\footnotesize\setlength{\tabcolsep}{3pt}\input{gen/tests}\end{table}
+\begin{table}[htbp]\centering\caption{Exploratory human-only contrasts.}\footnotesize\input{gen/controls}\end{table}
+\begin{table}[htbp]\centering\caption{Success (\%) of every training seed, 100 test states each.}\footnotesize\input{gen/seeds}\end{table}
+\section{Human-hand pilot: protocol details}
+Moves: one object lifted at least 5~cm and set down within 3~cm of its start height, width at most 7~cm; 14 development and 20 test moves, split by person. Success: lifted at least 4~cm, ending within 3~cm of the goal, gripper off. Constants frozen from development moves: playback at 0.15 of recorded speed, gripper lead one 10~Hz sample, 12 closing steps. Ten converter settings and one program version were tried. Code, preregistration and per-move results are in \texttt{real\_world/pilot/}.
+
+\section{Follow-ups}
+\begin{table}[htbp]\centering\caption{All-human against all-controller data under three learners.}\footnotesize\input{gen/follow}\end{table}
+\begin{table}[htbp]\centering\caption{Follow-ups: success (\%) of every training seed.}\footnotesize\input{gen/followseeds}\end{table}
+The chunked policy has the same network body; its head predicts eight actions (a five-component mixture over 56 numbers), which are executed open-loop before predicting again. Training targets past the end of a demonstration repeat its last action. Observations are still computed at every step, so the lagged field stays one step old.
+\section{Pilot}
+Seed 999, 20 test states, human data: at 20,000 steps Lift 100\%, Can 45\%, Square 35\%; at 60,000 steps Lift 100\%, Can 85\%, Square 70\%. Used only to fix the number of steps and to drop Lift. These pilot numbers come from the working notes; no log file was kept. The analysis script was first committed after 20 of the 60 runs had finished; the tests it computes are those of the preregistration.
+\section{Phase 2 preregistration, as committed (with both later addenda)}
+{\footnotesize
+\begin{verbatim}
+# Phase 2 preregistration (local file; committed before any test run; not registered with a
+third party)
+
+Date: 2026-12-21. Benchmark: robomimic v1.5 proficient-human (PH) low-dimensional data,
+robosuite 1.5.2, Can and Square.
+Lift was dropped before testing: the pilot reached 100%, leaving no room to measure a
+difference.
+
+## Fixed settings
+Policy: behaviour cloning, 1024x1024 MLP, 5-mode Gaussian mixture, Adam 1e-4, batch 100, 60,000
+steps, last checkpoint
+(a reimplementation of robomimic's low-dim BC defaults; published numbers use the best
+checkpoint). 5 training seeds.
+Test: the same 100 initial states per task for every arm (state seed 7000), horizon 400.
+Success rate per seed is the unit;
+differences are paired by seed, 95% t intervals (4 degrees of freedom), Holm correction over
+the 8 tests below.
+Pilot (seed 999, states 999) was used only to choose 60,000 steps and the tasks.
+
+## Observation timing (robosuite issue 841; not our discovery)
+"lagged": object-to-gripper pose uses the previous step's object pose, as stored in the public
+data. "fixed": current pose.
+Field layout is unchanged in both (pull request 845 would also reorder fields; that is not
+tested).
+- P1: fixed train + fixed test differs from lagged train + lagged test. Two-sided, per task. We
+expect a small difference.
+- P2: lagged-trained policies score lower on fixed observations than on lagged ones. Per task.
+
+## Human versus AI-written-controller demonstrations (all lagged convention, matched in frames)
+Frame budget = all 200 human demonstrations of the task. Human share 100, 75, 50, 25, 0%; the
+rest are successful runs of the
+controller Claude Opus 5.6 wrote (state seed 6000). Which demonstrations are drawn depends on
+the training seed.
+- S1: 0% human is noninferior to 100% human (margin -10 points, one-sided). Per task.
+- S2: 50% human differs from 100% human. Two-sided, per task.
+The 75% and 25% arms are descriptive.
+
+## Stopping
+No extra seeds, arms or steps after test results are seen; anything added later is labeled
+exploratory.
+
+## Known limits, fixed in advance
+State observations, not images or egocentric video. "Human" means teleoperation with a
+simulated robot. The controller reads
+exact simulator state, including object pose, that the human operator saw only on screen.
+
+## Addendum, 2026-12-22, written AFTER the 60 preregistered results were seen (exploratory)
+The mixed arms cannot separate "AI data hurts" from "less human data". Added: arms o75, o50,
+o25 = only the human part of
+h75, h50, h25 (same demonstrations, same seed, no controller data), 5 seeds, both tasks,
+otherwise identical.
+Contrast of interest: hX minus oX (the effect of adding the controller data). Reported with
+intervals, not added to the Holm family.
+
+## Second addendum, 2026-12-22: follow-ups after internal AI review, written BEFORE any follow-
+up run
+The headline (all-controller data far below all-human) could be an artefact of this learner: no
+action chunking, and
+60,000 steps where robomimic's code default is 200,000 (we had not checked this before). Two
+follow-ups, arms h100 and h0
+only, both tasks, seeds 0-4, same data draws and test states, lagged observations, 40 runs:
+- chunk: predict and execute 8 actions at a time, 60,000 steps.
+- long: the original policy, 200,000 steps, last checkpoint.
+Quantity: h0 minus h100, paired by seed, two-sided 95% t interval, per task and variant (no
+multiplicity correction; four
+estimates, all reported). Reading fixed now: if the interval lies entirely below -10 points,
+the failure persists under that
+variant; if it lies entirely above -10, the controller data is noninferior under it and the
+headline must be restated as
+specific to the original learner; otherwise inconclusive. These are follow-ups chosen after
+seeing results, not part of the
+original eight tests.
+\end{verbatim}
+}
+\section{Instructions given to the controller author}
+The task-specific names are listed in each task paragraph. On revision the model also received its previous program, its success count and the final state of up to six failed development attempts.
+{\footnotesize
+\begin{verbatim}
+You write a scripted controller for a simulated Franka Panda arm (robosuite / MuJoCo), 20 Hz
+control.
+Return ONE Python file in a single code block, importing only numpy and math, defining:
+
+class Controller:            # a new instance is made for every attempt
+    def act(self, obs):      # returns 7 floats in [-1, 1]
+
+Action: [dx, dy, dz, drx, dry, drz, gripper]. Position deltas are in the world frame, 1.0 =
+0.05 m per step.
+Rotation deltas are an axis-angle vector in the world frame, 1.0 = 0.5 rad per step. gripper -1
+opens, +1 closes.
+The gripper takes several steps to close. The controller tracks imperfectly, so use feedback,
+not fixed timings.
+obs is a dict of numpy arrays: eef_pos (3, grasp point of the gripper), eef_quat (4, xyzw),
+gripper_qpos (2, about
+[0.04,-0.04] when open), object_pos (3), object_quat (4, xyzw)<task-specific names>.
+The gripper starts pointing straight down with eef_quat about [1, 0, 0, 0] and its fingers
+close along the world y axis.
+You have at most 400 steps. Every attempt starts with a different object position and
+orientation.
+
+Task: pick up a soda can (upright cylinder, radius about 3 cm, center z=0.86) from one bin and
+put it into its compartment in the other bin. obs['target_pos'] is the compartment center
+(z=0.80 is its floor); the compartment is about 19 cm by 24 cm. Bin walls are about 10 cm high,
+so travel above z=1.05. Success: the can is inside the compartment, resting low, and the
+gripper has moved away.
+
+Task: pick up a square nut (a flat square ring with a straight handle, lying on a table with
+surface z=0.82) and put the ring over a square peg, then release. obs['handle_pos'] is a point
+on the handle where it can be grasped; object_pos is the center of the ring; obs['peg_pos'] is
+the peg's body position, and the peg top is near z=0.95. The ring hole is only a few
+millimetres wider than the peg, and the square hole must be aligned in yaw with the peg, whose
+faces are parallel to the world x and y axes. The handle points from object_pos toward
+handle_pos; grasp across the handle. Success: the ring is around the peg and lowered below
+z=0.87.
+\end{verbatim}
+}
+\section{Commands}
+\begin{verbatim}
+cd phase2
+python author.py can claude-opus-5-6      # writes controllers
+python collect.py can 300                 # collects demonstrations
+python audit_data.py && python replay_check.py 20
+./run_all.sh                              # 60 preregistered runs
+./run_follow.sh                           # 40 follow-up runs
+python analyze_follow.py      # after analyze.py
+python run.py can o50 0       # exploratory controls
+python analyze.py && python action_stats.py && python knn_check.py
+cd ../phase3
+python author.py can b        # also can c, square b, c
+./run_all.sh                              # 130 preregistered runs
+python analyze.py && python assets.py && python posthoc.py
+cd paper && python make.py                # tables, figures, PDFs
+\end{verbatim}
+\section{Where each discussed idea stands}
+Condensed from the traceability matrix in the repository (\texttt{post\_phase4/TRACEABILITY.md}). The ideas reached this project as the author's summaries of industry discussion; original posts were not received. Status refers to our experiments only.
+
+\begin{center}\footnotesize\begin{tabular}{p{0.14\linewidth}p{0.56\linewidth}p{0.2\linewidth}}\toprule
+ID & Idea & Status \\ \midrule
+S1 & Simulation-only transfer (INTACT-Zero) & Untested \\
+S2, S3, S6 & Generation is becoming a commodity; low barriers & Untested \\
+S4, S5 & Customer concentration; short contracts & Untested (market) \\
+S7 & Changing model capabilities change what data is worth & Untested \\
+S8 & Checkable outcomes make synthetic data useful & Partly \\
+S9, S10, S11 & Independent, physical and expert-built verification & Untested \\
+S12 & Manual inspection of evaluation logs & Untested \\
+S13 & Known failures scale, unknown ones are missed & Untested \\
+S14 & Autonomous failure discovery and correction & Partly (controller repair only) \\
+S15 & Human domain expertise is a bottleneck & Untested \\
+S16, S17 & Advantage migrates to environments, verifiers, real outcomes & Untested \\
+S18 & Reported revenue, spending, margins & Untested; unverified \\
+\bottomrule\end{tabular}\end{center}
+\end{document}

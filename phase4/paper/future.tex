@@ -1,0 +1,11 @@
+\section{Future research}\label{sec:future}
+None of the following has been run. Each is stated so that a result could contradict it.
+\begin{enumerate}
+\item \textbf{Verification against volume.} At equal trajectory counts, demonstrations that survive perturbed replay give better success under perturbations not used for filtering than a random set of successful ones. Start with a pilot that checks the filter rejects a meaningful share; our noise-free programs succeeded on every attempt, so a success check alone rejects nothing.
+\item \textbf{Known and unknown failures.} At equal data and compute, more randomized data improves in-distribution success more than success under held-out and combined disturbances, and feedback-driven generation narrows that difference. The generator must never see the final test disturbances.
+\item \textbf{Expertise.} Task, reward and verifier definitions written with an independent domain expert find failures that model-written ones miss. This needs real experts; a person prompting a model is not one.
+\item \textbf{Scaling and cost.} Cost per unit of verified policy success falls with scale. Our throughput figures cannot test this, because more data from the same program is not more information.
+\item \textbf{Where advantage goes.} If generation is widely available, differences between teams track their environments, verifiers and access to real outcomes more than data volume. This is an economic question that needs data we do not have.
+\item \textbf{Transfer.} Do any of the above orderings hold on hardware and from images? Simulation-only transfer has been reported in several settings \cite{tobin,synthpriors} and improved by real-to-sim pipelines \cite{rialto}.
+\item \textbf{Embodiment transfer.} With a converter that passes a teleoperation control, policies trained on retargeted hand movements can be compared with teleoperation and program data (design in Section~\ref{sec:transferexp}).
+\end{enumerate}

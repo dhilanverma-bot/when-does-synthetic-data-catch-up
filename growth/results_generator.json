@@ -1,0 +1,1116 @@
+{
+ "programs": [
+  {
+   "file": "claude-sonnet-5-6_0.py",
+   "model": "claude-sonnet-5-6",
+   "cost_usd": 0.040546,
+   "models_used": [
+    "claude-sonnet-5-6"
+   ],
+   "valid_rate": 1.0,
+   "unique_in_first_seed": 3000,
+   "works": true,
+   "lines": 244
+  },
+  {
+   "file": "claude-sonnet-5-6_1.py",
+   "model": "claude-sonnet-5-6",
+   "cost_usd": 0.03202,
+   "models_used": [
+    "claude-sonnet-5-6"
+   ],
+   "valid_rate": 1.0,
+   "unique_in_first_seed": 3000,
+   "works": true,
+   "lines": 196
+  },
+  {
+   "file": "claude-sonnet-5-6_2.py",
+   "model": "claude-sonnet-5-6",
+   "cost_usd": 0.045658,
+   "models_used": [
+    "claude-sonnet-5-6"
+   ],
+   "valid_rate": 1.0,
+   "unique_in_first_seed": 3000,
+   "works": true,
+   "lines": 258
+  },
+  {
+   "file": "claude-sonnet-5-6_3.py",
+   "model": "claude-sonnet-5-6",
+   "cost_usd": 0.035396000000000004,
+   "models_used": [
+    "claude-sonnet-5-6"
+   ],
+   "valid_rate": 1.0,
+   "unique_in_first_seed": 3000,
+   "works": true,
+   "lines": 219
+  },
+  {
+   "file": "claude-sonnet-5-6_4.py",
+   "model": "claude-sonnet-5-6",
+   "cost_usd": 0.042272,
+   "models_used": [
+    "claude-sonnet-5-6"
+   ],
+   "valid_rate": 1.0,
+   "unique_in_first_seed": 3000,
+   "works": true,
+   "lines": 274
+  },
+  {
+   "file": "claude-opus-5-6_0.py",
+   "model": "claude-opus-5-6",
+   "cost_usd": 0.1378,
+   "models_used": [
+    "claude-opus-5-6"
+   ],
+   "valid_rate": 1.0,
+   "unique_in_first_seed": 3000,
+   "works": true,
+   "lines": 403
+  },
+  {
+   "file": "claude-opus-5-6_1.py",
+   "model": "claude-opus-5-6",
+   "cost_usd": 0.13808,
+   "models_used": [
+    "claude-opus-5-6"
+   ],
+   "valid_rate": 1.0,
+   "unique_in_first_seed": 3000,
+   "works": true,
+   "lines": 420
+  },
+  {
+   "file": "claude-opus-5-6_2.py",
+   "model": "claude-opus-5-6",
+   "cost_usd": 0.11114799999999998,
+   "models_used": [
+    "claude-opus-5-6"
+   ],
+   "valid_rate": 1.0,
+   "unique_in_first_seed": 3000,
+   "works": true,
+   "lines": 321
+  },
+  {
+   "file": "claude-opus-5-6_3.py",
+   "model": "claude-opus-5-6",
+   "cost_usd": 0.11699599999999999,
+   "models_used": [
+    "claude-opus-5-6"
+   ],
+   "valid_rate": 1.0,
+   "unique_in_first_seed": 3000,
+   "works": true,
+   "lines": 345
+  },
+  {
+   "file": "claude-opus-5-6_4.py",
+   "model": "claude-opus-5-6",
+   "cost_usd": 0.09773599999999999,
+   "models_used": [
+    "claude-opus-5-6"
+   ],
+   "valid_rate": 1.0,
+   "unique_in_first_seed": 3000,
+   "works": true,
+   "lines": 305
+  }
+ ],
+ "runs": [
+  {
+   "source": "hand_written",
+   "seed": 320,
+   "transitions": 17019,
+   "final": {
+    "held_out": 0.56375,
+    "larger_busier": 0.3825
+   }
+  },
+  {
+   "source": "hand_written",
+   "seed": 321,
+   "transitions": 17624,
+   "final": {
+    "held_out": 0.54375,
+    "larger_busier": 0.345
+   }
+  },
+  {
+   "source": "hand_written",
+   "seed": 322,
+   "transitions": 15347,
+   "final": {
+    "held_out": 0.5425,
+    "larger_busier": 0.345
+   }
+  },
+  {
+   "source": "hand_written",
+   "seed": 323,
+   "transitions": 16468,
+   "final": {
+    "held_out": 0.575,
+    "larger_busier": 0.295
+   }
+  },
+  {
+   "source": "hand_written",
+   "seed": 324,
+   "transitions": 15420,
+   "final": {
+    "held_out": 0.51125,
+    "larger_busier": 0.3275
+   }
+  },
+  {
+   "source": "hand_written",
+   "seed": 325,
+   "transitions": 16998,
+   "final": {
+    "held_out": 0.57,
+    "larger_busier": 0.3575
+   }
+  },
+  {
+   "source": "hand_written",
+   "seed": 326,
+   "transitions": 16250,
+   "final": {
+    "held_out": 0.58875,
+    "larger_busier": 0.3375
+   }
+  },
+  {
+   "source": "hand_written",
+   "seed": 327,
+   "transitions": 17487,
+   "final": {
+    "held_out": 0.58,
+    "larger_busier": 0.42
+   }
+  },
+  {
+   "source": "hand_written",
+   "seed": 328,
+   "transitions": 15475,
+   "final": {
+    "held_out": 0.565,
+    "larger_busier": 0.345
+   }
+  },
+  {
+   "source": "hand_written",
+   "seed": 329,
+   "transitions": 16115,
+   "final": {
+    "held_out": 0.5625,
+    "larger_busier": 0.34
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_0.py",
+   "seed": 320,
+   "transitions": 12995,
+   "final": {
+    "held_out": 0.55625,
+    "larger_busier": 0.365
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_0.py",
+   "seed": 321,
+   "transitions": 13067,
+   "final": {
+    "held_out": 0.5675,
+    "larger_busier": 0.3725
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_0.py",
+   "seed": 322,
+   "transitions": 12137,
+   "final": {
+    "held_out": 0.53125,
+    "larger_busier": 0.3575
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_0.py",
+   "seed": 323,
+   "transitions": 13098,
+   "final": {
+    "held_out": 0.565,
+    "larger_busier": 0.355
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_0.py",
+   "seed": 324,
+   "transitions": 10876,
+   "final": {
+    "held_out": 0.48,
+    "larger_busier": 0.29
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_0.py",
+   "seed": 325,
+   "transitions": 13878,
+   "final": {
+    "held_out": 0.53875,
+    "larger_busier": 0.3425
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_0.py",
+   "seed": 326,
+   "transitions": 12298,
+   "final": {
+    "held_out": 0.5375,
+    "larger_busier": 0.335
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_0.py",
+   "seed": 327,
+   "transitions": 13691,
+   "final": {
+    "held_out": 0.57875,
+    "larger_busier": 0.3825
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_0.py",
+   "seed": 328,
+   "transitions": 12549,
+   "final": {
+    "held_out": 0.55125,
+    "larger_busier": 0.3725
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_0.py",
+   "seed": 329,
+   "transitions": 11790,
+   "final": {
+    "held_out": 0.54,
+    "larger_busier": 0.375
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_1.py",
+   "seed": 320,
+   "transitions": 15124,
+   "final": {
+    "held_out": 0.56625,
+    "larger_busier": 0.3775
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_1.py",
+   "seed": 321,
+   "transitions": 13830,
+   "final": {
+    "held_out": 0.52875,
+    "larger_busier": 0.3375
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_1.py",
+   "seed": 322,
+   "transitions": 14270,
+   "final": {
+    "held_out": 0.5825,
+    "larger_busier": 0.335
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_1.py",
+   "seed": 323,
+   "transitions": 14621,
+   "final": {
+    "held_out": 0.52125,
+    "larger_busier": 0.31
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_1.py",
+   "seed": 324,
+   "transitions": 14223,
+   "final": {
+    "held_out": 0.54125,
+    "larger_busier": 0.325
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_1.py",
+   "seed": 325,
+   "transitions": 15895,
+   "final": {
+    "held_out": 0.58125,
+    "larger_busier": 0.355
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_1.py",
+   "seed": 326,
+   "transitions": 13323,
+   "final": {
+    "held_out": 0.53125,
+    "larger_busier": 0.3225
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_1.py",
+   "seed": 327,
+   "transitions": 15399,
+   "final": {
+    "held_out": 0.605,
+    "larger_busier": 0.3975
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_1.py",
+   "seed": 328,
+   "transitions": 14294,
+   "final": {
+    "held_out": 0.5625,
+    "larger_busier": 0.3525
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_1.py",
+   "seed": 329,
+   "transitions": 13620,
+   "final": {
+    "held_out": 0.49875,
+    "larger_busier": 0.345
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_2.py",
+   "seed": 320,
+   "transitions": 10053,
+   "final": {
+    "held_out": 0.5525,
+    "larger_busier": 0.35
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_2.py",
+   "seed": 321,
+   "transitions": 9465,
+   "final": {
+    "held_out": 0.5,
+    "larger_busier": 0.2975
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_2.py",
+   "seed": 322,
+   "transitions": 10566,
+   "final": {
+    "held_out": 0.55375,
+    "larger_busier": 0.345
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_2.py",
+   "seed": 323,
+   "transitions": 9920,
+   "final": {
+    "held_out": 0.535,
+    "larger_busier": 0.3075
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_2.py",
+   "seed": 324,
+   "transitions": 9087,
+   "final": {
+    "held_out": 0.49625,
+    "larger_busier": 0.3075
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_2.py",
+   "seed": 325,
+   "transitions": 11281,
+   "final": {
+    "held_out": 0.545,
+    "larger_busier": 0.3175
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_2.py",
+   "seed": 326,
+   "transitions": 10516,
+   "final": {
+    "held_out": 0.535,
+    "larger_busier": 0.3275
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_2.py",
+   "seed": 327,
+   "transitions": 11392,
+   "final": {
+    "held_out": 0.585,
+    "larger_busier": 0.355
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_2.py",
+   "seed": 328,
+   "transitions": 9573,
+   "final": {
+    "held_out": 0.5175,
+    "larger_busier": 0.33
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_2.py",
+   "seed": 329,
+   "transitions": 8996,
+   "final": {
+    "held_out": 0.505,
+    "larger_busier": 0.315
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_3.py",
+   "seed": 320,
+   "transitions": 11766,
+   "final": {
+    "held_out": 0.555,
+    "larger_busier": 0.35
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_3.py",
+   "seed": 321,
+   "transitions": 11101,
+   "final": {
+    "held_out": 0.58125,
+    "larger_busier": 0.38
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_3.py",
+   "seed": 322,
+   "transitions": 9721,
+   "final": {
+    "held_out": 0.5075,
+    "larger_busier": 0.2925
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_3.py",
+   "seed": 323,
+   "transitions": 11224,
+   "final": {
+    "held_out": 0.56,
+    "larger_busier": 0.32
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_3.py",
+   "seed": 324,
+   "transitions": 9594,
+   "final": {
+    "held_out": 0.4425,
+    "larger_busier": 0.2975
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_3.py",
+   "seed": 325,
+   "transitions": 12373,
+   "final": {
+    "held_out": 0.58125,
+    "larger_busier": 0.3525
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_3.py",
+   "seed": 326,
+   "transitions": 10635,
+   "final": {
+    "held_out": 0.52,
+    "larger_busier": 0.31
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_3.py",
+   "seed": 327,
+   "transitions": 12048,
+   "final": {
+    "held_out": 0.57625,
+    "larger_busier": 0.3325
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_3.py",
+   "seed": 328,
+   "transitions": 11529,
+   "final": {
+    "held_out": 0.5325,
+    "larger_busier": 0.3375
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_3.py",
+   "seed": 329,
+   "transitions": 10727,
+   "final": {
+    "held_out": 0.54625,
+    "larger_busier": 0.3625
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_4.py",
+   "seed": 320,
+   "transitions": 11615,
+   "final": {
+    "held_out": 0.485,
+    "larger_busier": 0.3125
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_4.py",
+   "seed": 321,
+   "transitions": 10614,
+   "final": {
+    "held_out": 0.51875,
+    "larger_busier": 0.3425
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_4.py",
+   "seed": 322,
+   "transitions": 10962,
+   "final": {
+    "held_out": 0.54,
+    "larger_busier": 0.34
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_4.py",
+   "seed": 323,
+   "transitions": 11646,
+   "final": {
+    "held_out": 0.52,
+    "larger_busier": 0.29
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_4.py",
+   "seed": 324,
+   "transitions": 11506,
+   "final": {
+    "held_out": 0.52875,
+    "larger_busier": 0.3275
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_4.py",
+   "seed": 325,
+   "transitions": 12927,
+   "final": {
+    "held_out": 0.54625,
+    "larger_busier": 0.335
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_4.py",
+   "seed": 326,
+   "transitions": 12502,
+   "final": {
+    "held_out": 0.5475,
+    "larger_busier": 0.335
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_4.py",
+   "seed": 327,
+   "transitions": 13067,
+   "final": {
+    "held_out": 0.55,
+    "larger_busier": 0.41
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_4.py",
+   "seed": 328,
+   "transitions": 11059,
+   "final": {
+    "held_out": 0.51375,
+    "larger_busier": 0.3225
+   }
+  },
+  {
+   "source": "claude-sonnet-5-6_4.py",
+   "seed": 329,
+   "transitions": 10601,
+   "final": {
+    "held_out": 0.475,
+    "larger_busier": 0.325
+   }
+  },
+  {
+   "source": "claude-opus-5-6_0.py",
+   "seed": 320,
+   "transitions": 10321,
+   "final": {
+    "held_out": 0.5525,
+    "larger_busier": 0.3525
+   }
+  },
+  {
+   "source": "claude-opus-5-6_0.py",
+   "seed": 321,
+   "transitions": 8967,
+   "final": {
+    "held_out": 0.48625,
+    "larger_busier": 0.31
+   }
+  },
+  {
+   "source": "claude-opus-5-6_0.py",
+   "seed": 322,
+   "transitions": 9270,
+   "final": {
+    "held_out": 0.54,
+    "larger_busier": 0.3475
+   }
+  },
+  {
+   "source": "claude-opus-5-6_0.py",
+   "seed": 323,
+   "transitions": 10243,
+   "final": {
+    "held_out": 0.50625,
+    "larger_busier": 0.29
+   }
+  },
+  {
+   "source": "claude-opus-5-6_0.py",
+   "seed": 324,
+   "transitions": 9209,
+   "final": {
+    "held_out": 0.49375,
+    "larger_busier": 0.2975
+   }
+  },
+  {
+   "source": "claude-opus-5-6_0.py",
+   "seed": 325,
+   "transitions": 10822,
+   "final": {
+    "held_out": 0.53875,
+    "larger_busier": 0.35
+   }
+  },
+  {
+   "source": "claude-opus-5-6_0.py",
+   "seed": 326,
+   "transitions": 10753,
+   "final": {
+    "held_out": 0.5425,
+    "larger_busier": 0.34
+   }
+  },
+  {
+   "source": "claude-opus-5-6_0.py",
+   "seed": 327,
+   "transitions": 11857,
+   "final": {
+    "held_out": 0.57625,
+    "larger_busier": 0.395
+   }
+  },
+  {
+   "source": "claude-opus-5-6_0.py",
+   "seed": 328,
+   "transitions": 9970,
+   "final": {
+    "held_out": 0.49125,
+    "larger_busier": 0.315
+   }
+  },
+  {
+   "source": "claude-opus-5-6_0.py",
+   "seed": 329,
+   "transitions": 9504,
+   "final": {
+    "held_out": 0.48375,
+    "larger_busier": 0.3475
+   }
+  },
+  {
+   "source": "claude-opus-5-6_1.py",
+   "seed": 320,
+   "transitions": 12912,
+   "final": {
+    "held_out": 0.57,
+    "larger_busier": 0.3675
+   }
+  },
+  {
+   "source": "claude-opus-5-6_1.py",
+   "seed": 321,
+   "transitions": 10764,
+   "final": {
+    "held_out": 0.515,
+    "larger_busier": 0.3175
+   }
+  },
+  {
+   "source": "claude-opus-5-6_1.py",
+   "seed": 322,
+   "transitions": 11416,
+   "final": {
+    "held_out": 0.49,
+    "larger_busier": 0.295
+   }
+  },
+  {
+   "source": "claude-opus-5-6_1.py",
+   "seed": 323,
+   "transitions": 13172,
+   "final": {
+    "held_out": 0.54125,
+    "larger_busier": 0.3175
+   }
+  },
+  {
+   "source": "claude-opus-5-6_1.py",
+   "seed": 324,
+   "transitions": 11512,
+   "final": {
+    "held_out": 0.485,
+    "larger_busier": 0.32
+   }
+  },
+  {
+   "source": "claude-opus-5-6_1.py",
+   "seed": 325,
+   "transitions": 12354,
+   "final": {
+    "held_out": 0.54125,
+    "larger_busier": 0.315
+   }
+  },
+  {
+   "source": "claude-opus-5-6_1.py",
+   "seed": 326,
+   "transitions": 11970,
+   "final": {
+    "held_out": 0.50375,
+    "larger_busier": 0.3275
+   }
+  },
+  {
+   "source": "claude-opus-5-6_1.py",
+   "seed": 327,
+   "transitions": 13955,
+   "final": {
+    "held_out": 0.59125,
+    "larger_busier": 0.405
+   }
+  },
+  {
+   "source": "claude-opus-5-6_1.py",
+   "seed": 328,
+   "transitions": 11962,
+   "final": {
+    "held_out": 0.51375,
+    "larger_busier": 0.315
+   }
+  },
+  {
+   "source": "claude-opus-5-6_1.py",
+   "seed": 329,
+   "transitions": 11594,
+   "final": {
+    "held_out": 0.53625,
+    "larger_busier": 0.365
+   }
+  },
+  {
+   "source": "claude-opus-5-6_2.py",
+   "seed": 320,
+   "transitions": 11483,
+   "final": {
+    "held_out": 0.55625,
+    "larger_busier": 0.3425
+   }
+  },
+  {
+   "source": "claude-opus-5-6_2.py",
+   "seed": 321,
+   "transitions": 11323,
+   "final": {
+    "held_out": 0.535,
+    "larger_busier": 0.33
+   }
+  },
+  {
+   "source": "claude-opus-5-6_2.py",
+   "seed": 322,
+   "transitions": 10389,
+   "final": {
+    "held_out": 0.52875,
+    "larger_busier": 0.3325
+   }
+  },
+  {
+   "source": "claude-opus-5-6_2.py",
+   "seed": 323,
+   "transitions": 11439,
+   "final": {
+    "held_out": 0.5525,
+    "larger_busier": 0.31
+   }
+  },
+  {
+   "source": "claude-opus-5-6_2.py",
+   "seed": 324,
+   "transitions": 10432,
+   "final": {
+    "held_out": 0.4675,
+    "larger_busier": 0.29
+   }
+  },
+  {
+   "source": "claude-opus-5-6_2.py",
+   "seed": 325,
+   "transitions": 12553,
+   "final": {
+    "held_out": 0.555,
+    "larger_busier": 0.335
+   }
+  },
+  {
+   "source": "claude-opus-5-6_2.py",
+   "seed": 326,
+   "transitions": 11527,
+   "final": {
+    "held_out": 0.5225,
+    "larger_busier": 0.2925
+   }
+  },
+  {
+   "source": "claude-opus-5-6_2.py",
+   "seed": 327,
+   "transitions": 12867,
+   "final": {
+    "held_out": 0.60125,
+    "larger_busier": 0.4075
+   }
+  },
+  {
+   "source": "claude-opus-5-6_2.py",
+   "seed": 328,
+   "transitions": 11550,
+   "final": {
+    "held_out": 0.52625,
+    "larger_busier": 0.3325
+   }
+  },
+  {
+   "source": "claude-opus-5-6_2.py",
+   "seed": 329,
+   "transitions": 9677,
+   "final": {
+    "held_out": 0.48125,
+    "larger_busier": 0.3325
+   }
+  },
+  {
+   "source": "claude-opus-5-6_3.py",
+   "seed": 320,
+   "transitions": 13080,
+   "final": {
+    "held_out": 0.555,
+    "larger_busier": 0.3225
+   }
+  },
+  {
+   "source": "claude-opus-5-6_3.py",
+   "seed": 321,
+   "transitions": 11916,
+   "final": {
+    "held_out": 0.51625,
+    "larger_busier": 0.33
+   }
+  },
+  {
+   "source": "claude-opus-5-6_3.py",
+   "seed": 322,
+   "transitions": 10796,
+   "final": {
+    "held_out": 0.52625,
+    "larger_busier": 0.3625
+   }
+  },
+  {
+   "source": "claude-opus-5-6_3.py",
+   "seed": 323,
+   "transitions": 12603,
+   "final": {
+    "held_out": 0.5375,
+    "larger_busier": 0.2975
+   }
+  },
+  {
+   "source": "claude-opus-5-6_3.py",
+   "seed": 324,
+   "transitions": 12026,
+   "final": {
+    "held_out": 0.5375,
+    "larger_busier": 0.33
+   }
+  },
+  {
+   "source": "claude-opus-5-6_3.py",
+   "seed": 325,
+   "transitions": 13514,
+   "final": {
+    "held_out": 0.55,
+    "larger_busier": 0.3225
+   }
+  },
+  {
+   "source": "claude-opus-5-6_3.py",
+   "seed": 326,
+   "transitions": 12143,
+   "final": {
+    "held_out": 0.525,
+    "larger_busier": 0.3325
+   }
+  },
+  {
+   "source": "claude-opus-5-6_3.py",
+   "seed": 327,
+   "transitions": 12684,
+   "final": {
+    "held_out": 0.57375,
+    "larger_busier": 0.3625
+   }
+  },
+  {
+   "source": "claude-opus-5-6_3.py",
+   "seed": 328,
+   "transitions": 12568,
+   "final": {
+    "held_out": 0.545,
+    "larger_busier": 0.3425
+   }
+  },
+  {
+   "source": "claude-opus-5-6_3.py",
+   "seed": 329,
+   "transitions": 11307,
+   "final": {
+    "held_out": 0.4925,
+    "larger_busier": 0.33
+   }
+  },
+  {
+   "source": "claude-opus-5-6_4.py",
+   "seed": 320,
+   "transitions": 13636,
+   "final": {
+    "held_out": 0.5725,
+    "larger_busier": 0.39
+   }
+  },
+  {
+   "source": "claude-opus-5-6_4.py",
+   "seed": 321,
+   "transitions": 12746,
+   "final": {
+    "held_out": 0.52375,
+    "larger_busier": 0.3025
+   }
+  },
+  {
+   "source": "claude-opus-5-6_4.py",
+   "seed": 322,
+   "transitions": 12171,
+   "final": {
+    "held_out": 0.5225,
+    "larger_busier": 0.305
+   }
+  },
+  {
+   "source": "claude-opus-5-6_4.py",
+   "seed": 323,
+   "transitions": 12606,
+   "final": {
+    "held_out": 0.52125,
+    "larger_busier": 0.2875
+   }
+  },
+  {
+   "source": "claude-opus-5-6_4.py",
+   "seed": 324,
+   "transitions": 11789,
+   "final": {
+    "held_out": 0.49875,
+    "larger_busier": 0.3
+   }
+  },
+  {
+   "source": "claude-opus-5-6_4.py",
+   "seed": 325,
+   "transitions": 13142,
+   "final": {
+    "held_out": 0.515,
+    "larger_busier": 0.325
+   }
+  },
+  {
+   "source": "claude-opus-5-6_4.py",
+   "seed": 326,
+   "transitions": 13241,
+   "final": {
+    "held_out": 0.53,
+    "larger_busier": 0.34
+   }
+  },
+  {
+   "source": "claude-opus-5-6_4.py",
+   "seed": 327,
+   "transitions": 13659,
+   "final": {
+    "held_out": 0.56375,
+    "larger_busier": 0.3675
+   }
+  },
+  {
+   "source": "claude-opus-5-6_4.py",
+   "seed": 328,
+   "transitions": 12328,
+   "final": {
+    "held_out": 0.5375,
+    "larger_busier": 0.3175
+   }
+  },
+  {
+   "source": "claude-opus-5-6_4.py",
+   "seed": 329,
+   "transitions": 11467,
+   "final": {
+    "held_out": 0.49,
+    "larger_busier": 0.3375
+   }
+  }
+ ]
+}

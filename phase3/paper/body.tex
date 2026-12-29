@@ -1,0 +1,19 @@
+\begin{abstract}
+Are demonstrations from programs written by a language model as useful for training a robot policy as demonstrations from a person? We find that the answer depends strongly on how long one trains, and on what the generated data is compared with. In a preregistered study on the robomimic Can and Square tasks in simulation (130 behaviour-cloning runs, 10 seeds, three independently written controllers per task, equal numbers of training frames), controller data trailed human data by 43 and 49 percentage points at 60,000 gradient steps; at 200,000 it was 3.5 points ahead on Can and 5 behind on Square, a change of 46 [34, 58] and 44 [35, 53] points. Noninferiority at 200,000 steps (10-point margin) was established on Can and not on Square. The narrowing came mostly from the controller-data policies improving and partly from the human-data policies declining after an early peak. Against the human data at its best step, an exploratory comparison, the controller data at 200,000 steps, averaged over programs, was still 11 and 20 points behind. Programs that all succeeded on 300 of 300 states nevertheless gave policies that differed at 60,000 steps. The results concern state observations, two tasks and one model's programs, in simulation only.
+\end{abstract}
+
+\section{Introduction}
+Demonstrations for robot learning need people, equipment and places, and datasets are pooled and scaled to meet the demand \cite{oxe,droid}. Language models can write control programs, which suggests replacing some of that collection with code \cite{scaling,curation}. Whether this works depends on what a policy learns from the data, which a program's own success rate does not show, and possibly on how much computation is spent learning it. We ask: \emph{does the difference between policies trained on model-written-controller demonstrations and on human demonstrations change with training length?}
+
+Our contribution is one controlled measurement: a preregistered test of that question, with full learning curves and several controllers per task, showing a large change, where it comes from, and why it does not yet amount to substitution. It grew out of an earlier exploratory study of ours in which the verdict on the same kind of data differed between two training lengths. We claim no new algorithm.
+
+\input{related}
+\input{setup}
+\input{results}
+\section{Discussion}
+\input{discussionbody}
+\section{Limitations}
+\input{limitbody}
+\input{disclosure}
+\section*{Reproducibility}
+The repository holds the preregistration, committed before the first run, the code, all six controllers, the per-run results for all 130 runs and scripts that rebuild every table and figure. Training and evaluation ran on one Apple M4 laptop with free software.
